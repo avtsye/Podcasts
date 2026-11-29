@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-11-29T10:32:45.728748+00:00",
+  "updated_at": "2026-11-29T19:12:07.152791+00:00",
   "runs": [
+    {
+      "run_id": "46299252607",
+      "run_number": "574",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-11-29T19:12:07.152791+00:00",
+      "israel_time": "29/11/2026 21:12",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46299252607",
+      "items": [
+        {
+          "podcast": "סקרנית",
+          "title": "איך ה-AI הוציא את מדעי הרוח מהקבר",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/11/17.wav"
+          ],
+          "drive_filename": "איך ה-AI הוציא את מדעי הרוח מהקבר.mp3",
+          "drive_folder": "סקרנית",
+          "drive_url": "https://drive.google.com/file/d/1sG97M0LUMaktHUSuq10g9FrCapRsDNX6/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/11/17.wav"
+        },
+        {
+          "podcast": "מגזין מעריב",
+          "title": "מעל הליגה - פרק 54",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/35.wav"
+          ],
+          "drive_filename": "מעל הליגה - פרק 54.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1cCSy2MPWRxmeNEzkz8U-7j0WNK2vg-0S/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/35.wav"
+        }
+      ]
+    },
     {
       "run_id": "46252592185",
       "run_number": "573",
@@ -2243,20 +2282,6 @@
           "yemos_path": "ivr2:/1/7/19.wav"
         }
       ]
-    },
-    {
-      "run_id": "43208486902",
-      "run_number": "474",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-12T11:22:28.534570+00:00",
-      "israel_time": "12/11/2026 13:22",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43208486902",
-      "items": []
     }
   ]
 }

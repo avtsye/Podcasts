@@ -28762,6 +28762,22 @@
       "path": "ivr2:/1/55/109.wav",
       "filename_stem": "109",
       "uploaded_at": "2026-11-29T10:32:39.118344+00:00"
+    },
+    "sakranit:e4c4bb9f-ed01-48f1-a1d2-b511010b349d": {
+      "podcast_id": "sakranit",
+      "title": "איך ה-AI הוציא את מדעי הרוח מהקבר",
+      "status": "uploaded",
+      "path": "ivr2:/1/11/17.wav",
+      "filename_stem": "17",
+      "uploaded_at": "2026-11-29T19:10:31.405125+00:00"
+    },
+    "maariv_magazine:86ac42db-d222-48ab-96ee-b51101057a3f": {
+      "podcast_id": "maariv_magazine",
+      "title": "מעל הליגה - פרק 54",
+      "status": "uploaded",
+      "path": "ivr2:/1/15/35.wav",
+      "filename_stem": "35",
+      "uploaded_at": "2026-11-29T19:11:41.060037+00:00"
     }
   },
   "next_numbers": {
@@ -28775,11 +28791,11 @@
     "8": 12,
     "9": 49,
     "10": 11,
-    "11": 17,
+    "11": 18,
     "12": 11,
     "13": 11,
     "14": 5,
-    "15": 35,
+    "15": 36,
     "16": 13,
     "17": 41,
     "18": 11,
