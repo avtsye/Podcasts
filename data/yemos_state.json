@@ -28730,10 +28730,42 @@
       "path": "ivr2:/1/15/34.wav",
       "filename_stem": "34",
       "uploaded_at": "2026-11-27T12:32:24.613799+00:00"
+    },
+    "ehad_beyom:a1d2cb9b-1c4c-44fb-be54-b51000c912cf": {
+      "podcast_id": "ehad_beyom",
+      "title": "להיות רופא ערבי בישראל",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2698.wav",
+      "filename_stem": "2698",
+      "uploaded_at": "2026-11-29T10:30:48.210459+00:00"
+    },
+    "three_who_know:5e9976b3-0f02-49d0-9037-b511004331cb": {
+      "podcast_id": "three_who_know",
+      "title": "מתוקה היא כמו עוגה של מרמלדה",
+      "status": "uploaded",
+      "path": "ivr2:/1/42/935.wav",
+      "filename_stem": "935",
+      "uploaded_at": "2026-11-29T10:31:41.744283+00:00"
+    },
+    "madbarimda:lbscience.podbean.com/7dbb6b8a-3e78-34cc-8990-6a134bb7d836": {
+      "podcast_id": "madbarimda",
+      "title": "פרק 183: ד\"ר טל פולק - השבת הראם הלבן לטבע",
+      "status": "uploaded",
+      "path": "ivr2:/1/54/2.wav",
+      "filename_stem": "2",
+      "uploaded_at": "2026-11-29T10:32:21.933907+00:00"
+    },
+    "pashut_ai:44eed800-b2cd-4c9e-b9fb-1e8c27eccf9e": {
+      "podcast_id": "pashut_ai",
+      "title": "כך בינה מלאכותית פותרת את בעיות הקרינה ברכבים חשמליים 🚘 | פרק 195 עם שאול שולמן, סייפילדס",
+      "status": "uploaded",
+      "path": "ivr2:/1/55/109.wav",
+      "filename_stem": "109",
+      "uploaded_at": "2026-11-29T10:32:39.118344+00:00"
     }
   },
   "next_numbers": {
-    "1": 2698,
+    "1": 2699,
     "2": 1105,
     "3": 19,
     "4": 20,
@@ -28765,14 +28797,14 @@
     "20": 321,
     "24": 21,
     "41": 11,
-    "42": 935,
-    "55": 109,
+    "42": 936,
+    "55": 110,
     "43": 115,
     "50": 9,
     "52": 4,
     "51": 5,
     "56": 34,
     "46": 2,
-    "54": 2
+    "54": 3
   }
 }
