@@ -28778,11 +28778,27 @@
       "path": "ivr2:/1/15/35.wav",
       "filename_stem": "35",
       "uploaded_at": "2026-11-29T19:11:41.060037+00:00"
+    },
+    "geekonomy:geekonomy.podbean.com/d4d53494-ac65-3e95-8b05-d183fdc04f73": {
+      "podcast_id": "geekonomy",
+      "title": "פרק #1280 - עמיחי פישר ומוסר תחת אש",
+      "status": "uploaded",
+      "path": "ivr2:/1/2/1105.wav",
+      "filename_stem": "1105",
+      "uploaded_at": "2026-11-30T01:24:50.626661+00:00"
+    },
+    "haim_aherim:cde7432e-9257-4cdc-af40-b511015c487e": {
+      "podcast_id": "haim_aherim",
+      "title": "חיים של אחרים | 29.11.26",
+      "status": "uploaded",
+      "path": "ivr2:/1/17/41.wav",
+      "filename_stem": "41",
+      "uploaded_at": "2026-11-30T01:25:46.084202+00:00"
     }
   },
   "next_numbers": {
     "1": 2699,
-    "2": 1105,
+    "2": 1106,
     "3": 19,
     "4": 20,
     "5": 114,
@@ -28797,7 +28813,7 @@
     "14": 5,
     "15": 36,
     "16": 13,
-    "17": 41,
+    "17": 42,
     "18": 11,
     "19": 11,
     "21": 266,
