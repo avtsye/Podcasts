@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-11-30T11:42:55.083915+00:00",
+  "updated_at": "2026-11-30T23:37:42.345938+00:00",
   "runs": [
+    {
+      "run_id": "46538059480",
+      "run_number": "580",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-11-30T23:37:42.345938+00:00",
+      "israel_time": "01/12/2026 01:37",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46538059480",
+      "items": [
+        {
+          "podcast": "מגזין מעריב",
+          "title": "\"זה ריסק אותה\": עורך הדין של הסוהרת שננעלה עם שני אסירים חוזר לפרשה",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/37.wav"
+          ],
+          "drive_filename": "_זה ריסק אותה_ עורך הדין של הסוהרת שננעלה עם שני אסירים חוזר לפרשה.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1YDiKgz6I8wheuPfEm1YEUukM_AfFR0ka/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/37.wav"
+        }
+      ]
+    },
     {
       "run_id": "46411708993",
       "run_number": "579",
@@ -2328,33 +2355,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43411563628",
       "items": []
-    },
-    {
-      "run_id": "43390232935",
-      "run_number": "480",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-13T08:04:56.477274+00:00",
-      "israel_time": "13/11/2026 10:04",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43390232935",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "ראיתי שמעתי: נונו",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2685.wav"
-          ],
-          "drive_filename": "ראיתי שמעתי_ נונו.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1WkNlWdIIHr5NuDNtCI_3HKzXxZRlbafy/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2685.wav"
-        }
-      ]
     }
   ]
 }
