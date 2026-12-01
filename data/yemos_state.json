@@ -28850,15 +28850,55 @@
       "path": "ivr2:/1/15/37.wav",
       "filename_stem": "37",
       "uploaded_at": "2026-11-30T23:37:13.493689+00:00"
+    },
+    "ehad_beyom:0cd85e43-45a9-47d8-a441-b512018b3055": {
+      "podcast_id": "ehad_beyom",
+      "title": "הדור הבא של מלחמות הסייבר",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2700.wav",
+      "filename_stem": "2700",
+      "uploaded_at": "2026-12-01T12:18:20.495596+00:00"
+    },
+    "hatshuva:https://api.spreaker.com/episode/76685413": {
+      "podcast_id": "hatshuva",
+      "title": "אידיוקרטיה א': האם האנושות הופכת לטיפשה יותר? [התשובה]",
+      "status": "uploaded",
+      "path": "ivr2:/1/5/114.wav",
+      "filename_stem": "114",
+      "uploaded_at": "2026-12-01T12:19:25.447112+00:00"
+    },
+    "startup_for_startup:bcb1baea-0964-47be-9bca-b51200a3687f": {
+      "podcast_id": "startup_for_startup",
+      "title": "הפלייבוק החדש: איך משנים אסטרטגיה כשהעולם משתנה (זוהר עיני, Port.io)",
+      "status": "uploaded",
+      "path": "ivr2:/1/6/294.wav",
+      "filename_stem": "294",
+      "uploaded_at": "2026-12-01T12:19:49.862394+00:00"
+    },
+    "maariv_magazine:59e6d9b9-0d14-4430-9ce0-b5130097f210": {
+      "podcast_id": "maariv_magazine",
+      "title": "בוני פלייסטיישן - עם בוני גינצבורג | מחצית בשכונה, פרק 68",
+      "status": "uploaded",
+      "path": "ivr2:/1/15/38.wav",
+      "filename_stem": "38",
+      "uploaded_at": "2026-12-01T12:20:58.832002+00:00"
+    },
+    "three_who_know:c8032c60-9773-440a-bf10-b513006b2e54": {
+      "podcast_id": "three_who_know",
+      "title": "כי את אומרת \"לא\" כל כך בחן",
+      "status": "uploaded",
+      "path": "ivr2:/1/42/937.wav",
+      "filename_stem": "937",
+      "uploaded_at": "2026-12-01T12:21:40.438219+00:00"
     }
   },
   "next_numbers": {
-    "1": 2700,
+    "1": 2701,
     "2": 1106,
     "3": 19,
     "4": 20,
-    "5": 114,
-    "6": 294,
+    "5": 115,
+    "6": 295,
     "7": 22,
     "8": 12,
     "9": 49,
@@ -28867,7 +28907,7 @@
     "12": 11,
     "13": 11,
     "14": 5,
-    "15": 38,
+    "15": 39,
     "16": 13,
     "17": 42,
     "18": 11,
@@ -28885,7 +28925,7 @@
     "20": 322,
     "24": 21,
     "41": 11,
-    "42": 937,
+    "42": 938,
     "55": 110,
     "43": 116,
     "50": 9,
