@@ -28890,11 +28890,27 @@
       "path": "ivr2:/1/42/937.wav",
       "filename_stem": "937",
       "uploaded_at": "2026-12-01T12:21:40.438219+00:00"
+    },
+    "geekonomy:geekonomy.podbean.com/683a6c5a-1596-3dfb-9f45-4a0a5d682220": {
+      "podcast_id": "geekonomy",
+      "title": "פרק #1281 - אלדד קובנלץ ותאגיד השידור",
+      "status": "uploaded",
+      "path": "ivr2:/1/2/1106.wav",
+      "filename_stem": "1106",
+      "uploaded_at": "2026-12-01T21:16:24.968451+00:00"
+    },
+    "haim_aherim:3ab9df0a-35f3-47d2-9550-b513015c4804": {
+      "podcast_id": "haim_aherim",
+      "title": "חיים של אחרים | 01.12.26",
+      "status": "uploaded",
+      "path": "ivr2:/1/17/42.wav",
+      "filename_stem": "42",
+      "uploaded_at": "2026-12-01T21:17:14.087710+00:00"
     }
   },
   "next_numbers": {
     "1": 2701,
-    "2": 1106,
+    "2": 1107,
     "3": 19,
     "4": 20,
     "5": 115,
@@ -28909,7 +28925,7 @@
     "14": 5,
     "15": 39,
     "16": 13,
-    "17": 42,
+    "17": 43,
     "18": 11,
     "19": 11,
     "21": 266,
