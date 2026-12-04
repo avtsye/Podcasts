@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:55:18.850486+00:00",
+  "updated_at": "2026-12-04T23:50:54.822735+00:00",
   "podcasts": [
     {
       "id": "ehad_beyom",
@@ -9,7 +9,7 @@
       "yemos_branch": "1",
       "category": "חדשות ואקטואליה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:34.923328+00:00",
+      "last_checked": "2026-12-04T19:09:55.762225+00:00",
       "episode_count": 1390
     },
     {
@@ -20,7 +20,7 @@
       "yemos_branch": "2",
       "category": "טכנולוגיה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:36.636916+00:00",
+      "last_checked": "2026-12-04T19:09:57.394004+00:00",
       "episode_count": 999
     },
     {
@@ -31,7 +31,7 @@
       "yemos_branch": "3",
       "category": "תרבות ופנאי",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:37.339616+00:00",
+      "last_checked": "2026-12-04T19:09:58.028992+00:00",
       "episode_count": 507
     },
     {
@@ -42,7 +42,7 @@
       "yemos_branch": "4",
       "category": "טכנולוגיה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:38.145756+00:00",
+      "last_checked": "2026-12-04T19:09:58.727162+00:00",
       "episode_count": 186
     },
     {
@@ -53,7 +53,7 @@
       "yemos_branch": "5",
       "category": "תרבות ופנאי",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:38.690889+00:00",
+      "last_checked": "2026-12-04T19:09:59.250042+00:00",
       "episode_count": 177
     },
     {
@@ -64,7 +64,7 @@
       "yemos_branch": "6",
       "category": "טכנולוגיה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:40.233023+00:00",
+      "last_checked": "2026-12-04T19:10:00.496832+00:00",
       "episode_count": 435
     },
     {
@@ -75,7 +75,7 @@
       "yemos_branch": "7",
       "category": "כלכלה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:40.587520+00:00",
+      "last_checked": "2026-12-04T19:10:01.151429+00:00",
       "episode_count": 100
     },
     {
@@ -86,7 +86,7 @@
       "yemos_branch": "8",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:41.182344+00:00",
+      "last_checked": "2026-12-04T19:10:01.838464+00:00",
       "episode_count": 297
     },
     {
@@ -97,7 +97,7 @@
       "yemos_branch": "9",
       "category": "תרבות ופנאי",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:41.518627+00:00",
+      "last_checked": "2026-12-04T19:10:02.609354+00:00",
       "episode_count": 48
     },
     {
@@ -108,7 +108,7 @@
       "yemos_branch": "10",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:41.873280+00:00",
+      "last_checked": "2026-12-04T19:10:02.985131+00:00",
       "episode_count": 151
     },
     {
@@ -119,7 +119,7 @@
       "yemos_branch": "11",
       "category": "מדע",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:42.164849+00:00",
+      "last_checked": "2026-12-04T19:10:03.314386+00:00",
       "episode_count": 65
     },
     {
@@ -130,7 +130,7 @@
       "yemos_branch": "12",
       "category": "טכנולוגיה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:42.427012+00:00",
+      "last_checked": "2026-12-04T19:10:03.594536+00:00",
       "episode_count": 20
     },
     {
@@ -141,7 +141,7 @@
       "yemos_branch": "13",
       "category": "כלכלה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:42.675905+00:00",
+      "last_checked": "2026-12-04T19:10:03.868124+00:00",
       "episode_count": 20
     },
     {
@@ -152,7 +152,7 @@
       "yemos_branch": "14",
       "category": "כלכלה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:56:42.926634+00:00",
+      "last_checked": "2026-12-04T19:10:04.248034+00:00",
       "episode_count": 4
     },
     {
@@ -163,7 +163,7 @@
       "yemos_branch": "15",
       "category": "חדשות ואקטואליה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:01.262728+00:00",
+      "last_checked": "2026-12-04T19:10:04.628207+00:00",
       "episode_count": 100
     },
     {
@@ -174,7 +174,7 @@
       "yemos_branch": "16",
       "category": "טכנולוגיה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:01.654194+00:00",
+      "last_checked": "2026-12-04T19:10:04.911963+00:00",
       "episode_count": 12
     },
     {
@@ -185,7 +185,7 @@
       "yemos_branch": "17",
       "category": "תרבות ופנאי",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:02.739420+00:00",
+      "last_checked": "2026-12-04T19:10:06.041797+00:00",
       "episode_count": 1206
     },
     {
@@ -196,7 +196,7 @@
       "yemos_branch": "18",
       "category": "כלכלה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:02.995807+00:00",
+      "last_checked": "2026-12-04T19:10:06.315468+00:00",
       "episode_count": 11
     },
     {
@@ -207,7 +207,7 @@
       "yemos_branch": "19",
       "category": "כלכלה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:03.310887+00:00",
+      "last_checked": "2026-12-04T19:10:06.694909+00:00",
       "episode_count": 81
     },
     {
@@ -218,7 +218,7 @@
       "yemos_branch": "20",
       "category": "חדשות ואקטואליה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:03.795203+00:00",
+      "last_checked": "2026-12-04T19:10:07.201546+00:00",
       "episode_count": 319
     },
     {
@@ -229,7 +229,7 @@
       "yemos_branch": "21",
       "category": "מדע",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:04.137128+00:00",
+      "last_checked": "2026-12-04T19:10:07.552997+00:00",
       "episode_count": 119
     },
     {
@@ -240,7 +240,7 @@
       "yemos_branch": "22",
       "category": "טכנולוגיה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:04.402325+00:00",
+      "last_checked": "2026-12-04T19:10:07.792973+00:00",
       "episode_count": 23
     },
     {
@@ -251,7 +251,7 @@
       "yemos_branch": "23",
       "category": "תרבות ופנאי",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:04.806603+00:00",
+      "last_checked": "2026-12-04T19:10:08.298065+00:00",
       "episode_count": 272
     },
     {
@@ -262,7 +262,7 @@
       "yemos_branch": "24",
       "category": "תרבות ופנאי",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:05.878464+00:00",
+      "last_checked": "2026-12-04T19:10:09.449506+00:00",
       "episode_count": 437
     },
     {
@@ -273,7 +273,7 @@
       "yemos_branch": "25",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:06.133532+00:00",
+      "last_checked": "2026-12-04T19:10:09.724560+00:00",
       "episode_count": 8
     },
     {
@@ -284,7 +284,7 @@
       "yemos_branch": "26",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:07.768479+00:00",
+      "last_checked": "2026-12-04T19:10:11.278481+00:00",
       "episode_count": 300
     },
     {
@@ -295,7 +295,7 @@
       "yemos_branch": "27",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:08.877175+00:00",
+      "last_checked": "2026-12-04T19:10:12.677244+00:00",
       "episode_count": 288
     },
     {
@@ -306,7 +306,7 @@
       "yemos_branch": "37",
       "category": "תרבות ופנאי",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:09.613938+00:00",
+      "last_checked": "2026-12-04T19:10:13.357111+00:00",
       "episode_count": 38
     },
     {
@@ -317,7 +317,7 @@
       "yemos_branch": "38",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:10.358777+00:00",
+      "last_checked": "2026-12-04T19:10:13.775285+00:00",
       "episode_count": 31
     },
     {
@@ -328,7 +328,7 @@
       "yemos_branch": "39",
       "category": "תרבות ופנאי",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:10.765937+00:00",
+      "last_checked": "2026-12-04T19:10:13.925641+00:00",
       "episode_count": 8
     },
     {
@@ -339,7 +339,7 @@
       "yemos_branch": "40",
       "category": "תרבות ופנאי",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:11.260440+00:00",
+      "last_checked": "2026-12-04T19:10:14.317517+00:00",
       "episode_count": 6
     },
     {
@@ -350,7 +350,7 @@
       "yemos_branch": "41",
       "category": "מדע",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:11.738168+00:00",
+      "last_checked": "2026-12-04T19:10:14.714439+00:00",
       "episode_count": 18
     },
     {
@@ -361,7 +361,7 @@
       "yemos_branch": "42",
       "category": "מדע",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:13.862091+00:00",
+      "last_checked": "2026-12-04T19:10:16.809293+00:00",
       "episode_count": 1901
     },
     {
@@ -372,7 +372,7 @@
       "yemos_branch": "43",
       "category": "טכנולוגיה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:14.570799+00:00",
+      "last_checked": "2026-12-04T19:10:17.907433+00:00",
       "episode_count": 206
     },
     {
@@ -383,7 +383,7 @@
       "yemos_branch": "44",
       "category": "מדע",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:14.826377+00:00",
+      "last_checked": "2026-12-04T19:10:18.265659+00:00",
       "episode_count": 19
     },
     {
@@ -394,7 +394,7 @@
       "yemos_branch": "45",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:16.356321+00:00",
+      "last_checked": "2026-12-04T19:10:19.575731+00:00",
       "episode_count": 316
     },
     {
@@ -405,7 +405,7 @@
       "yemos_branch": "46",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:16.640017+00:00",
+      "last_checked": "2026-12-04T19:10:19.830347+00:00",
       "episode_count": 30
     },
     {
@@ -416,7 +416,7 @@
       "yemos_branch": "47",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:16.970121+00:00",
+      "last_checked": "2026-12-04T19:10:20.179016+00:00",
       "episode_count": 224
     },
     {
@@ -427,7 +427,7 @@
       "yemos_branch": "48",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:17.220288+00:00",
+      "last_checked": "2026-12-04T19:10:20.355486+00:00",
       "episode_count": 50
     },
     {
@@ -438,7 +438,7 @@
       "yemos_branch": "49",
       "category": "היסטוריה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:17.954201+00:00",
+      "last_checked": "2026-12-04T19:10:21.041912+00:00",
       "episode_count": 101
     },
     {
@@ -449,7 +449,7 @@
       "yemos_branch": "50",
       "category": "כלכלה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:18.795576+00:00",
+      "last_checked": "2026-12-04T19:10:21.985192+00:00",
       "episode_count": 510
     },
     {
@@ -460,7 +460,7 @@
       "yemos_branch": "51",
       "category": "כלכלה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:19.424954+00:00",
+      "last_checked": "2026-12-04T19:10:22.931598+00:00",
       "episode_count": 172
     },
     {
@@ -471,7 +471,7 @@
       "yemos_branch": "52",
       "category": "מדע",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:19.911735+00:00",
+      "last_checked": "2026-12-04T19:10:23.375668+00:00",
       "episode_count": 88
     },
     {
@@ -482,7 +482,7 @@
       "yemos_branch": "53",
       "category": "מדע",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:20.205544+00:00",
+      "last_checked": "2026-12-04T19:10:23.689823+00:00",
       "episode_count": 113
     },
     {
@@ -493,7 +493,7 @@
       "yemos_branch": "54",
       "category": "מדע",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:20.569914+00:00",
+      "last_checked": "2026-12-04T19:10:24.042071+00:00",
       "episode_count": 183
     },
     {
@@ -504,7 +504,7 @@
       "yemos_branch": "55",
       "category": "טכנולוגיה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:21.126909+00:00",
+      "last_checked": "2026-12-04T19:10:24.624490+00:00",
       "episode_count": 194
     },
     {
@@ -515,7 +515,7 @@
       "yemos_branch": "56",
       "category": "היסטוריה ופוליטיקה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:21.317256+00:00",
+      "last_checked": "2026-12-04T19:10:24.802734+00:00",
       "episode_count": 33
     },
     {
@@ -526,7 +526,7 @@
       "yemos_branch": "57",
       "category": "היסטוריה ופוליטיקה",
       "feed_error": "",
-      "last_checked": "2026-12-04T09:58:21.877120+00:00",
+      "last_checked": "2026-12-04T19:10:25.408630+00:00",
       "episode_count": 10
     }
   ],
