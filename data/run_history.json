@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-03T18:51:47.791316+00:00",
+  "updated_at": "2026-12-04T08:21:17.629405+00:00",
   "runs": [
+    {
+      "run_id": "47296422413",
+      "run_number": "588",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-12-04T08:21:17.629405+00:00",
+      "israel_time": "04/12/2026 10:21",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47296422413",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "ראיתי שמעתי: מוש בן ארי",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2703.wav"
+          ],
+          "drive_filename": "ראיתי שמעתי_ מוש בן ארי.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1plli0LSUdnBDry1l-wvzRewCLIZ0lBna/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2703.wav"
+        },
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1282 - שירי פיין-גרוסמן ועסקים באפריקה",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1107.wav"
+          ],
+          "drive_filename": "פרק #1282 - שירי פיין-גרוסמן ועסקים באפריקה.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/1PTSiQI7IWcT9BIeefqshiDQjP6fvdKG0/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1107.wav"
+        }
+      ]
+    },
     {
       "run_id": "47178362473",
       "run_number": "587",
@@ -2562,20 +2601,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43625026362",
-      "items": []
-    },
-    {
-      "run_id": "43618316698",
-      "run_number": "488",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-14T16:57:01.271959+00:00",
-      "israel_time": "14/11/2026 18:57",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43618316698",
       "items": []
     }
   ]
