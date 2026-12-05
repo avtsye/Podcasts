@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-05T01:52:02.475508+00:00",
+  "updated_at": "2026-12-05T07:54:17.703721+00:00",
   "runs": [
+    {
+      "run_id": "47496297240",
+      "run_number": "594",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-12-05T07:54:17.703721+00:00",
+      "israel_time": "05/12/2026 09:54",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47496297240",
+      "items": []
+    },
     {
       "run_id": "47463980311",
       "run_number": "593",
@@ -2564,57 +2578,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43706839081",
       "items": []
-    },
-    {
-      "run_id": "43691949288",
-      "run_number": "494",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-15T07:55:23.070540+00:00",
-      "israel_time": "15/11/2026 09:55",
-      "uploads": 3,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43691949288",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "הפלונטר האיראני",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2686.wav"
-          ],
-          "drive_filename": "הפלונטר האיראני.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1UNJHTTQQuf84anDN_igjGaKvNfNXhQAh/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2686.wav"
-        },
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "תנו לי הרבה שיער ארוך ונהדר",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/927.wav"
-          ],
-          "drive_filename": "תנו לי הרבה שיער ארוך ונהדר.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/1v6TQFSF1KujTw6zQcEVRZIAf_nWh2BR2/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/927.wav"
-        },
-        {
-          "podcast": "פשוט AI",
-          "title": "איך בכלל עובדת כל הבינה המלאכותית הזו ומהם מודלים מקומיים? ⏪ | פרק 193 עם רני אלבג",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/55/107.wav"
-          ],
-          "drive_filename": "איך בכלל עובדת כל הבינה המלאכותית הזו ומהם מודלים מקומיים_ ⏪ _ פרק 193 עם רני אלבג.mp3",
-          "drive_folder": "פשוט AI",
-          "drive_url": "https://drive.google.com/file/d/1pWc0_F7RCbqeBpsbdhq0VoRBSRyGvNS3/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/55/107.wav"
-        }
-      ]
     }
   ]
 }
