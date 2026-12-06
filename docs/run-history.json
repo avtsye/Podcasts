@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-06T03:50:50.078410+00:00",
+  "updated_at": "2026-12-06T10:30:29.463732+00:00",
   "runs": [
+    {
+      "run_id": "47638586533",
+      "run_number": "601",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-06T10:30:29.463732+00:00",
+      "israel_time": "06/12/2026 12:30",
+      "uploads": 3,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47638586533",
+      "items": [
+        {
+          "podcast": "מגזין מעריב",
+          "title": "עורכת הדין של בכירי עולם הפשע על תיקי נתניהו: \"זה מפתיע אתכם?\"",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/40.wav"
+          ],
+          "drive_filename": "עורכת הדין של בכירי עולם הפשע על תיקי נתניהו_ _זה מפתיע אתכם_.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1BMb8CXZnM35m-WtDWBrltKQ8vnWGKE82/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/40.wav"
+        },
+        {
+          "podcast": "The CX PODCAST",
+          "title": "\"תפיסת השירות שלנו נשענת על 103 - המספר שכל בית בישראל מכיר\"",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/16/13.wav"
+          ],
+          "drive_filename": "_תפיסת השירות שלנו נשענת על 103 - המספר שכל בית בישראל מכיר_.mp3",
+          "drive_folder": "The CX PODCAST",
+          "drive_url": "https://drive.google.com/file/d/1HMV_OP-EyqAYrNLp8Z5KNeTTlGywnnFM/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/16/13.wav"
+        },
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "יש לי חור שחור בצורה שלך",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/42/939.wav"
+          ],
+          "drive_filename": "יש לי חור שחור בצורה שלך.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/1vybMF6wqErtR5z4uI-GNmAzdkiW3A4io/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/42/939.wav"
+        }
+      ]
+    },
     {
       "run_id": "47605087988",
       "run_number": "600",
@@ -2548,33 +2599,6 @@
           "drive_folder": "עושים תוכנה",
           "drive_url": "https://drive.google.com/file/d/1XaMiZeIi8kr1IklT7lygm6s2LnEUF5qU/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/43/114.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "43794172322",
-      "run_number": "501",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-16T02:47:38.700375+00:00",
-      "israel_time": "16/11/2026 04:47",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43794172322",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "לוד על סף פיצוץ",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2687.wav"
-          ],
-          "drive_filename": "לוד על סף פיצוץ.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1LWJVisH-S7d_al6NLG5cLoSA6MZmgV-0/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2687.wav"
         }
       ]
     }
