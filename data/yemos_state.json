@@ -29090,10 +29090,34 @@
       "path": "ivr2:/1/2/1108.wav",
       "filename_stem": "1108",
       "uploaded_at": "2026-12-07T01:54:55.839657+00:00"
+    },
+    "ehad_beyom:404e08dc-011e-4950-b9fc-b5180181b9dd": {
+      "podcast_id": "ehad_beyom",
+      "title": "עלה בידו",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2705.wav",
+      "filename_stem": "2705",
+      "uploaded_at": "2026-12-07T11:40:14.757865+00:00"
+    },
+    "three_who_know:1f646b8e-5abd-4c72-a117-b51900737ef6": {
+      "podcast_id": "three_who_know",
+      "title": "השגחה עליונה מעלי תמיד שומרת",
+      "status": "uploaded",
+      "path": "ivr2:/1/42/940.wav",
+      "filename_stem": "940",
+      "uploaded_at": "2026-12-07T11:41:06.272180+00:00"
+    },
+    "osim_heshbon:https://api.spreaker.com/episode/76884534": {
+      "podcast_id": "osim_heshbon",
+      "title": "מונופולים ובינה מלאכותית: עידן אפליית המחירים המושלמת? [עושים חשבון]",
+      "status": "uploaded",
+      "path": "ivr2:/1/51/5.wav",
+      "filename_stem": "5",
+      "uploaded_at": "2026-12-07T11:41:53.369815+00:00"
     }
   },
   "next_numbers": {
-    "1": 2705,
+    "1": 2706,
     "2": 1109,
     "3": 21,
     "4": 20,
@@ -29125,12 +29149,12 @@
     "20": 323,
     "24": 22,
     "41": 11,
-    "42": 940,
+    "42": 941,
     "55": 111,
     "43": 116,
     "50": 11,
     "52": 4,
-    "51": 5,
+    "51": 6,
     "56": 34,
     "46": 2,
     "54": 3

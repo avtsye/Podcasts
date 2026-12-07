@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-07T01:55:23.923987+00:00",
+  "updated_at": "2026-12-07T11:42:01.039852+00:00",
   "runs": [
+    {
+      "run_id": "47812241677",
+      "run_number": "606",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-07T11:42:01.039852+00:00",
+      "israel_time": "07/12/2026 13:42",
+      "uploads": 3,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47812241677",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "עלה בידו",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2705.wav"
+          ],
+          "drive_filename": "עלה בידו.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1c_mCJPA-Ln-mvaPNmvqUM9dORZxtMRig/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2705.wav"
+        },
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "השגחה עליונה מעלי תמיד שומרת",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/42/940.wav"
+          ],
+          "drive_filename": "השגחה עליונה מעלי תמיד שומרת.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/1hkPfTXEkvMvEnY6qvTjNLHFlAJlAN213/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/42/940.wav"
+        },
+        {
+          "podcast": "עושים חשבון",
+          "title": "מונופולים ובינה מלאכותית: עידן אפליית המחירים המושלמת? [עושים חשבון]",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/51/5.wav"
+          ],
+          "drive_filename": "מונופולים ובינה מלאכותית_ עידן אפליית המחירים המושלמת_ [עושים חשבון].mp3",
+          "drive_folder": "עושים חשבון",
+          "drive_url": "https://drive.google.com/file/d/1c4A73EnezlJcJBKbagThyRxDHljnz_64/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/51/5.wav"
+        }
+      ]
+    },
     {
       "run_id": "47731956904",
       "run_number": "605",
@@ -2576,20 +2627,6 @@
           "yemos_path": "ivr2:/1/6/292.wav"
         }
       ]
-    },
-    {
-      "run_id": "43990778658",
-      "run_number": "506",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-17T00:50:26.946290+00:00",
-      "israel_time": "17/11/2026 02:50",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43990778658",
-      "items": []
     }
   ]
 }
