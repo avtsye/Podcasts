@@ -29082,11 +29082,19 @@
       "path": "ivr2:/1/17/44.wav",
       "filename_stem": "44",
       "uploaded_at": "2026-12-06T21:20:53.679032+00:00"
+    },
+    "geekonomy:geekonomy.podbean.com/869916d1-311a-3e78-9192-eaf56ef20461": {
+      "podcast_id": "geekonomy",
+      "title": "פרק #1283 - ד״ר מייק ארליכסון",
+      "status": "uploaded",
+      "path": "ivr2:/1/2/1108.wav",
+      "filename_stem": "1108",
+      "uploaded_at": "2026-12-07T01:54:55.839657+00:00"
     }
   },
   "next_numbers": {
     "1": 2705,
-    "2": 1108,
+    "2": 1109,
     "3": 21,
     "4": 20,
     "5": 115,

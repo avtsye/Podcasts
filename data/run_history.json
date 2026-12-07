@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-06T21:21:19.089871+00:00",
+  "updated_at": "2026-12-07T01:55:23.923987+00:00",
   "runs": [
+    {
+      "run_id": "47731956904",
+      "run_number": "605",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-07T01:55:23.923987+00:00",
+      "israel_time": "07/12/2026 03:55",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47731956904",
+      "items": [
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1283 - ד״ר מייק ארליכסון",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1108.wav"
+          ],
+          "drive_filename": "פרק #1283 - ד״ר מייק ארליכסון.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/1CkoXMIlRviVKbOUTuL3_NOG128dNQw3Q/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1108.wav"
+        }
+      ]
+    },
     {
       "run_id": "47703166537",
       "run_number": "604",
@@ -2563,33 +2590,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43990778658",
       "items": []
-    },
-    {
-      "run_id": "43967353939",
-      "run_number": "505",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-16T22:11:34.109511+00:00",
-      "israel_time": "17/11/2026 00:11",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/43967353939",
-      "items": [
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 16.11.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/34.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 16.11.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1GYZ7aWASWfrn47rgthx1EWyopawZ5fXR/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/34.wav"
-        }
-      ]
     }
   ]
 }
