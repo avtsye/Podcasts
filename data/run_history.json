@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-08T02:08:03.661786+00:00",
+  "updated_at": "2026-12-08T02:08:51.507969+00:00",
   "runs": [
+    {
+      "run_id": "47968258725",
+      "run_number": "608",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-08T02:08:51.507969+00:00",
+      "israel_time": "08/12/2026 04:08",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47968258725",
+      "items": []
+    },
     {
       "run_id": "47968089260",
       "run_number": "607",
@@ -2588,33 +2602,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44103672920",
       "items": []
-    },
-    {
-      "run_id": "44051086802",
-      "run_number": "508",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-17T08:58:29.426551+00:00",
-      "israel_time": "17/11/2026 10:58",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44051086802",
-      "items": [
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "אומרים שבלי רע אין טוב",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/929.wav"
-          ],
-          "drive_filename": "אומרים שבלי רע אין טוב.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/17Am3EZC1hb4orZ4YtoxIxzczs4naPdlP/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/929.wav"
-        }
-      ]
     }
   ]
 }
