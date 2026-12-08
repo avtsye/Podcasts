@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-08T02:08:51.507969+00:00",
+  "updated_at": "2026-12-08T13:23:53.047641+00:00",
   "runs": [
+    {
+      "run_id": "48068718349",
+      "run_number": "609",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-08T13:23:53.047641+00:00",
+      "israel_time": "08/12/2026 15:23",
+      "uploads": 5,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48068718349",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "וורן באפט: האורקל מאומהה",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2706.wav"
+          ],
+          "drive_filename": "וורן באפט_ האורקל מאומהה.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1nG1ONwxz_w2DSKu9GaO9lwu1EhofmR0Z/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2706.wav"
+        },
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1284 - ג׳וש בריינר",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1109.wav"
+          ],
+          "drive_filename": "פרק #1284 - ג׳וש בריינר.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/1tOJV3DxNhrZKUsG07dOW-TrTRAFj5-Rd/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1109.wav"
+        },
+        {
+          "podcast": "Startup for Startup",
+          "title": "הפלייבוק החדש: תובנות של פאונדר על גיוס כסף בעידן ה-AI (אלון ארבץ, PointFive)",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/6/295.wav"
+          ],
+          "drive_filename": "הפלייבוק החדש_ תובנות של פאונדר על גיוס כסף בעידן ה-AI (אלון ארבץ, PointFive).mp3",
+          "drive_folder": "Startup for Startup",
+          "drive_url": "https://drive.google.com/file/d/13F_ARe4Q59WFRhjjQK4ArsVudhpJRBsq/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/6/295.wav"
+        },
+        {
+          "podcast": "מגזין מעריב",
+          "title": "הנרי השני - עם טל בן חיים | מחצית בשכונה, פרק 69",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/41.wav"
+          ],
+          "drive_filename": "הנרי השני - עם טל בן חיים _ מחצית בשכונה, פרק 69.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1kZ6vP4DkXS0MEIdMdTPmAwxuMsjT6j1h/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/41.wav"
+        },
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "בירה אחת איתי",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/42/941.wav"
+          ],
+          "drive_filename": "בירה אחת איתי.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/1YodODGMxOoUoHZx392FYyPEkw_wnr4B9/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/42/941.wav"
+        }
+      ]
+    },
     {
       "run_id": "47968258725",
       "run_number": "608",
@@ -2588,20 +2663,6 @@
           "yemos_path": "ivr2:/1/50/7.wav"
         }
       ]
-    },
-    {
-      "run_id": "44103672920",
-      "run_number": "509",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-17T14:30:24.168268+00:00",
-      "israel_time": "17/11/2026 16:30",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44103672920",
-      "items": []
     }
   ]
 }

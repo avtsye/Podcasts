@@ -29122,15 +29122,55 @@
       "path": "ivr2:/1/17/45.wav",
       "filename_stem": "45",
       "uploaded_at": "2026-12-08T02:07:38.041669+00:00"
+    },
+    "ehad_beyom:11745f23-7058-4cf0-9116-b51a00197fe2": {
+      "podcast_id": "ehad_beyom",
+      "title": "וורן באפט: האורקל מאומהה",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2706.wav",
+      "filename_stem": "2706",
+      "uploaded_at": "2026-12-08T13:19:07.134744+00:00"
+    },
+    "geekonomy:geekonomy.podbean.com/fe609e2b-bde8-3151-a06e-2f765cdead09": {
+      "podcast_id": "geekonomy",
+      "title": "פרק #1284 - ג׳וש בריינר",
+      "status": "uploaded",
+      "path": "ivr2:/1/2/1109.wav",
+      "filename_stem": "1109",
+      "uploaded_at": "2026-12-08T13:20:53.231255+00:00"
+    },
+    "startup_for_startup:9dcfa020-2839-4816-810d-b51900848095": {
+      "podcast_id": "startup_for_startup",
+      "title": "הפלייבוק החדש: תובנות של פאונדר על גיוס כסף בעידן ה-AI (אלון ארבץ, PointFive)",
+      "status": "uploaded",
+      "path": "ivr2:/1/6/295.wav",
+      "filename_stem": "295",
+      "uploaded_at": "2026-12-08T13:21:50.326600+00:00"
+    },
+    "maariv_magazine:1e4cce28-62c9-45fe-9a84-b51a009bf903": {
+      "podcast_id": "maariv_magazine",
+      "title": "הנרי השני - עם טל בן חיים | מחצית בשכונה, פרק 69",
+      "status": "uploaded",
+      "path": "ivr2:/1/15/41.wav",
+      "filename_stem": "41",
+      "uploaded_at": "2026-12-08T13:22:58.518189+00:00"
+    },
+    "three_who_know:3ba6f7be-9b07-4b5d-9cfb-b51a00692628": {
+      "podcast_id": "three_who_know",
+      "title": "בירה אחת איתי",
+      "status": "uploaded",
+      "path": "ivr2:/1/42/941.wav",
+      "filename_stem": "941",
+      "uploaded_at": "2026-12-08T13:23:41.576780+00:00"
     }
   },
   "next_numbers": {
-    "1": 2706,
-    "2": 1109,
+    "1": 2707,
+    "2": 1110,
     "3": 21,
     "4": 20,
     "5": 115,
-    "6": 295,
+    "6": 296,
     "7": 23,
     "8": 12,
     "9": 49,
@@ -29139,7 +29179,7 @@
     "12": 11,
     "13": 11,
     "14": 5,
-    "15": 41,
+    "15": 42,
     "16": 14,
     "17": 46,
     "18": 11,
@@ -29157,7 +29197,7 @@
     "20": 323,
     "24": 22,
     "41": 11,
-    "42": 941,
+    "42": 942,
     "55": 111,
     "43": 116,
     "50": 11,
