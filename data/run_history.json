@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-08T13:23:53.047641+00:00",
+  "updated_at": "2026-12-08T13:24:58.494928+00:00",
   "runs": [
+    {
+      "run_id": "48068754258",
+      "run_number": "610",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-08T13:24:58.494928+00:00",
+      "israel_time": "08/12/2026 15:24",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48068754258",
+      "items": []
+    },
     {
       "run_id": "48068718349",
       "run_number": "609",
@@ -2622,45 +2636,6 @@
           "drive_folder": "הנוסע המתמיד עם נדב יעקבי",
           "drive_url": "https://drive.google.com/file/d/1O6JUcxrlNdX95v-GbYyWWRg_och3KuCA/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/23/19.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "44146955378",
-      "run_number": "510",
-      "event": "repository_dispatch",
-      "status": "failure",
-      "utc_time": "2026-11-17T18:26:25.574839+00:00",
-      "israel_time": "17/11/2026 20:26",
-      "uploads": 2,
-      "feed_errors": 1,
-      "target_errors": 1,
-      "partial": true,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44146955378",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1275 - עבד אבו שחאדה",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1100.wav"
-          ],
-          "drive_filename": "פרק #1275 - עבד אבו שחאדה.mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/1e99-eSDq6vZVSkRUs1EBOUe3HGNYzTrD/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1100.wav"
-        },
-        {
-          "podcast": "הצוללת",
-          "title": "הקשר בין פרשת אנבידיה לפנסיה שלכם והאמונה בכלכלת ישראל: שיחה עם אבנר סטפק",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/50/7.wav"
-          ],
-          "drive_filename": "הקשר בין פרשת אנבידיה לפנסיה שלכם והאמונה בכלכלת ישראל_ שיחה עם אבנר סטפק.mp3",
-          "drive_folder": "הצוללת",
-          "drive_url": "https://drive.google.com/file/d/1CaDlaxBj7A5ppCZT63XdnbwbF_rKFTNt/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/50/7.wav"
         }
       ]
     }
