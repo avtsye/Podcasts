@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-07T11:42:01.039852+00:00",
+  "updated_at": "2026-12-08T02:08:03.661786+00:00",
   "runs": [
+    {
+      "run_id": "47968089260",
+      "run_number": "607",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-12-08T02:08:03.661786+00:00",
+      "israel_time": "08/12/2026 04:08",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47968089260",
+      "items": [
+        {
+          "podcast": "חיים של אחרים",
+          "title": "חיים של אחרים | 07.12.26",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/17/45.wav"
+          ],
+          "drive_filename": "חיים של אחרים _ 07.12.26.mp3",
+          "drive_folder": "חיים של אחרים",
+          "drive_url": "https://drive.google.com/file/d/1b_7336T79lvIRSHc47j5KRTNFPK6Fb14/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/17/45.wav"
+        }
+      ]
+    },
     {
       "run_id": "47812241677",
       "run_number": "606",
@@ -2586,45 +2613,6 @@
           "drive_folder": "שלושה שיודעים",
           "drive_url": "https://drive.google.com/file/d/17Am3EZC1hb4orZ4YtoxIxzczs4naPdlP/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/42/929.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "44017805840",
-      "run_number": "507",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-17T04:33:34.345700+00:00",
-      "israel_time": "17/11/2026 06:33",
-      "uploads": 2,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44017805840",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "המוסד של גופמן",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2688.wav"
-          ],
-          "drive_filename": "המוסד של גופמן.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1WSkbyEQPSZj1k69mS-iZyGhf1s4hXuom/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2688.wav"
-        },
-        {
-          "podcast": "Startup for Startup",
-          "title": "הפלייבוק החדש: כמה קל להחליף את הסטארטאפ שלי מחר בבוקר?",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/6/292.wav"
-          ],
-          "drive_filename": "הפלייבוק החדש_ כמה קל להחליף את הסטארטאפ שלי מחר בבוקר_.mp3",
-          "drive_folder": "Startup for Startup",
-          "drive_url": "https://drive.google.com/file/d/1e6BjS4Mq70VQo2Ma0mRVMOIJMQ0DR4vw/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/6/292.wav"
         }
       ]
     }
