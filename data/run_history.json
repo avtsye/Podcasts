@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-08T13:24:58.494928+00:00",
+  "updated_at": "2026-12-09T00:19:03.225022+00:00",
   "runs": [
+    {
+      "run_id": "48194493200",
+      "run_number": "611",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-09T00:19:03.225022+00:00",
+      "israel_time": "09/12/2026 02:19",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48194493200",
+      "items": [
+        {
+          "podcast": "מגזין מעריב",
+          "title": "מעל הליגה - פרק 56 | מסכמים סיבוב ראשון בליגת העל",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/42.wav"
+          ],
+          "drive_filename": "מעל הליגה - פרק 56 _ מסכמים סיבוב ראשון בליגת העל.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1slKPmfBa87Cos1EwO2FoIslXvE-kAUIl/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/42.wav"
+        },
+        {
+          "podcast": "חיים של אחרים",
+          "title": "חיים של אחרים | 08.12.26",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/17/46.wav"
+          ],
+          "drive_filename": "חיים של אחרים _ 08.12.26.mp3",
+          "drive_folder": "חיים של אחרים",
+          "drive_url": "https://drive.google.com/file/d/1w-3N9XXO7uOYn-V423nxuD4Gr_EhZMWw/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/17/46.wav"
+        }
+      ]
+    },
     {
       "run_id": "48068754258",
       "run_number": "610",
@@ -2599,45 +2638,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44213943769",
       "items": []
-    },
-    {
-      "run_id": "44194616614",
-      "run_number": "511",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-17T22:57:16.343011+00:00",
-      "israel_time": "18/11/2026 00:57",
-      "uploads": 2,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44194616614",
-      "items": [
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 17.11.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/35.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 17.11.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1jJhgKo3E3qoCIAT4ncuhbZiPBJyb5DmV/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/35.wav"
-        },
-        {
-          "podcast": "הנוסע המתמיד עם נדב יעקבי",
-          "title": "הסיפור המיוחד של אמדספור",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/23/19.wav"
-          ],
-          "drive_filename": "הסיפור המיוחד של אמדספור.mp3",
-          "drive_folder": "הנוסע המתמיד עם נדב יעקבי",
-          "drive_url": "https://drive.google.com/file/d/1O6JUcxrlNdX95v-GbYyWWRg_och3KuCA/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/23/19.wav"
-        }
-      ]
     }
   ]
 }
