@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-09T00:47:44.218927+00:00",
+  "updated_at": "2026-12-09T11:43:42.695679+00:00",
   "runs": [
+    {
+      "run_id": "48293789540",
+      "run_number": "613",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-09T11:43:42.695679+00:00",
+      "israel_time": "09/12/2026 13:43",
+      "uploads": 5,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48293789540",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "מה עושים חיילים אלבנים בעזה?",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2707.wav"
+          ],
+          "drive_filename": "מה עושים חיילים אלבנים בעזה_.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1HvLNdXEZ_VSGdPJs9__nrWVPe5BsTjwv/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2707.wav"
+        },
+        {
+          "podcast": "חיות כיס",
+          "title": "פרק 369: נקמת הדונאטס",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/3/21.wav"
+          ],
+          "drive_filename": "פרק 369_ נקמת הדונאטס.mp3",
+          "drive_folder": "חיות כיס",
+          "drive_url": "https://drive.google.com/file/d/13Y2SpUon8Zu9hwJTDDV5rMdvU5sL0L1g/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/3/21.wav"
+        },
+        {
+          "podcast": "בזמן שעבדתם",
+          "title": "מהפכת הקניות שעוד לא קרתה",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/20/323.wav"
+          ],
+          "drive_filename": "מהפכת הקניות שעוד לא קרתה.mp3",
+          "drive_folder": "בזמן שעבדתם",
+          "drive_url": "https://drive.google.com/file/d/1HqeFkWVj9lg6x3pEaTLBgNRJJkF8QgoP/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/20/323.wav"
+        },
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "אני (לא) שומע שוב ברגעי השלווה",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/42/942.wav"
+          ],
+          "drive_filename": "אני (לא) שומע שוב ברגעי השלווה.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/1IKJnKzTc_ca2CBBN3N2PrcLBgLF96j9w/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/42/942.wav"
+        },
+        {
+          "podcast": "הצוללת",
+          "title": "איך נקלטו מאות פצועי מלחמה בקמפוס אחד? | פרק 397",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/50/11.wav"
+          ],
+          "drive_filename": "איך נקלטו מאות פצועי מלחמה בקמפוס אחד_ _ פרק 397.mp3",
+          "drive_folder": "הצוללת",
+          "drive_url": "https://drive.google.com/file/d/1tipmf8Vzl7zq2YB1Hn6jttBCqliBumvR/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/50/11.wav"
+        }
+      ]
+    },
     {
       "run_id": "48199085788",
       "run_number": "612",
@@ -2597,45 +2672,6 @@
           "drive_folder": "שלושה שיודעים",
           "drive_url": "https://drive.google.com/file/d/1b9A3AXfcCDdVPjbjhcpraV_RdXLy69uV/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/42/930.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "44237372016",
-      "run_number": "513",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-18T04:28:15.904529+00:00",
-      "israel_time": "18/11/2026 06:28",
-      "uploads": 2,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44237372016",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "מי שומר על הגיל הרך?",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2689.wav"
-          ],
-          "drive_filename": "מי שומר על הגיל הרך_.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1BBLOugK-KgjUkwAxc0XpvAQo_uDmXJsS/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2689.wav"
-        },
-        {
-          "podcast": "חיות כיס",
-          "title": "פרק 366: כל המדינה אתר בנייה",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/3/17.wav"
-          ],
-          "drive_filename": "פרק 366_ כל המדינה אתר בנייה.mp3",
-          "drive_folder": "חיות כיס",
-          "drive_url": "https://drive.google.com/file/d/1SiPmYw--Uqk75jYL2mFGZVEFUXfVEuLP/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/3/17.wav"
         }
       ]
     }
