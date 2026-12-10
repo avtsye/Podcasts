@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-09T12:54:11.471452+00:00",
+  "updated_at": "2026-12-10T01:47:49.922718+00:00",
   "runs": [
+    {
+      "run_id": "48451007555",
+      "run_number": "615",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-10T01:47:49.922718+00:00",
+      "israel_time": "10/12/2026 03:47",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48451007555",
+      "items": [
+        {
+          "podcast": "חיים של אחרים",
+          "title": "חיים של אחרים | 09.12.26",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/17/47.wav"
+          ],
+          "drive_filename": "חיים של אחרים _ 09.12.26.mp3",
+          "drive_folder": "חיים של אחרים",
+          "drive_url": "https://drive.google.com/file/d/1gE2hA4OusfTp7Grfr84ePaiZ7pjO0wzX/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/17/47.wav"
+        },
+        {
+          "podcast": "Ear Catcher",
+          "title": "הבטחתי לסבא שלי להקים את אריאלי מחדש. פרק 460 עם אמיר אריאלי, Chief Experience Officer ב-Adge.AI (חלק א')",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/24/22.wav"
+          ],
+          "drive_filename": "הבטחתי לסבא שלי להקים את אריאלי מחדש. פרק 460 עם אמיר אריאלי, Chief Experience Officer ב-Adge.AI (חלק א').mp3",
+          "drive_folder": "Ear Catcher",
+          "drive_url": "https://drive.google.com/file/d/1A5hVB-7__5g0QzFcDRdf1MeYH9peFZka/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/24/22.wav"
+        }
+      ]
+    },
     {
       "run_id": "48305915707",
       "run_number": "614",
@@ -2608,33 +2647,6 @@
           "drive_folder": "מגזין מעריב",
           "drive_url": "https://drive.google.com/file/d/1g0gC0MZKYNnW0IEPuw7d0lZr-ESFaulT/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/15/31.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "44320453843",
-      "run_number": "515",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-18T14:06:36.200502+00:00",
-      "israel_time": "18/11/2026 16:06",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44320453843",
-      "items": [
-        {
-          "podcast": "בזמן שעבדתם",
-          "title": "הואנג באנג: כסף, כוח ומאבקי שליטה באנבידיה",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/20/319.wav"
-          ],
-          "drive_filename": "הואנג באנג_ כסף, כוח ומאבקי שליטה באנבידיה.mp3",
-          "drive_folder": "בזמן שעבדתם",
-          "drive_url": "https://drive.google.com/file/d/1UxKFP4vEICabml5Ag1N51NfO77WL_W5a/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/20/319.wav"
         }
       ]
     }

@@ -29218,6 +29218,22 @@
       "path": "ivr2:/1/50/11.wav",
       "filename_stem": "11",
       "uploaded_at": "2026-12-09T11:43:37.958893+00:00"
+    },
+    "haim_aherim:e9e62c80-45a6-429a-87ef-b51b015c4874": {
+      "podcast_id": "haim_aherim",
+      "title": "חיים של אחרים | 09.12.26",
+      "status": "uploaded",
+      "path": "ivr2:/1/17/47.wav",
+      "filename_stem": "47",
+      "uploaded_at": "2026-12-10T01:46:45.921383+00:00"
+    },
+    "ear_catcher:a9d64434-db74-4161-98ab-b51b00ee4b5c": {
+      "podcast_id": "ear_catcher",
+      "title": "הבטחתי לסבא שלי להקים את אריאלי מחדש. פרק 460 עם אמיר אריאלי, Chief Experience Officer ב-Adge.AI (חלק א')",
+      "status": "uploaded",
+      "path": "ivr2:/1/24/22.wav",
+      "filename_stem": "22",
+      "uploaded_at": "2026-12-10T01:47:29.019755+00:00"
     }
   },
   "next_numbers": {
@@ -29237,7 +29253,7 @@
     "14": 5,
     "15": 43,
     "16": 14,
-    "17": 47,
+    "17": 48,
     "18": 11,
     "19": 11,
     "21": 266,
@@ -29251,7 +29267,7 @@
     "39": 9,
     "40": 7,
     "20": 324,
-    "24": 22,
+    "24": 23,
     "41": 11,
     "42": 943,
     "55": 111,
