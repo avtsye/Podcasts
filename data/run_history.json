@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-10T04:14:35.745990+00:00",
+  "updated_at": "2026-12-10T16:03:03.492515+00:00",
   "runs": [
+    {
+      "run_id": "48587119060",
+      "run_number": "617",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-10T16:03:03.492515+00:00",
+      "israel_time": "10/12/2026 18:03",
+      "uploads": 3,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48587119060",
+      "items": [
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1285 - ד״ר עופר שחם ושבבי AI",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1110.wav"
+          ],
+          "drive_filename": "פרק #1285 - ד״ר עופר שחם ושבבי AI.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/1LlQmOnDE5Rx09mS3lNNx14CIS8PaIrGw/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1110.wav"
+        },
+        {
+          "podcast": "מנועי הכסף",
+          "title": "האם הפעם הביטקוין באמת גוסס",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/7/23.wav"
+          ],
+          "drive_filename": "האם הפעם הביטקוין באמת גוסס.mp3",
+          "drive_folder": "מנועי הכסף",
+          "drive_url": "https://drive.google.com/file/d/1taQ1uFZHmESnqYvLOwKDSH9edAV6GYDs/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/7/23.wav"
+        },
+        {
+          "podcast": "הנוסע המתמיד עם נדב יעקבי",
+          "title": "סיכום מחזור 6 של ליגת האלופות - פרק 363",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/23/22.wav"
+          ],
+          "drive_filename": "סיכום מחזור 6 של ליגת האלופות - פרק 363.mp3",
+          "drive_folder": "הנוסע המתמיד עם נדב יעקבי",
+          "drive_url": "https://drive.google.com/file/d/1XvMazVTnNwhK0TFh0JFCORmRxvVWSNIY/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/23/22.wav"
+        }
+      ]
+    },
     {
       "run_id": "48470315525",
       "run_number": "616",
@@ -2622,33 +2673,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44422197869",
       "items": []
-    },
-    {
-      "run_id": "44407143533",
-      "run_number": "517",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-18T22:01:25.412118+00:00",
-      "israel_time": "19/11/2026 00:01",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44407143533",
-      "items": [
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 18.11.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/36.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 18.11.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1Ep_6tSxc6b___ZXoAN6iZDMQwD-IzVLo/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/36.wav"
-        }
-      ]
     }
   ]
 }
