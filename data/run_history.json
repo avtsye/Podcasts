@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-10T01:47:49.922718+00:00",
+  "updated_at": "2026-12-10T04:14:35.745990+00:00",
   "runs": [
+    {
+      "run_id": "48470315525",
+      "run_number": "616",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-10T04:14:35.745990+00:00",
+      "israel_time": "10/12/2026 06:14",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48470315525",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "כשיהדות התורה עברה גוש",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2708.wav"
+          ],
+          "drive_filename": "כשיהדות התורה עברה גוש.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1W0IvJ8UFSQWnMlfwDN5k4X96s_NC8UAM/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2708.wav"
+        }
+      ]
+    },
     {
       "run_id": "48451007555",
       "run_number": "615",
@@ -2620,33 +2647,6 @@
           "drive_folder": "חיים של אחרים",
           "drive_url": "https://drive.google.com/file/d/1Ep_6tSxc6b___ZXoAN6iZDMQwD-IzVLo/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/17/36.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "44360544225",
-      "run_number": "516",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-18T17:38:05.679875+00:00",
-      "israel_time": "18/11/2026 19:38",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44360544225",
-      "items": [
-        {
-          "podcast": "מגזין מעריב",
-          "title": "מעל הליגה - פרק 53 | מהנבחרת למכבי חיפה, וכל ההפתעות לינואר",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/15/31.wav"
-          ],
-          "drive_filename": "מעל הליגה - פרק 53 _ מהנבחרת למכבי חיפה, וכל ההפתעות לינואר.mp3",
-          "drive_folder": "מגזין מעריב",
-          "drive_url": "https://drive.google.com/file/d/1g0gC0MZKYNnW0IEPuw7d0lZr-ESFaulT/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/15/31.wav"
         }
       ]
     }
