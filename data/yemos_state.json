@@ -29266,10 +29266,18 @@
       "path": "ivr2:/1/23/22.wav",
       "filename_stem": "22",
       "uploaded_at": "2026-12-10T16:02:42.931685+00:00"
+    },
+    "ehad_beyom:fbe5b1ca-19db-4758-be46-b51c01874691": {
+      "podcast_id": "ehad_beyom",
+      "title": "ראיתי שמעתי: דב נבון",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2709.wav",
+      "filename_stem": "2709",
+      "uploaded_at": "2026-12-11T08:00:58.683914+00:00"
     }
   },
   "next_numbers": {
-    "1": 2709,
+    "1": 2710,
     "2": 1111,
     "3": 22,
     "4": 20,

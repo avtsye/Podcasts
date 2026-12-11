@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-10T19:49:47.163320+00:00",
+  "updated_at": "2026-12-11T08:01:25.359250+00:00",
   "runs": [
+    {
+      "run_id": "48740909854",
+      "run_number": "619",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-11T08:01:25.359250+00:00",
+      "israel_time": "11/12/2026 10:01",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48740909854",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "ראיתי שמעתי: דב נבון",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2709.wav"
+          ],
+          "drive_filename": "ראיתי שמעתי_ דב נבון.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1pG4AYg5lUgoZx8XtinKGwn8S1fvHn9NV/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2709.wav"
+        }
+      ]
+    },
     {
       "run_id": "48632585795",
       "run_number": "618",
@@ -2646,33 +2673,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44531977618",
       "items": []
-    },
-    {
-      "run_id": "44452226468",
-      "run_number": "519",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-19T03:34:12.480280+00:00",
-      "israel_time": "19/11/2026 05:34",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44452226468",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "האישה שקברה את כולם",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2690.wav"
-          ],
-          "drive_filename": "האישה שקברה את כולם.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/15EWorZq1PCNgtrwaUVfeCKj8yCFDeO3j/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2690.wav"
-        }
-      ]
     }
   ]
 }
