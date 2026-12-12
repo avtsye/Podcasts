@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-11T10:19:36.484056+00:00",
+  "updated_at": "2026-12-12T01:24:14.032817+00:00",
   "runs": [
+    {
+      "run_id": "48912473373",
+      "run_number": "621",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-12-12T01:24:14.032817+00:00",
+      "israel_time": "12/12/2026 03:24",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48912473373",
+      "items": []
+    },
     {
       "run_id": "48762432190",
       "run_number": "620",
@@ -2634,45 +2648,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44626125186",
       "items": []
-    },
-    {
-      "run_id": "44624689298",
-      "run_number": "521",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-19T22:05:05.663452+00:00",
-      "israel_time": "20/11/2026 00:05",
-      "uploads": 2,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44624689298",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1276 - איתי גולדה נולד מחדש",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1101.wav"
-          ],
-          "drive_filename": "פרק #1276 - איתי גולדה נולד מחדש.mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/1epguRQ_xcCebA-fSiwnF6HlyRZtzRBZd/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1101.wav"
-        },
-        {
-          "podcast": "מנועי הכסף",
-          "title": "המדד שהפתיע: האם הריבית בישראל תרד כבר ביום שני",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/7/20.wav"
-          ],
-          "drive_filename": "המדד שהפתיע_ האם הריבית בישראל תרד כבר ביום שני.mp3",
-          "drive_folder": "מנועי הכסף",
-          "drive_url": "https://drive.google.com/file/d/1v0BRCQtJEa-cFWM1zqcdGWe9agjOAk2u/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/7/20.wav"
-        }
-      ]
     }
   ]
 }
