@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-13T06:22:16.500432+00:00",
+  "updated_at": "2026-12-13T08:40:03.908211+00:00",
   "runs": [
+    {
+      "run_id": "49088175399",
+      "run_number": "626",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-13T08:40:03.908211+00:00",
+      "israel_time": "13/12/2026 10:40",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49088175399",
+      "items": [
+        {
+          "podcast": "מגזין מעריב",
+          "title": "המוזיקאי שחזר לישראל אחרי שני עשורים באירופה: \"אתם לא קולטים מה קורה\"",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/43.wav"
+          ],
+          "drive_filename": "המוזיקאי שחזר לישראל אחרי שני עשורים באירופה_ _אתם לא קולטים מה קורה_.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1YDAAxbGwAYMF2kPsmw-Gbbdiwfz4ZaH5/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/43.wav"
+        }
+      ]
+    },
     {
       "run_id": "49076120991",
       "run_number": "625",
@@ -2657,20 +2684,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44800170704",
-      "items": []
-    },
-    {
-      "run_id": "44740231277",
-      "run_number": "526",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-20T12:59:09.416007+00:00",
-      "israel_time": "20/11/2026 14:59",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44740231277",
       "items": []
     }
   ]
