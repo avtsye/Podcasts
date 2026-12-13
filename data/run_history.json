@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-12T19:50:30.627216+00:00",
+  "updated_at": "2026-12-13T06:22:16.500432+00:00",
   "runs": [
+    {
+      "run_id": "49076120991",
+      "run_number": "625",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-13T06:22:16.500432+00:00",
+      "israel_time": "13/12/2026 08:22",
+      "uploads": 3,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49076120991",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "הרוצח שהפך למנכ״ל",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2710.wav"
+          ],
+          "drive_filename": "הרוצח שהפך למנכ״ל.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1twMOKT0bYUfTle23-pB_-9jAx42prxNS/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2710.wav"
+        },
+        {
+          "podcast": "הצוללת",
+          "title": "למה ביל אקמן הוא לא וורן באפט הבא? | פרק 398",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/50/12.wav"
+          ],
+          "drive_filename": "למה ביל אקמן הוא לא וורן באפט הבא_ _ פרק 398.mp3",
+          "drive_folder": "הצוללת",
+          "drive_url": "https://drive.google.com/file/d/1BU9Ra5tsj_0PQCG8XW-igDc8iAYSEFBv/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/50/12.wav"
+        },
+        {
+          "podcast": "פשוט AI",
+          "title": "כיצד בינה מלאכותית יכולה לעזור לנו להיות רציונאליים יותר (או שלא?) 🤔 | פרק 197 עם דן אריאלי",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/55/111.wav"
+          ],
+          "drive_filename": "כיצד בינה מלאכותית יכולה לעזור לנו להיות רציונאליים יותר (או שלא_) 🤔 _ פרק 197 עם דן אריאלי.mp3",
+          "drive_folder": "פשוט AI",
+          "drive_url": "https://drive.google.com/file/d/11k4p-KxhLf_8NZLFUdjj4uuV9yf6nbYK/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/55/111.wav"
+        }
+      ]
+    },
     {
       "run_id": "49018505309",
       "run_number": "624",
@@ -2621,33 +2672,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44740231277",
       "items": []
-    },
-    {
-      "run_id": "44726994702",
-      "run_number": "525",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-20T11:23:14.575157+00:00",
-      "israel_time": "20/11/2026 13:23",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44726994702",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "ראיתי שמעתי: מיכה שטרית",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2691.wav"
-          ],
-          "drive_filename": "ראיתי שמעתי_ מיכה שטרית.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/12B9sPyQyAJ_87sbgEzFKoKEQxpkfLzzv/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2691.wav"
-        }
-      ]
     }
   ]
 }

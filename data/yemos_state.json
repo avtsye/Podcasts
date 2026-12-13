@@ -29274,10 +29274,34 @@
       "path": "ivr2:/1/1/2709.wav",
       "filename_stem": "2709",
       "uploaded_at": "2026-12-11T08:00:58.683914+00:00"
+    },
+    "ehad_beyom:16525e1d-f492-42cc-8d11-b51e00fdfe9b": {
+      "podcast_id": "ehad_beyom",
+      "title": "הרוצח שהפך למנכ״ל",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2710.wav",
+      "filename_stem": "2710",
+      "uploaded_at": "2026-12-13T06:21:05.611127+00:00"
+    },
+    "hatzolelet:fb9fb220-bbf9-49bc-ab01-b51c00dee7e9": {
+      "podcast_id": "hatzolelet",
+      "title": "למה ביל אקמן הוא לא וורן באפט הבא? | פרק 398",
+      "status": "uploaded",
+      "path": "ivr2:/1/50/12.wav",
+      "filename_stem": "12",
+      "uploaded_at": "2026-12-13T06:21:54.392714+00:00"
+    },
+    "pashut_ai:a13a881d-1d49-49c3-a912-569b8b5692b9": {
+      "podcast_id": "pashut_ai",
+      "title": "כיצד בינה מלאכותית יכולה לעזור לנו להיות רציונאליים יותר (או שלא?) 🤔 | פרק 197 עם דן אריאלי",
+      "status": "uploaded",
+      "path": "ivr2:/1/55/111.wav",
+      "filename_stem": "111",
+      "uploaded_at": "2026-12-13T06:22:13.542755+00:00"
     }
   },
   "next_numbers": {
-    "1": 2710,
+    "1": 2711,
     "2": 1111,
     "3": 22,
     "4": 20,
@@ -29310,9 +29334,9 @@
     "24": 23,
     "41": 11,
     "42": 943,
-    "55": 111,
+    "55": 112,
     "43": 116,
-    "50": 12,
+    "50": 13,
     "52": 4,
     "51": 6,
     "56": 34,
