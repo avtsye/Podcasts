@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-13T08:40:03.908211+00:00",
+  "updated_at": "2026-12-13T22:10:28.872677+00:00",
   "runs": [
+    {
+      "run_id": "49170319804",
+      "run_number": "627",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-13T22:10:28.872677+00:00",
+      "israel_time": "14/12/2026 00:10",
+      "uploads": 4,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49170319804",
+      "items": [
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1286 - רותם אורג והיחסים עם ארה״ב",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1111.wav"
+          ],
+          "drive_filename": "פרק #1286 - רותם אורג והיחסים עם ארה״ב.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/1wUhboZZwnvDMeNQAppRMjUZ506aZlrNk/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1111.wav"
+        },
+        {
+          "podcast": "מגזין מעריב",
+          "title": "מעל הליגה - פרק 57 | מכבי ת״א נעצרת, מכבי חיפה שוב חוגגת",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/44.wav"
+          ],
+          "drive_filename": "מעל הליגה - פרק 57 _ מכבי ת״א נעצרת, מכבי חיפה שוב חוגגת.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1mK4vJnCcZWXPAK-ZaBvpX057sA9Or8-A/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/44.wav"
+        },
+        {
+          "podcast": "חיים של אחרים",
+          "title": "חיים של אחרים | 13.12.26",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/17/48.wav"
+          ],
+          "drive_filename": "חיים של אחרים _ 13.12.26.mp3",
+          "drive_folder": "חיים של אחרים",
+          "drive_url": "https://drive.google.com/file/d/1ALXYV-Zia_qrsMKF4YMzaWGbzKZg3BHS/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/17/48.wav"
+        },
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "לאן נעלמו כל הבנים?",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/42/943.wav"
+          ],
+          "drive_filename": "לאן נעלמו כל הבנים_.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/18elfKDi7jmQKFshS5dX_V4XksZDKcupH/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/42/943.wav"
+        }
+      ]
+    },
     {
       "run_id": "49088175399",
       "run_number": "626",
@@ -2670,20 +2733,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44817893535",
-      "items": []
-    },
-    {
-      "run_id": "44800170704",
-      "run_number": "527",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-20T19:14:36.195503+00:00",
-      "israel_time": "20/11/2026 21:14",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44800170704",
       "items": []
     }
   ]
