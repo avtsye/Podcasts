@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-14T10:03:45.796263+00:00",
+  "updated_at": "2026-12-14T15:45:09.250813+00:00",
   "runs": [
+    {
+      "run_id": "49325409399",
+      "run_number": "630",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-14T15:45:09.250813+00:00",
+      "israel_time": "14/12/2026 17:45",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49325409399",
+      "items": [
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "רואים את הקולות",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/42/944.wav"
+          ],
+          "drive_filename": "רואים את הקולות.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/1KLaLGYcaRULMYpNEYXKHietltwIOBsOj/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/42/944.wav"
+        }
+      ]
+    },
     {
       "run_id": "49260133594",
       "run_number": "629",
@@ -2768,20 +2795,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44883478227",
-      "items": []
-    },
-    {
-      "run_id": "44855427513",
-      "run_number": "530",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-21T02:22:00.234728+00:00",
-      "israel_time": "21/11/2026 04:22",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44855427513",
       "items": []
     }
   ]
