@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-14T01:00:59.174673+00:00",
+  "updated_at": "2026-12-14T10:03:45.796263+00:00",
   "runs": [
+    {
+      "run_id": "49260133594",
+      "run_number": "629",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-14T10:03:45.796263+00:00",
+      "israel_time": "14/12/2026 12:03",
+      "uploads": 4,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49260133594",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "לאן צועדת הממשלה?",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2711.wav"
+          ],
+          "drive_filename": "לאן צועדת הממשלה_.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1aQfI6pN7yo85MpJfG2KRswRpIZ3l_Dbo/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2711.wav"
+        },
+        {
+          "podcast": "מגזין מעריב",
+          "title": "אבידע בכר: \"אם זה יקרה - אבנה כיכר על שמו באמצע בארי ואצעק 'ביבי המלך'\"",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/45.wav"
+          ],
+          "drive_filename": "אבידע בכר_ _אם זה יקרה - אבנה כיכר על שמו באמצע בארי ואצעק 'ביבי המלך'_.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1Y4MbxnAWtrN8dkQ0kQk96CkvD1JiPyjA/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/45.wav"
+        },
+        {
+          "podcast": "עושים היסטוריה עם ערן ניצן",
+          "title": "ויסות מניות הבנקים - אין ארוחות חינם [עושים היסטוריה]",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/27/18.wav"
+          ],
+          "drive_filename": "ויסות מניות הבנקים - אין ארוחות חינם [עושים היסטוריה].mp3",
+          "drive_folder": "עושים היסטוריה עם ערן ניצן",
+          "drive_url": "https://drive.google.com/file/d/1CUhks1z6H3PGOznjYbirILMIAPAD25Lj/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/27/18.wav"
+        },
+        {
+          "podcast": "עושים תוכנה",
+          "title": "SLM – קטן, מקומי וזול: המדריך המלא למודלי שפה קטנים | אסי מסיקה [עושים תוכנה]",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/43/116.wav"
+          ],
+          "drive_filename": "SLM – קטן, מקומי וזול_ המדריך המלא למודלי שפה קטנים _ אסי מסיקה [עושים תוכנה].mp3",
+          "drive_folder": "עושים תוכנה",
+          "drive_url": "https://drive.google.com/file/d/1u_1ZoxGyzNbnpkw5W5D78neDQRuTFs3-/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/43/116.wav"
+        }
+      ]
+    },
     {
       "run_id": "49188705920",
       "run_number": "628",
@@ -2719,20 +2782,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44855427513",
-      "items": []
-    },
-    {
-      "run_id": "44846321147",
-      "run_number": "529",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-21T00:50:01.622801+00:00",
-      "israel_time": "21/11/2026 02:50",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44846321147",
       "items": []
     }
   ]

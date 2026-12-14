@@ -29338,10 +29338,42 @@
       "path": "ivr2:/1/42/943.wav",
       "filename_stem": "943",
       "uploaded_at": "2026-12-13T22:10:19.507472+00:00"
+    },
+    "ehad_beyom:ba28af60-412f-436e-ac13-b5200006fc61": {
+      "podcast_id": "ehad_beyom",
+      "title": "לאן צועדת הממשלה?",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2711.wav",
+      "filename_stem": "2711",
+      "uploaded_at": "2026-12-14T10:00:46.124636+00:00"
+    },
+    "maariv_magazine:b5dfa26e-d7b4-45b3-a8a6-b51900b7a78f": {
+      "podcast_id": "maariv_magazine",
+      "title": "אבידע בכר: \"אם זה יקרה - אבנה כיכר על שמו באמצע בארי ואצעק 'ביבי המלך'\"",
+      "status": "uploaded",
+      "path": "ivr2:/1/15/45.wav",
+      "filename_stem": "45",
+      "uploaded_at": "2026-12-14T10:01:55.990568+00:00"
+    },
+    "osim_historia:https://api.spreaker.com/episode/77036709": {
+      "podcast_id": "osim_historia",
+      "title": "ויסות מניות הבנקים - אין ארוחות חינם [עושים היסטוריה]",
+      "status": "uploaded",
+      "path": "ivr2:/1/27/18.wav",
+      "filename_stem": "18",
+      "uploaded_at": "2026-12-14T10:02:48.798190+00:00"
+    },
+    "osim_software:https://api.spreaker.com/episode/77027836": {
+      "podcast_id": "osim_software",
+      "title": "SLM – קטן, מקומי וזול: המדריך המלא למודלי שפה קטנים | אסי מסיקה [עושים תוכנה]",
+      "status": "uploaded",
+      "path": "ivr2:/1/43/116.wav",
+      "filename_stem": "116",
+      "uploaded_at": "2026-12-14T10:03:34.454730+00:00"
     }
   },
   "next_numbers": {
-    "1": 2711,
+    "1": 2712,
     "2": 1112,
     "3": 22,
     "4": 20,
@@ -29355,7 +29387,7 @@
     "12": 11,
     "13": 11,
     "14": 5,
-    "15": 45,
+    "15": 46,
     "16": 14,
     "17": 49,
     "18": 11,
@@ -29365,7 +29397,7 @@
     "23": 23,
     "25": 9,
     "26": 176,
-    "27": 18,
+    "27": 19,
     "37": 437,
     "38": 11,
     "39": 9,
@@ -29375,7 +29407,7 @@
     "41": 11,
     "42": 944,
     "55": 112,
-    "43": 116,
+    "43": 117,
     "50": 13,
     "52": 4,
     "51": 6,
