@@ -29434,12 +29434,52 @@
       "path": "ivr2:/1/42/945.wav",
       "filename_stem": "945",
       "uploaded_at": "2026-12-15T12:48:49.545068+00:00"
+    },
+    "ehad_beyom:71690525-2c7f-47d7-a890-b5210184ae14": {
+      "podcast_id": "ehad_beyom",
+      "title": "הדייט הראשון של איזנקוט וטראמפ",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2713.wav",
+      "filename_stem": "2713",
+      "uploaded_at": "2026-12-16T03:07:37.325708+00:00"
+    },
+    "hayot_kes:dd31a8ac-bc64-4dd6-aa1b-b52100f7a266": {
+      "podcast_id": "hayot_kes",
+      "title": "פרק 370: המהפכה הכלכלית הערבית",
+      "status": "uploaded",
+      "path": "ivr2:/1/3/22.wav",
+      "filename_stem": "22",
+      "uploaded_at": "2026-12-16T03:07:55.882650+00:00"
+    },
+    "maariv_magazine:f4666c04-8be0-4f73-8319-b52100ea994d": {
+      "podcast_id": "maariv_magazine",
+      "title": "מעל הליגה - פרק 58 | סוף סוף בית\"ר",
+      "status": "uploaded",
+      "path": "ivr2:/1/15/47.wav",
+      "filename_stem": "47",
+      "uploaded_at": "2026-12-16T03:08:52.732548+00:00"
+    },
+    "haim_aherim:2b4e65a3-c47d-4cb0-9145-b521015c48e1": {
+      "podcast_id": "haim_aherim",
+      "title": "חיים של אחרים | 15.12.26",
+      "status": "uploaded",
+      "path": "ivr2:/1/17/50.wav",
+      "filename_stem": "50",
+      "uploaded_at": "2026-12-16T03:09:29.463340+00:00"
+    },
+    "hatzolelet:700d4a57-cfb9-45a4-9d66-b5210092090b": {
+      "podcast_id": "hatzolelet",
+      "title": "200 אלף שבבים בדרך: האם ישראל מוכנה לגל הדאטה סנטרים? | פרק 399",
+      "status": "uploaded",
+      "path": "ivr2:/1/50/13.wav",
+      "filename_stem": "13",
+      "uploaded_at": "2026-12-16T03:10:24.847036+00:00"
     }
   },
   "next_numbers": {
-    "1": 2713,
+    "1": 2714,
     "2": 1113,
-    "3": 22,
+    "3": 23,
     "4": 20,
     "5": 115,
     "6": 297,
@@ -29451,9 +29491,9 @@
     "12": 11,
     "13": 11,
     "14": 5,
-    "15": 47,
+    "15": 48,
     "16": 14,
-    "17": 50,
+    "17": 51,
     "18": 11,
     "19": 11,
     "21": 266,
@@ -29472,7 +29512,7 @@
     "42": 946,
     "55": 112,
     "43": 117,
-    "50": 13,
+    "50": 14,
     "52": 5,
     "51": 6,
     "56": 34,
