@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-17T02:34:29.205660+00:00",
+  "updated_at": "2026-12-17T05:59:05.705479+00:00",
   "runs": [
+    {
+      "run_id": "49987915128",
+      "run_number": "640",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-17T05:59:05.705479+00:00",
+      "israel_time": "17/12/2026 07:59",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49987915128",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "הצומת של הרשימה המשותפת",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2714.wav"
+          ],
+          "drive_filename": "הצומת של הרשימה המשותפת.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1_GiLg0RraMhFEBredn1k6HJH4XMAlNrf/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2714.wav"
+        }
+      ]
+    },
     {
       "run_id": "49960295271",
       "run_number": "639",
@@ -2901,33 +2928,6 @@
           "drive_folder": "סקרנית",
           "drive_url": "https://drive.google.com/file/d/1xxrq1mwRpMisxuycFVnvxlPVETGfLyuE/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/11/16.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "45038026131",
-      "run_number": "540",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-22T15:25:24.386644+00:00",
-      "israel_time": "22/11/2026 17:25",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45038026131",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1277 - אליזבט צורקוב טייק 3",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1102.wav"
-          ],
-          "drive_filename": "פרק #1277 - אליזבט צורקוב טייק 3.mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/1uLS0czVdsB5_iUvP78bdY5ZsKZOPG3sS/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1102.wav"
         }
       ]
     }

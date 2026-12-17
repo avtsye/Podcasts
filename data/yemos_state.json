@@ -29498,10 +29498,18 @@
       "path": "ivr2:/1/17/51.wav",
       "filename_stem": "51",
       "uploaded_at": "2026-12-16T22:19:18.366868+00:00"
+    },
+    "ehad_beyom:c537315e-23ef-4223-b7db-b522012e844d": {
+      "podcast_id": "ehad_beyom",
+      "title": "הצומת של הרשימה המשותפת",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2714.wav",
+      "filename_stem": "2714",
+      "uploaded_at": "2026-12-17T05:58:32.965231+00:00"
     }
   },
   "next_numbers": {
-    "1": 2714,
+    "1": 2715,
     "2": 1113,
     "3": 23,
     "4": 20,
