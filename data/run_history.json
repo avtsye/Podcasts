@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-17T05:59:05.705479+00:00",
+  "updated_at": "2026-12-17T08:58:02.914903+00:00",
   "runs": [
+    {
+      "run_id": "50014870394",
+      "run_number": "641",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-12-17T08:58:02.914903+00:00",
+      "israel_time": "17/12/2026 10:58",
+      "uploads": 0,
+      "feed_errors": 1,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50014870394",
+      "items": []
+    },
     {
       "run_id": "49987915128",
       "run_number": "640",
@@ -2901,33 +2915,6 @@
           "drive_folder": "חיים של אחרים",
           "drive_url": "https://drive.google.com/file/d/1ePkv5-veZzo_M9Z3X_I0FMBMzP84oQLe/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/17/37.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "45046996203",
-      "run_number": "541",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-22T17:02:14.805753+00:00",
-      "israel_time": "22/11/2026 19:02",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45046996203",
-      "items": [
-        {
-          "podcast": "סקרנית",
-          "title": "האם יפסיקו לצפצף עלינו?",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/11/16.wav"
-          ],
-          "drive_filename": "האם יפסיקו לצפצף עלינו_.mp3",
-          "drive_folder": "סקרנית",
-          "drive_url": "https://drive.google.com/file/d/1xxrq1mwRpMisxuycFVnvxlPVETGfLyuE/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/11/16.wav"
         }
       ]
     }
