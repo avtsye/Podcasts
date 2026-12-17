@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-16T22:19:37.060332+00:00",
+  "updated_at": "2026-12-17T00:11:49.800082+00:00",
   "runs": [
+    {
+      "run_id": "49938820281",
+      "run_number": "638",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-17T00:11:49.800082+00:00",
+      "israel_time": "17/12/2026 02:11",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49938820281",
+      "items": []
+    },
     {
       "run_id": "49919018206",
       "run_number": "637",
@@ -2939,33 +2953,6 @@
           "drive_folder": "שלושה שיודעים",
           "drive_url": "https://drive.google.com/file/d/1XXW_s27H00Ic8ETjsUWecG6-4bguEQ1g/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/42/931.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "44995914165",
-      "run_number": "538",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-22T06:56:55.908090+00:00",
-      "israel_time": "22/11/2026 08:56",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/44995914165",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "אין פרק, משחקים GTA6",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2692.wav"
-          ],
-          "drive_filename": "אין פרק, משחקים GTA6.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1lIPiV_8XZDbBNGH8Se7WUyfA75LAKX3Z/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2692.wav"
         }
       ]
     }
