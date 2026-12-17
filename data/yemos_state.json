@@ -29514,11 +29514,19 @@
       "path": "ivr2:/1/7/24.wav",
       "filename_stem": "24",
       "uploaded_at": "2026-12-17T15:43:02.786861+00:00"
+    },
+    "geekonomy:geekonomy.podbean.com/f80b9ec2-6fca-3da9-ad24-7492e240caf3": {
+      "podcast_id": "geekonomy",
+      "title": "פרק #1288 - דניאל בכמט, מתמטיקה ו-AI (שוב)",
+      "status": "uploaded",
+      "path": "ivr2:/1/2/1113.wav",
+      "filename_stem": "1113",
+      "uploaded_at": "2026-12-17T22:51:17.381106+00:00"
     }
   },
   "next_numbers": {
     "1": 2715,
-    "2": 1113,
+    "2": 1114,
     "3": 23,
     "4": 20,
     "5": 115,
