@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-17T13:14:58.930049+00:00",
+  "updated_at": "2026-12-17T15:43:36.101566+00:00",
   "runs": [
+    {
+      "run_id": "50091701867",
+      "run_number": "643",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-17T15:43:36.101566+00:00",
+      "israel_time": "17/12/2026 17:43",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50091701867",
+      "items": [
+        {
+          "podcast": "מנועי הכסף",
+          "title": "נאסד״ק, ריביות או מוסדיים: מי באמת מזיז את השקל",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/7/24.wav"
+          ],
+          "drive_filename": "נאסד״ק, ריביות או מוסדיים_ מי באמת מזיז את השקל.mp3",
+          "drive_folder": "מנועי הכסף",
+          "drive_url": "https://drive.google.com/file/d/1x7MMRb66h8Pgi625-8w67yo1kjGxB9S8/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/7/24.wav"
+        }
+      ]
+    },
     {
       "run_id": "50061301982",
       "run_number": "642",
@@ -2890,20 +2917,6 @@
           "yemos_path": "ivr2:/1/51/4.wav"
         }
       ]
-    },
-    {
-      "run_id": "45102407438",
-      "run_number": "543",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-23T02:50:26.431527+00:00",
-      "israel_time": "23/11/2026 04:50",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45102407438",
-      "items": []
     }
   ]
 }
