@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-18T02:24:25.049122+00:00",
+  "updated_at": "2026-12-18T08:52:14.011660+00:00",
   "runs": [
+    {
+      "run_id": "50260569750",
+      "run_number": "648",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-12-18T08:52:14.011660+00:00",
+      "israel_time": "18/12/2026 10:52",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50260569750",
+      "items": []
+    },
     {
       "run_id": "50208984877",
       "run_number": "647",
@@ -2817,69 +2831,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45379932021",
       "items": []
-    },
-    {
-      "run_id": "45364985143",
-      "run_number": "548",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-24T09:30:35.110714+00:00",
-      "israel_time": "24/11/2026 11:30",
-      "uploads": 4,
-      "feed_errors": 1,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45364985143",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "איך מנהלים מו״מ קואליציוני?",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2694.wav"
-          ],
-          "drive_filename": "איך מנהלים מו״מ קואליציוני_.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1wmW7XQWOj2GCatOVkSd86PP2aW4SVxza/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2694.wav"
-        },
-        {
-          "podcast": "Startup for Startup",
-          "title": "הפלייבוק החדש: לבנות חברה שמתחרה בענקיות",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/6/293.wav"
-          ],
-          "drive_filename": "הפלייבוק החדש_ לבנות חברה שמתחרה בענקיות.mp3",
-          "drive_folder": "Startup for Startup",
-          "drive_url": "https://drive.google.com/file/d/10ae-83mT61s-YmhRXcfjnnGr9K-GIKG1/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/6/293.wav"
-        },
-        {
-          "podcast": "מגזין מעריב",
-          "title": "אוסמו הגדול - עם רפי אוסמו | מחצית בשכונה, פרק 67",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/15/33.wav"
-          ],
-          "drive_filename": "אוסמו הגדול - עם רפי אוסמו _ מחצית בשכונה, פרק 67.mp3",
-          "drive_folder": "מגזין מעריב",
-          "drive_url": "https://drive.google.com/file/d/1QNr1z31hIaZSnf5R1nFCFaMWjLdp__Ae/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/15/33.wav"
-        },
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "סימן שאתה צעיר כמו יום אביב בהיר",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/933.wav"
-          ],
-          "drive_filename": "סימן שאתה צעיר כמו יום אביב בהיר.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/14hWxPr6JKfi9LtdTBlCOzW-vds4bNGo_/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/933.wav"
-        }
-      ]
     }
   ]
 }
