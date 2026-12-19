@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-19T06:19:15.661254+00:00",
+  "updated_at": "2026-12-19T08:42:45.493132+00:00",
   "runs": [
+    {
+      "run_id": "50466378821",
+      "run_number": "658",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-12-19T08:42:45.493132+00:00",
+      "israel_time": "19/12/2026 10:42",
+      "uploads": 0,
+      "feed_errors": 1,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50466378821",
+      "items": []
+    },
     {
       "run_id": "50453546355",
       "run_number": "657",
@@ -2688,33 +2702,6 @@
           "drive_folder": "הצוללת",
           "drive_url": "https://drive.google.com/file/d/1QVmikLhlEZUxlWvGda-Du05fctrqObQK/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/50/8.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "45728614207",
-      "run_number": "557",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-26T00:26:41.500400+00:00",
-      "israel_time": "26/11/2026 02:26",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45728614207",
-      "items": [
-        {
-          "podcast": "הנוסע המתמיד עם נדב יעקבי",
-          "title": "מושלמת אחת נותרה",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/23/20.wav"
-          ],
-          "drive_filename": "מושלמת אחת נותרה.mp3",
-          "drive_folder": "הנוסע המתמיד עם נדב יעקבי",
-          "drive_url": "https://drive.google.com/file/d/1s0AurFjgjT35hWZI3o80SlQvaT2sh1OP/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/23/20.wav"
         }
       ]
     }
