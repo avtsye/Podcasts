@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-18T23:44:59.388457+00:00",
+  "updated_at": "2026-12-19T00:34:47.754070+00:00",
   "runs": [
+    {
+      "run_id": "50418976008",
+      "run_number": "655",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-19T00:34:47.754070+00:00",
+      "israel_time": "19/12/2026 02:34",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50418976008",
+      "items": []
+    },
     {
       "run_id": "50412592959",
       "run_number": "654",
@@ -2727,45 +2741,6 @@
           "drive_folder": "Ear Catcher",
           "drive_url": "https://drive.google.com/file/d/1nLxKELeB--kburTv2F9P3ksFwgp7aY9S/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/24/20.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "45624826781",
-      "run_number": "554",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-25T13:35:37.816187+00:00",
-      "israel_time": "25/11/2026 15:35",
-      "uploads": 2,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45624826781",
-      "items": [
-        {
-          "podcast": "בזמן שעבדתם",
-          "title": "שבוע אחד, שתי השקות, שלוש כותרות ואינספור שיאים",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/20/320.wav"
-          ],
-          "drive_filename": "שבוע אחד, שתי השקות, שלוש כותרות ואינספור שיאים.mp3",
-          "drive_folder": "בזמן שעבדתם",
-          "drive_url": "https://drive.google.com/file/d/1zt0Rm_-ieUsVRISgGguMWFH7d_SkqP7-/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/20/320.wav"
-        },
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "את הברק רואים",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/934.wav"
-          ],
-          "drive_filename": "את הברק רואים.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/1o4uVkFjBw6vw4AmiS7GZE6Vy3LQsR8EV/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/934.wav"
         }
       ]
     }
