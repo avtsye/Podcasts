@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-19T18:53:38.343742+00:00",
+  "updated_at": "2026-12-19T21:24:49.568449+00:00",
   "runs": [
+    {
+      "run_id": "50541516845",
+      "run_number": "663",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-19T21:24:49.568449+00:00",
+      "israel_time": "19/12/2026 23:24",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50541516845",
+      "items": []
+    },
     {
       "run_id": "50526247236",
       "run_number": "662",
@@ -2652,33 +2666,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45930920398",
       "items": []
-    },
-    {
-      "run_id": "45912152696",
-      "run_number": "562",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-26T23:40:51.580532+00:00",
-      "israel_time": "27/11/2026 01:40",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45912152696",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1279 - פרופ׳ ארז גלעד ואנרגיה אטומית",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1104.wav"
-          ],
-          "drive_filename": "פרק #1279 - פרופ׳ ארז גלעד ואנרגיה אטומית.mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/178ODjB7Yz1lg1r0KBqNijjXvnTVZ3CAY/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1104.wav"
-        }
-      ]
     }
   ]
 }
