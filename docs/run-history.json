@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-19T08:42:45.493132+00:00",
+  "updated_at": "2026-12-19T13:20:49.499612+00:00",
   "runs": [
+    {
+      "run_id": "50491996710",
+      "run_number": "659",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-19T13:20:49.499612+00:00",
+      "israel_time": "19/12/2026 15:20",
+      "uploads": 1,
+      "feed_errors": 1,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50491996710",
+      "items": [
+        {
+          "podcast": "Ear Catcher",
+          "title": "רק הטובים ישרדו. פרק 461 עם אמיר אריאלי, Chief Experience Officer ב-Adge.AI (חלק ב')",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/24/23.wav"
+          ],
+          "drive_filename": "רק הטובים ישרדו. פרק 461 עם אמיר אריאלי, Chief Experience Officer ב-Adge.AI (חלק ב').mp3",
+          "drive_folder": "Ear Catcher",
+          "drive_url": "https://drive.google.com/file/d/1A_ClphXk3EfncEk0bbourrpbaagENDnW/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/24/23.wav"
+        }
+      ]
+    },
     {
       "run_id": "50466378821",
       "run_number": "658",
@@ -2665,45 +2692,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45793298579",
       "items": []
-    },
-    {
-      "run_id": "45757659955",
-      "run_number": "558",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-26T04:51:39.460802+00:00",
-      "israel_time": "26/11/2026 06:51",
-      "uploads": 2,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45757659955",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "הגילויים החדשים על רון ארד",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2696.wav"
-          ],
-          "drive_filename": "הגילויים החדשים על רון ארד.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1PCwjH7GB_9B3_j5w8839z_RXR5U3s6n8/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2696.wav"
-        },
-        {
-          "podcast": "הצוללת",
-          "title": "מנכ\"ל וואן זירו מדבר על המכירה, רבולוט וסוף עידן האפליקציות | כוחות השוק",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/50/8.wav"
-          ],
-          "drive_filename": "מנכ_ל וואן זירו מדבר על המכירה, רבולוט וסוף עידן האפליקציות _ כוחות השוק.mp3",
-          "drive_folder": "הצוללת",
-          "drive_url": "https://drive.google.com/file/d/1QVmikLhlEZUxlWvGda-Du05fctrqObQK/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/50/8.wav"
-        }
-      ]
     }
   ]
 }

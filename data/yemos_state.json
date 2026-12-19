@@ -29522,6 +29522,14 @@
       "path": "ivr2:/1/2/1113.wav",
       "filename_stem": "1113",
       "uploaded_at": "2026-12-17T22:51:17.381106+00:00"
+    },
+    "ear_catcher:805ae258-117f-46cb-8c30-b525009f9c55": {
+      "podcast_id": "ear_catcher",
+      "title": "רק הטובים ישרדו. פרק 461 עם אמיר אריאלי, Chief Experience Officer ב-Adge.AI (חלק ב')",
+      "status": "uploaded",
+      "path": "ivr2:/1/24/23.wav",
+      "filename_stem": "23",
+      "uploaded_at": "2026-12-19T13:18:18.941003+00:00"
     }
   },
   "next_numbers": {
@@ -29555,7 +29563,7 @@
     "39": 9,
     "40": 7,
     "20": 325,
-    "24": 23,
+    "24": 24,
     "41": 11,
     "42": 947,
     "55": 112,
