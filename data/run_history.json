@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-19T02:44:09.614837+00:00",
+  "updated_at": "2026-12-19T06:19:15.661254+00:00",
   "runs": [
+    {
+      "run_id": "50453546355",
+      "run_number": "657",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-19T06:19:15.661254+00:00",
+      "israel_time": "19/12/2026 08:19",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50453546355",
+      "items": []
+    },
     {
       "run_id": "50433286540",
       "run_number": "656",
@@ -2701,33 +2715,6 @@
           "drive_folder": "הנוסע המתמיד עם נדב יעקבי",
           "drive_url": "https://drive.google.com/file/d/1s0AurFjgjT35hWZI3o80SlQvaT2sh1OP/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/23/20.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "45716353863",
-      "run_number": "556",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-25T22:50:11.486546+00:00",
-      "israel_time": "26/11/2026 00:50",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/45716353863",
-      "items": [
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 25.11.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/40.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 25.11.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1fzdzQibReOeaAtgGF93WTDivwj1bhoLN/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/40.wav"
         }
       ]
     }
