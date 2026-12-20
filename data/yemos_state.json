@@ -29550,11 +29550,18 @@
     "three_who_know:51181efc-6008-4e43-b34e-b526008f54d4": {
       "podcast_id": "three_who_know",
       "title": "האם הבגדים שאנחנו לובשים מסכנים אותנו?",
-      "status": "error",
-      "error": "UploadFile request failed: ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "updated_at": "2026-12-20T13:27:03.531273+00:00",
-      "attempt_count": 1,
-      "next_retry": "2026-12-20T14:27:03.531297+00:00"
+      "status": "uploaded",
+      "path": "ivr2:/1/42/948.wav",
+      "filename_stem": "948",
+      "uploaded_at": "2026-12-20T16:13:14.122489+00:00"
+    },
+    "maariv_magazine:89923544-ab02-4f62-8308-b52600ff3dac": {
+      "podcast_id": "maariv_magazine",
+      "title": "מעל הליגה – פרק 59 | אימפריה חדשה-ישנה בנתניה, בית\"ר הגיעה לקו פרשת המים?",
+      "status": "uploaded",
+      "path": "ivr2:/1/15/48.wav",
+      "filename_stem": "48",
+      "uploaded_at": "2026-12-20T16:12:13.313005+00:00"
     }
   },
   "next_numbers": {
@@ -29572,7 +29579,7 @@
     "12": 11,
     "13": 11,
     "14": 5,
-    "15": 48,
+    "15": 49,
     "16": 14,
     "17": 52,
     "18": 11,
@@ -29590,7 +29597,7 @@
     "20": 325,
     "24": 24,
     "41": 11,
-    "42": 948,
+    "42": 949,
     "55": 113,
     "43": 117,
     "50": 14,
