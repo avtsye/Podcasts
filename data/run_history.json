@@ -1,6 +1,31 @@
 {
-  "updated_at": "2026-12-20T11:14:10.156606+00:00",
+  "updated_at": "2026-12-20T13:27:15.173954+00:00",
   "runs": [
+    {
+      "run_id": "50631007806",
+      "run_number": "669",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-20T13:27:15.173954+00:00",
+      "israel_time": "20/12/2026 15:27",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 1,
+      "partial": true,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50631007806",
+      "items": [
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "האם הבגדים שאנחנו לובשים מסכנים אותנו?",
+          "destinations": [
+            "Google Drive"
+          ],
+          "drive_filename": "האם הבגדים שאנחנו לובשים מסכנים אותנו_.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/1bI8U5w0q4qtTkBW3iFEcq_oABrsTKFQ4/view?usp=drivesdk"
+        }
+      ]
+    },
     {
       "run_id": "50617766035",
       "run_number": "668",
@@ -2651,20 +2676,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46105156479",
-      "items": []
-    },
-    {
-      "run_id": "46083753402",
-      "run_number": "568",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-27T23:40:58.311219+00:00",
-      "israel_time": "28/11/2026 01:40",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46083753402",
       "items": []
     }
   ]

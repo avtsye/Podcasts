@@ -29546,6 +29546,15 @@
       "path": "ivr2:/1/55/112.wav",
       "filename_stem": "112",
       "uploaded_at": "2026-12-20T05:43:16.154106+00:00"
+    },
+    "three_who_know:51181efc-6008-4e43-b34e-b526008f54d4": {
+      "podcast_id": "three_who_know",
+      "title": "האם הבגדים שאנחנו לובשים מסכנים אותנו?",
+      "status": "error",
+      "error": "UploadFile request failed: ('Connection aborted.', TimeoutError('The write operation timed out'))",
+      "updated_at": "2026-12-20T13:27:03.531273+00:00",
+      "attempt_count": 1,
+      "next_retry": "2026-12-20T14:27:03.531297+00:00"
     }
   },
   "next_numbers": {
@@ -29581,7 +29590,7 @@
     "20": 325,
     "24": 24,
     "41": 11,
-    "42": 947,
+    "42": 948,
     "55": 113,
     "43": 117,
     "50": 14,
