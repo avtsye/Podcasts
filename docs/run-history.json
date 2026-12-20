@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-20T22:29:39.526540+00:00",
+  "updated_at": "2026-12-20T23:38:49.290023+00:00",
   "runs": [
+    {
+      "run_id": "50695688700",
+      "run_number": "674",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-20T23:38:49.290023+00:00",
+      "israel_time": "21/12/2026 01:38",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50695688700",
+      "items": [
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1289 - רן רבנזפט ו-IT אג׳נטי",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1114.wav"
+          ],
+          "drive_filename": "פרק #1289 - רן רבנזפט ו-IT אג׳נטי.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/1bN3xm9dihPUo2Y4jb_bpvRCQZR5oVUKk/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1114.wav"
+        }
+      ]
+    },
     {
       "run_id": "50688572708",
       "run_number": "673",
@@ -2646,69 +2673,6 @@
           "drive_folder": "מגזין מעריב",
           "drive_url": "https://drive.google.com/file/d/1cCSy2MPWRxmeNEzkz8U-7j0WNK2vg-0S/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/15/35.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "46252592185",
-      "run_number": "573",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-29T10:32:45.728748+00:00",
-      "israel_time": "29/11/2026 12:32",
-      "uploads": 4,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46252592185",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "להיות רופא ערבי בישראל",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2698.wav"
-          ],
-          "drive_filename": "להיות רופא ערבי בישראל.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1ea3PT_Z9imIMfZ8ppjEBd4SPl-HVGHzl/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2698.wav"
-        },
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "מתוקה היא כמו עוגה של מרמלדה",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/935.wav"
-          ],
-          "drive_filename": "מתוקה היא כמו עוגה של מרמלדה.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/1qBjBRWaNas4EHj8CfhkXfxHLUNm65bSv/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/935.wav"
-        },
-        {
-          "podcast": "מדברימדע",
-          "title": "פרק 183: ד\"ר טל פולק - השבת הראם הלבן לטבע",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/54/2.wav"
-          ],
-          "drive_filename": "פרק 183_ ד_ר טל פולק - השבת הראם הלבן לטבע.mp3",
-          "drive_folder": "מדברימדע",
-          "drive_url": "https://drive.google.com/file/d/1zEHJ5_4BWs1Q3AjsboBMCcuUzySTXIgU/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/54/2.wav"
-        },
-        {
-          "podcast": "פשוט AI",
-          "title": "כך בינה מלאכותית פותרת את בעיות הקרינה ברכבים חשמליים 🚘 | פרק 195 עם שאול שולמן, סייפילדס",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/55/109.wav"
-          ],
-          "drive_filename": "כך בינה מלאכותית פותרת את בעיות הקרינה ברכבים חשמליים 🚘 _ פרק 195 עם שאול שולמן, סייפילדס.mp3",
-          "drive_folder": "פשוט AI",
-          "drive_url": "https://drive.google.com/file/d/1OOCpTofKXwxUa0dTe67_nwrXp448XGzP/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/55/109.wav"
         }
       ]
     }

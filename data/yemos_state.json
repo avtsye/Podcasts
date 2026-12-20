@@ -29570,11 +29570,19 @@
       "path": "ivr2:/1/17/52.wav",
       "filename_stem": "52",
       "uploaded_at": "2026-12-20T22:29:16.367239+00:00"
+    },
+    "geekonomy:geekonomy.podbean.com/81f57fd4-6536-37b6-89a6-763a6dca893b": {
+      "podcast_id": "geekonomy",
+      "title": "פרק #1289 - רן רבנזפט ו-IT אג׳נטי",
+      "status": "uploaded",
+      "path": "ivr2:/1/2/1114.wav",
+      "filename_stem": "1114",
+      "uploaded_at": "2026-12-20T23:38:25.276556+00:00"
     }
   },
   "next_numbers": {
     "1": 2716,
-    "2": 1114,
+    "2": 1115,
     "3": 23,
     "4": 20,
     "5": 115,
