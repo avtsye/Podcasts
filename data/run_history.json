@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-21T02:12:46.303004+00:00",
+  "updated_at": "2026-12-21T09:02:10.952780+00:00",
   "runs": [
+    {
+      "run_id": "50765251203",
+      "run_number": "676",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-21T09:02:10.952780+00:00",
+      "israel_time": "21/12/2026 11:02",
+      "uploads": 2,
+      "feed_errors": 5,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50765251203",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "מהסתה לאלימות, מהרשת לרחוב",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2716.wav"
+          ],
+          "drive_filename": "מהסתה לאלימות, מהרשת לרחוב.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1dcgJGLyYVVP0wu2eNZ_4kjQlMbf9ZI2y/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2716.wav"
+        },
+        {
+          "podcast": "עושים חשבון",
+          "title": "הטעויות שפוגעות לנו בפנסיה | ציפי אבירם קינן [עושים חשבון]",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/51/6.wav"
+          ],
+          "drive_filename": "הטעויות שפוגעות לנו בפנסיה _ ציפי אבירם קינן [עושים חשבון].mp3",
+          "drive_folder": "עושים חשבון",
+          "drive_url": "https://drive.google.com/file/d/1maP9wlJDt6dYEe2EYtq9Sd724wkjKqVS/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/51/6.wav"
+        }
+      ]
+    },
     {
       "run_id": "50712567337",
       "run_number": "675",
@@ -2636,20 +2675,6 @@
           "yemos_path": "ivr2:/1/17/41.wav"
         }
       ]
-    },
-    {
-      "run_id": "46300196566",
-      "run_number": "575",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-29T19:19:50.970237+00:00",
-      "israel_time": "29/11/2026 21:19",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46300196566",
-      "items": []
     }
   ]
 }
