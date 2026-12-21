@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-21T09:02:10.952780+00:00",
+  "updated_at": "2026-12-21T19:08:06.906952+00:00",
   "runs": [
+    {
+      "run_id": "50876082001",
+      "run_number": "677",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-21T19:08:06.906952+00:00",
+      "israel_time": "21/12/2026 21:08",
+      "uploads": 2,
+      "feed_errors": 6,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50876082001",
+      "items": [
+        {
+          "podcast": "סקרנית",
+          "title": "היינו העתיד",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/11/19.wav"
+          ],
+          "drive_filename": "היינו העתיד.mp3",
+          "drive_folder": "סקרנית",
+          "drive_url": "https://drive.google.com/file/d/1PsHmkPY470UXTA8h7if7-QGEn5Ih_-Bv/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/11/19.wav"
+        },
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "מועדון קרב במעבדה",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/42/949.wav"
+          ],
+          "drive_filename": "מועדון קרב במעבדה.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/1fWn2bk4oHP-Pq75WfbF5vYG4Ogxp34oJ/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/42/949.wav"
+        }
+      ]
+    },
     {
       "run_id": "50765251203",
       "run_number": "676",
@@ -2636,45 +2675,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46337842795",
       "items": []
-    },
-    {
-      "run_id": "46334567328",
-      "run_number": "576",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-30T01:26:05.638791+00:00",
-      "israel_time": "30/11/2026 03:26",
-      "uploads": 2,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46334567328",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1280 - עמיחי פישר ומוסר תחת אש",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1105.wav"
-          ],
-          "drive_filename": "פרק #1280 - עמיחי פישר ומוסר תחת אש.mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/1hPW9oTIUqTfidFRFScbhlC1vvg3yK2aH/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1105.wav"
-        },
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 29.11.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/41.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 29.11.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1FQ7C9Y8Q16NzvxHSAzW5eai-oobIa3GN/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/41.wav"
-        }
-      ]
     }
   ]
 }
