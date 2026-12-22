@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-22T01:31:18.610471+00:00",
+  "updated_at": "2026-12-22T08:02:49.397953+00:00",
   "runs": [
+    {
+      "run_id": "51005994163",
+      "run_number": "679",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-22T08:02:49.397953+00:00",
+      "israel_time": "22/12/2026 10:02",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51005994163",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "לבנון נגד חיזבאללה",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2717.wav"
+          ],
+          "drive_filename": "לבנון נגד חיזבאללה.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1l5Vi54T0lzaUa9eUAbjPN65_IR9_secZ/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2717.wav"
+        },
+        {
+          "podcast": "Startup for Startup",
+          "title": "הפרק האהוב של 2026: עדכון גרסה | מה AI באמת עשה לעולם ה-SaaS? עם רועי מן וערן זינמן",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/6/297.wav"
+          ],
+          "drive_filename": "הפרק האהוב של 2026_ עדכון גרסה _ מה AI באמת עשה לעולם ה-SaaS_ עם רועי מן וערן זינמן.mp3",
+          "drive_folder": "Startup for Startup",
+          "drive_url": "https://drive.google.com/file/d/1eWGUgtKo0T69BTUhkLTLD9WbLPy24Tgf/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/6/297.wav"
+        }
+      ]
+    },
     {
       "run_id": "50945094099",
       "run_number": "678",
@@ -2601,93 +2640,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46411708993",
       "items": []
-    },
-    {
-      "run_id": "46400101633",
-      "run_number": "578",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-30T10:32:45.417605+00:00",
-      "israel_time": "30/11/2026 12:32",
-      "uploads": 6,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46400101633",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "לא היה כלום?",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2699.wav"
-          ],
-          "drive_filename": "לא היה כלום_.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1PKKc7EucMhZfNRfsqkDYC6N_ERxRleHe/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2699.wav"
-        },
-        {
-          "podcast": "מגזין מעריב",
-          "title": "\"שרפתם כמעט שני מנדטים\": הבכיר ב\"עמך ישראל\" נשאל אם יתנצל - והשיב במילה אחת",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/15/36.wav"
-          ],
-          "drive_filename": "_שרפתם כמעט שני מנדטים_ הבכיר ב_עמך ישראל_ נשאל אם יתנצל - והשיב במילה אחת.mp3",
-          "drive_folder": "מגזין מעריב",
-          "drive_url": "https://drive.google.com/file/d/1CCqqI83CKawkbg-2TVJbcjYtbGQrUtxc/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/15/36.wav"
-        },
-        {
-          "podcast": "בזמן שעבדתם",
-          "title": "להמר על המחר: ראיון בלעדי עם וינוד קוסלה על כסף, כאוס ומשמעות",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/20/321.wav"
-          ],
-          "drive_filename": "להמר על המחר_ ראיון בלעדי עם וינוד קוסלה על כסף, כאוס ומשמעות.mp3",
-          "drive_folder": "בזמן שעבדתם",
-          "drive_url": "https://drive.google.com/file/d/19YUEDTMLcHgPV5PsHfcd25qC4g-1ktlR/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/20/321.wav"
-        },
-        {
-          "podcast": "עושים היסטוריה עם ערן ניצן",
-          "title": "עסק הביש – מי נתן את ההוראה? [עושים היסטוריה]",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/27/17.wav"
-          ],
-          "drive_filename": "עסק הביש – מי נתן את ההוראה_ [עושים היסטוריה].mp3",
-          "drive_folder": "עושים היסטוריה עם ערן ניצן",
-          "drive_url": "https://drive.google.com/file/d/1wVQvPlQuPB3XP6UiP1u_xrhu3iT4s3pI/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/27/17.wav"
-        },
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "אני שוכב לי על הגב",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/936.wav"
-          ],
-          "drive_filename": "אני שוכב לי על הגב.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/1uhRr4wmrf1koDoETqJH92DgnhJ-DIlXh/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/936.wav"
-        },
-        {
-          "podcast": "עושים תוכנה",
-          "title": "למה רוב החברות נכשלות בהטמעת אייג׳נטים | סהר כרמל [עושים תוכנה]",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/43/115.wav"
-          ],
-          "drive_filename": "למה רוב החברות נכשלות בהטמעת אייג׳נטים _ סהר כרמל [עושים תוכנה].mp3",
-          "drive_folder": "עושים תוכנה",
-          "drive_url": "https://drive.google.com/file/d/1jricPHcz--LW_bsEVNZ-rAjqe0EL1tdz/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/43/115.wav"
-        }
-      ]
     }
   ]
 }

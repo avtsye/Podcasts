@@ -1,210 +1,210 @@
 {
   "feeds": {
     "ehad_beyom": {
-      "last_checked": "2026-12-22T01:29:54.604805+00:00",
+      "last_checked": "2026-12-22T08:01:58.031885+00:00",
       "last_error": null
     },
     "geekonomy": {
-      "last_checked": "2026-12-22T01:29:56.760935+00:00",
+      "last_checked": "2026-12-22T08:01:59.330469+00:00",
       "last_error": null
     },
     "hayot_kes": {
-      "last_checked": "2026-12-22T01:29:57.721044+00:00",
+      "last_checked": "2026-12-22T08:02:00.169046+00:00",
       "last_error": null
     },
     "osim_tech": {
-      "last_checked": "2026-12-22T01:29:58.711716+00:00",
+      "last_checked": "2026-12-22T08:02:00.888527+00:00",
       "last_error": null
     },
     "hatshuva": {
-      "last_checked": "2026-12-22T01:29:59.401132+00:00",
+      "last_checked": "2026-12-22T08:02:01.299763+00:00",
       "last_error": null
     },
     "startup_for_startup": {
-      "last_checked": "2026-12-22T01:30:01.458152+00:00",
+      "last_checked": "2026-12-22T08:02:26.610096+00:00",
       "last_error": null
     },
     "money_engines": {
-      "last_checked": "2026-12-22T01:30:03.071046+00:00",
+      "last_checked": "2026-12-22T08:02:26.906925+00:00",
       "last_error": null
     },
     "history_for_children": {
-      "last_checked": "2026-12-22T01:30:04.085510+00:00",
+      "last_checked": "2026-12-22T08:02:27.413489+00:00",
       "last_error": null
     },
     "baduk": {
-      "last_checked": "2026-12-22T01:30:05.067700+00:00",
+      "last_checked": "2026-12-22T08:02:27.691480+00:00",
       "last_error": null
     },
     "20th_century": {
-      "last_checked": "2026-12-22T01:30:05.712251+00:00",
+      "last_checked": "2026-12-22T08:02:28.018626+00:00",
       "last_error": null
     },
     "sakranit": {
-      "last_checked": "2026-12-22T01:30:06.318107+00:00",
+      "last_checked": "2026-12-22T08:02:28.322673+00:00",
       "last_error": null
     },
     "out_of_memory": {
-      "last_checked": "2026-12-22T01:30:07.097859+00:00",
+      "last_checked": "2026-12-22T08:02:28.631285+00:00",
       "last_error": null
     },
     "erech_musaf": {
-      "last_checked": "2026-12-22T01:30:07.854661+00:00",
+      "last_checked": "2026-12-22T08:02:28.875799+00:00",
       "last_error": null
     },
     "team_atzmaim": {
-      "last_checked": "2026-12-22T01:30:08.306906+00:00",
+      "last_checked": "2026-12-22T08:02:29.099432+00:00",
       "last_error": null
     },
     "maariv_magazine": {
-      "last_checked": "2026-12-22T01:30:08.828949+00:00",
+      "last_checked": "2026-12-22T08:02:29.436518+00:00",
       "last_error": null
     },
     "cx_podcast": {
-      "last_checked": "2026-12-22T01:30:09.273937+00:00",
+      "last_checked": "2026-12-22T08:02:29.672694+00:00",
       "last_error": null
     },
     "haim_aherim": {
-      "last_checked": "2026-12-22T01:30:54.231884+00:00",
+      "last_checked": "2026-12-22T08:02:30.716573+00:00",
       "last_error": null
     },
     "esek_kalkali": {
-      "last_checked": "2026-12-22T01:30:54.757823+00:00",
+      "last_checked": "2026-12-22T08:02:30.974019+00:00",
       "last_error": null
     },
     "keta_kalkali": {
-      "last_checked": "2026-12-22T01:30:55.286941+00:00",
+      "last_checked": "2026-12-22T08:02:31.339668+00:00",
       "last_error": null
     },
     "zman_sheavodtem": {
       "last_error": null,
-      "last_checked": "2026-12-22T01:30:56.020014+00:00"
+      "last_checked": "2026-12-22T08:02:31.893853+00:00"
     },
     "little_university": {
-      "last_checked": "2026-12-22T01:30:56.584746+00:00",
+      "last_checked": "2026-12-22T08:02:32.228672+00:00",
       "last_error": null
     },
     "music_tech": {
-      "last_checked": "2026-12-22T01:30:57.025714+00:00",
+      "last_checked": "2026-12-22T08:02:32.502528+00:00",
       "last_error": null
     },
     "traveler": {
-      "last_checked": "2026-12-22T01:30:57.679234+00:00",
+      "last_checked": "2026-12-22T08:02:32.952883+00:00",
       "last_error": null
     },
     "ear_catcher": {
-      "last_checked": "2026-12-22T01:30:59.194713+00:00",
+      "last_checked": "2026-12-22T08:02:33.892144+00:00",
       "last_error": null
     },
     "historia_bederech": {
-      "last_checked": "2026-12-22T01:30:59.761293+00:00",
+      "last_checked": "2026-12-22T08:02:34.172509+00:00",
       "last_error": null
     },
     "historia_ktaim": {
-      "last_checked": "2026-12-22T01:31:00.005642+00:00",
-      "last_error": "RSS parse failed: <unknown>:2:0: not well-formed (invalid token)"
+      "last_checked": "2026-12-22T08:02:34.501916+00:00",
+      "last_error": null
     },
     "osim_historia": {
-      "last_checked": "2026-12-22T01:31:01.310916+00:00",
+      "last_checked": "2026-12-22T08:02:35.531820+00:00",
       "last_error": null
     },
     "yaldin": {
-      "last_error": "RSS parse failed: <unknown>:2:0: not well-formed (invalid token)",
-      "last_checked": "2026-12-22T01:31:01.707234+00:00"
+      "last_error": null,
+      "last_checked": "2026-12-22T08:02:36.215993+00:00"
     },
     "yetziat_ethiopia": {
-      "last_checked": "2026-12-22T01:31:02.329677+00:00",
-      "last_error": "RSS parse failed: <unknown>:2:0: not well-formed (invalid token)"
+      "last_checked": "2026-12-22T08:02:37.188730+00:00",
+      "last_error": null
     },
     "sogen_sodi": {
-      "last_checked": "2026-12-22T01:31:02.773920+00:00",
+      "last_checked": "2026-12-22T08:02:37.536140+00:00",
       "last_error": null
     },
     "sipur_beerech": {
-      "last_checked": "2026-12-22T01:31:03.155009+00:00",
-      "last_error": "RSS parse failed: <unknown>:2:0: not well-formed (invalid token)"
+      "last_checked": "2026-12-22T08:02:37.984577+00:00",
+      "last_error": null
     },
     "frontiers_youth": {
-      "last_checked": "2026-12-22T01:31:03.541459+00:00",
-      "last_error": "RSS parse failed: <unknown>:2:0: not well-formed (invalid token)"
+      "last_checked": "2026-12-22T08:02:38.420608+00:00",
+      "last_error": null
     },
     "three_who_know": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:06.674361+00:00",
+      "last_checked": "2026-12-22T08:02:40.303406+00:00",
       "last_error": null
     },
     "osim_software": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:07.655928+00:00",
+      "last_checked": "2026-12-22T08:02:40.984648+00:00",
       "last_error": null
     },
     "how_it_works": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:08.171612+00:00",
+      "last_checked": "2026-12-22T08:02:41.347186+00:00",
       "last_error": null
     },
     "historia_big_small": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:09.323948+00:00",
+      "last_checked": "2026-12-22T08:02:42.874743+00:00",
       "last_error": null
     },
     "world_war_two": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:09.713681+00:00",
+      "last_checked": "2026-12-22T08:02:43.135697+00:00",
       "last_error": null
     },
     "minhar_hazman": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:10.246254+00:00",
+      "last_checked": "2026-12-22T08:02:43.455328+00:00",
       "last_error": null
     },
     "triple_agent": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:10.515242+00:00",
+      "last_checked": "2026-12-22T08:02:43.590458+00:00",
       "last_error": null
     },
     "grush_hole": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:10.898218+00:00",
+      "last_checked": "2026-12-22T08:02:43.926489+00:00",
       "last_error": null
     },
     "hatzolelet": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:12.615309+00:00",
+      "last_checked": "2026-12-22T08:02:44.714743+00:00",
       "last_error": null
     },
     "osim_heshbon": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:13.412495+00:00",
+      "last_checked": "2026-12-22T08:02:45.269958+00:00",
       "last_error": null
     },
     "al_halal": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:14.024571+00:00",
+      "last_checked": "2026-12-22T08:02:45.625408+00:00",
       "last_error": null
     },
     "el_haeinsof": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:14.440213+00:00",
+      "last_checked": "2026-12-22T08:02:45.871084+00:00",
       "last_error": null
     },
     "madbarimda": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:14.913312+00:00",
+      "last_checked": "2026-12-22T08:02:46.148389+00:00",
       "last_error": null
     },
     "pashut_ai": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:15.684453+00:00",
+      "last_checked": "2026-12-22T08:02:46.587251+00:00",
       "last_error": null
     },
     "knesset_nichbada": {
-      "last_checked": "2026-12-22T01:31:16.007431+00:00",
+      "last_checked": "2026-12-22T08:02:46.759935+00:00",
       "last_error": null
     },
     "hapolitikaim": {
       "initialized": true,
-      "last_checked": "2026-12-22T01:31:16.317530+00:00",
+      "last_checked": "2026-12-22T08:02:47.025636+00:00",
       "last_error": null
     }
   },
@@ -75920,6 +75920,38 @@
       "drive_folder": "חיים של אחרים",
       "yemos_path": "ivr2:/1/17/53.wav",
       "notification_sent_at": "2026-12-22T01:31:17.496121+00:00"
+    },
+    "ehad_beyom:ca4294d8-392c-4172-9195-b52701750291": {
+      "podcast_id": "ehad_beyom",
+      "title": "לבנון נגד חיזבאללה",
+      "published": "Tue, 22 Dec 2026 02:50:00 +0000",
+      "audio_url": "https://traffic.omny.fm/d/clips/2ee97a4e-8795-4260-9648-accf00a38c6a/ac2da21e-2193-4683-bcb5-accf011076ad/ca4294d8-392c-4172-9195-b52701750291/audio.mp3?utm_source=Podcast&in_playlist=409bad89-c4c2-46cb-b69b-accf01152781",
+      "status": "notified",
+      "notification_status": "sent",
+      "yemos_status": "uploaded",
+      "processed_at": "2026-12-22T08:01:37.559040+00:00",
+      "drive_file_id": "1l5Vi54T0lzaUa9eUAbjPN65_IR9_secZ",
+      "drive_url": "https://drive.google.com/file/d/1l5Vi54T0lzaUa9eUAbjPN65_IR9_secZ/view?usp=drivesdk",
+      "drive_filename": "לבנון נגד חיזבאללה.mp3",
+      "drive_folder": "אחד ביום",
+      "yemos_path": "ivr2:/1/1/2717.wav",
+      "notification_sent_at": "2026-12-22T08:02:48.390996+00:00"
+    },
+    "startup_for_startup:426d7370-d4d2-4bbc-aeda-b527009be8c1": {
+      "podcast_id": "startup_for_startup",
+      "title": "הפרק האהוב של 2026: עדכון גרסה | מה AI באמת עשה לעולם ה-SaaS? עם רועי מן וערן זינמן",
+      "published": "Tue, 22 Dec 2026 03:00:00 +0000",
+      "audio_url": "https://traffic.omny.fm/d/clips/5065d512-1eb7-465b-8dd5-aab100df53d1/a4e98e7b-23d2-43d1-8c4a-aaf60091bfa0/426d7370-d4d2-4bbc-aeda-b527009be8c1/audio.mp3?utm_source=Podcast&in_playlist=ca90681b-3bb0-4e4c-a0e7-aaf60091bfae",
+      "status": "notified",
+      "notification_status": "sent",
+      "yemos_status": "uploaded",
+      "processed_at": "2026-12-22T08:02:03.133603+00:00",
+      "drive_file_id": "1eWGUgtKo0T69BTUhkLTLD9WbLPy24Tgf",
+      "drive_url": "https://drive.google.com/file/d/1eWGUgtKo0T69BTUhkLTLD9WbLPy24Tgf/view?usp=drivesdk",
+      "drive_filename": "הפרק האהוב של 2026_ עדכון גרסה _ מה AI באמת עשה לעולם ה-SaaS_ עם רועי מן וערן זינמן.mp3",
+      "drive_folder": "Startup for Startup",
+      "yemos_path": "ivr2:/1/6/297.wav",
+      "notification_sent_at": "2026-12-22T08:02:48.391009+00:00"
     }
   }
 }
