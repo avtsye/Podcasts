@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-22T09:01:55.136517+00:00",
+  "updated_at": "2026-12-22T15:50:09.357210+00:00",
   "runs": [
+    {
+      "run_id": "51100082295",
+      "run_number": "681",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-22T15:50:09.357210+00:00",
+      "israel_time": "22/12/2026 17:50",
+      "uploads": 3,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51100082295",
+      "items": [
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1290 - איתי אנגל",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1115.wav"
+          ],
+          "drive_filename": "פרק #1290 - איתי אנגל.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/1ECAOsbYGAH_1KBSujf4dVMqvPsZC9kOI/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1115.wav"
+        },
+        {
+          "podcast": "מגזין מעריב",
+          "title": "מעל הליגה – פרק 60 | מכבי תל אביב בורחת לליגה?",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/51.wav"
+          ],
+          "drive_filename": "מעל הליגה – פרק 60 _ מכבי תל אביב בורחת לליגה_.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1zdyj7wH8B_wjfd4jlkbmoPqtPeO0GMVi/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/51.wav"
+        },
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "רובוט שאפשר לאכול",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/42/950.wav"
+          ],
+          "drive_filename": "רובוט שאפשר לאכול.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/1k_3Sx1vkcyxl9yaO9I9ctDX3OcOWWNiN/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/42/950.wav"
+        }
+      ]
+    },
     {
       "run_id": "51016653052",
       "run_number": "680",
@@ -2638,33 +2689,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46559953685",
       "items": []
-    },
-    {
-      "run_id": "46538059480",
-      "run_number": "580",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-11-30T23:37:42.345938+00:00",
-      "israel_time": "01/12/2026 01:37",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46538059480",
-      "items": [
-        {
-          "podcast": "מגזין מעריב",
-          "title": "\"זה ריסק אותה\": עורך הדין של הסוהרת שננעלה עם שני אסירים חוזר לפרשה",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/15/37.wav"
-          ],
-          "drive_filename": "_זה ריסק אותה_ עורך הדין של הסוהרת שננעלה עם שני אסירים חוזר לפרשה.mp3",
-          "drive_folder": "מגזין מעריב",
-          "drive_url": "https://drive.google.com/file/d/1YDiKgz6I8wheuPfEm1YEUukM_AfFR0ka/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/15/37.wav"
-        }
-      ]
     }
   ]
 }
