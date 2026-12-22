@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-22T21:05:29.985976+00:00",
+  "updated_at": "2026-12-22T22:03:05.531636+00:00",
   "runs": [
+    {
+      "run_id": "51181132996",
+      "run_number": "684",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-22T22:03:05.531636+00:00",
+      "israel_time": "23/12/2026 00:03",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51181132996",
+      "items": [
+        {
+          "podcast": "חיים של אחרים",
+          "title": "חיים של אחרים | 22.12.26",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/17/54.wav"
+          ],
+          "drive_filename": "חיים של אחרים _ 22.12.26.mp3",
+          "drive_folder": "חיים של אחרים",
+          "drive_url": "https://drive.google.com/file/d/1aM7ziUaoJexbrRWrf3fZbTtDDT9yUTWK/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/17/54.wav"
+        }
+      ]
+    },
     {
       "run_id": "51169515616",
       "run_number": "683",
@@ -2587,45 +2614,6 @@
           "drive_folder": "שלושה שיודעים",
           "drive_url": "https://drive.google.com/file/d/1bXSnIEb14XSiitmln4VvMzVMlY1Wc283/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/42/938.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "46746661913",
-      "run_number": "583",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-01T21:17:39.465668+00:00",
-      "israel_time": "01/12/2026 23:17",
-      "uploads": 2,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46746661913",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1281 - אלדד קובנלץ ותאגיד השידור",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1106.wav"
-          ],
-          "drive_filename": "פרק #1281 - אלדד קובנלץ ותאגיד השידור.mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/1_8P6PcNnvrHGvP99tT0DOy3xzQkcGhSV/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1106.wav"
-        },
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 01.12.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/42.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 01.12.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1vq63uH_NzU7cLvQLZn_NHqbI5tG8eMcL/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/42.wav"
         }
       ]
     }
