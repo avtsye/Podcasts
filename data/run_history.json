@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-22T08:02:49.397953+00:00",
+  "updated_at": "2026-12-22T09:01:55.136517+00:00",
   "runs": [
+    {
+      "run_id": "51016653052",
+      "run_number": "680",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-22T09:01:55.136517+00:00",
+      "israel_time": "22/12/2026 11:01",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51016653052",
+      "items": [
+        {
+          "podcast": "מגזין מעריב",
+          "title": "יש לכם קרן השתלמות? זה מה שכדאי לעשות עם הכסף לפני ש-2026 מסתיימת",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/49.wav"
+          ],
+          "drive_filename": "יש לכם קרן השתלמות_ זה מה שכדאי לעשות עם הכסף לפני ש-2026 מסתיימת.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1FRtUPC3Ch4VY2GQHd60tSb1jxklZSIt3/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/49.wav"
+        },
+        {
+          "podcast": "מגזין מעריב",
+          "title": "סרן במילואים חושפת מה קורה מאחורי הקלעים של המחאה: \"מקבלים שיחות 'הקש בגג'\"",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/50.wav"
+          ],
+          "drive_filename": "סרן במילואים חושפת מה קורה מאחורי הקלעים של המחאה_ _מקבלים שיחות 'הקש בגג'_.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1ASvEp5l7TCONvNuHyr4vMoMsTqaK0Qsm/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/50.wav"
+        }
+      ]
+    },
     {
       "run_id": "51005994163",
       "run_number": "679",
@@ -2626,20 +2665,6 @@
           "yemos_path": "ivr2:/1/15/37.wav"
         }
       ]
-    },
-    {
-      "run_id": "46411708993",
-      "run_number": "579",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-11-30T11:42:55.083915+00:00",
-      "israel_time": "30/11/2026 13:42",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46411708993",
-      "items": []
     }
   ]
 }

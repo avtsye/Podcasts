@@ -29634,6 +29634,22 @@
       "path": "ivr2:/1/6/297.wav",
       "filename_stem": "297",
       "uploaded_at": "2026-12-22T08:02:26.495439+00:00"
+    },
+    "maariv_magazine:f6f4bb8b-da6b-4e32-8ac4-b51a00ef4e88": {
+      "podcast_id": "maariv_magazine",
+      "title": "יש לכם קרן השתלמות? זה מה שכדאי לעשות עם הכסף לפני ש-2026 מסתיימת",
+      "status": "uploaded",
+      "path": "ivr2:/1/15/49.wav",
+      "filename_stem": "49",
+      "uploaded_at": "2026-12-22T09:00:11.305764+00:00"
+    },
+    "maariv_magazine:7ca0b0d0-1278-4b89-9a0b-b52200eec5a3": {
+      "podcast_id": "maariv_magazine",
+      "title": "סרן במילואים חושפת מה קורה מאחורי הקלעים של המחאה: \"מקבלים שיחות 'הקש בגג'\"",
+      "status": "uploaded",
+      "path": "ivr2:/1/15/50.wav",
+      "filename_stem": "50",
+      "uploaded_at": "2026-12-22T09:01:30.774129+00:00"
     }
   },
   "next_numbers": {
@@ -29651,7 +29667,7 @@
     "12": 11,
     "13": 11,
     "14": 5,
-    "15": 49,
+    "15": 51,
     "16": 14,
     "17": 54,
     "18": 11,
