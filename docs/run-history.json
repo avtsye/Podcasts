@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-23T07:46:22.696818+00:00",
+  "updated_at": "2026-12-23T10:17:19.040498+00:00",
   "runs": [
+    {
+      "run_id": "51306513745",
+      "run_number": "688",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-23T10:17:19.040498+00:00",
+      "israel_time": "23/12/2026 12:17",
+      "uploads": 2,
+      "feed_errors": 1,
+      "target_errors": 1,
+      "partial": true,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51306513745",
+      "items": [
+        {
+          "podcast": "Ear Catcher",
+          "title": "מותג שלא ירגש, ייעלם. פרק 462 עם אריאלה דניאלי ועומר מילויצקי, מומחי חדשנות וחוויית לקוח",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/24/24.wav"
+          ],
+          "drive_filename": "מותג שלא ירגש, ייעלם. פרק 462 עם אריאלה דניאלי ועומר מילויצקי, מומחי חדשנות וחוויית לקוח.mp3",
+          "drive_folder": "Ear Catcher",
+          "drive_url": "https://drive.google.com/file/d/1pRT8e98nTj2UKqByyBlvbaedC5jY46Mi/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/24/24.wav"
+        },
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "המחקר שגילה: מה הסרט האהוב עליכם אומר על האישיות שלכם",
+          "destinations": [
+            "Google Drive"
+          ],
+          "drive_filename": "המחקר שגילה_ מה הסרט האהוב עליכם אומר על האישיות שלכם.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/195xTg7YtLbck-bNeX3eqzJaE_pJoY6o_/view?usp=drivesdk"
+        }
+      ]
+    },
     {
       "run_id": "51278903708",
       "run_number": "687",
@@ -2501,33 +2538,6 @@
           "drive_folder": "גיקונומי",
           "drive_url": "https://drive.google.com/file/d/1PTSiQI7IWcT9BIeefqshiDQjP6fvdKG0/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/2/1107.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "47178362473",
-      "run_number": "587",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-03T18:51:47.791316+00:00",
-      "israel_time": "03/12/2026 20:51",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47178362473",
-      "items": [
-        {
-          "podcast": "חיות כיס",
-          "title": "כיסון 27: וורן באפט, המיליארדר הצנוע",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/3/20.wav"
-          ],
-          "drive_filename": "כיסון 27_ וורן באפט, המיליארדר הצנוע.mp3",
-          "drive_folder": "חיות כיס",
-          "drive_url": "https://drive.google.com/file/d/1y-9wyWrge1CQR3HhJwGqWkN3HDTb_yay/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/3/20.wav"
         }
       ]
     }

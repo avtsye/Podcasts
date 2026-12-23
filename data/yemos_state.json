@@ -29706,6 +29706,23 @@
       "path": "ivr2:/1/54/3.wav",
       "filename_stem": "3",
       "uploaded_at": "2026-12-23T07:46:19.143689+00:00"
+    },
+    "ear_catcher:f91ca8bf-fc38-4e22-ae06-b525013702a0": {
+      "podcast_id": "ear_catcher",
+      "title": "מותג שלא ירגש, ייעלם. פרק 462 עם אריאלה דניאלי ועומר מילויצקי, מומחי חדשנות וחוויית לקוח",
+      "status": "uploaded",
+      "path": "ivr2:/1/24/24.wav",
+      "filename_stem": "24",
+      "uploaded_at": "2026-12-23T10:14:16.924784+00:00"
+    },
+    "three_who_know:fe8f885f-4bb1-4b71-8f9d-b5290091ef70": {
+      "podcast_id": "three_who_know",
+      "title": "המחקר שגילה: מה הסרט האהוב עליכם אומר על האישיות שלכם",
+      "status": "error",
+      "error": "UploadFile request failed: ('Connection aborted.', TimeoutError('The write operation timed out'))",
+      "updated_at": "2026-12-23T10:17:10.325907+00:00",
+      "attempt_count": 1,
+      "next_retry": "2026-12-23T11:17:10.325934+00:00"
     }
   },
   "next_numbers": {
@@ -29739,9 +29756,9 @@
     "39": 9,
     "40": 7,
     "20": 325,
-    "24": 24,
+    "24": 25,
     "41": 11,
-    "42": 951,
+    "42": 952,
     "55": 113,
     "43": 117,
     "50": 14,
