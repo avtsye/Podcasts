@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-22T22:03:05.531636+00:00",
+  "updated_at": "2026-12-23T01:27:05.348489+00:00",
   "runs": [
+    {
+      "run_id": "51218299452",
+      "run_number": "685",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-12-23T01:27:05.348489+00:00",
+      "israel_time": "23/12/2026 03:27",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51218299452",
+      "items": []
+    },
     {
       "run_id": "51181132996",
       "run_number": "684",
@@ -2551,69 +2565,6 @@
           "drive_folder": "הצוללת",
           "drive_url": "https://drive.google.com/file/d/1zy01q1a7KjcOAXHfMEukiz-wXMaXS9Yz/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/50/9.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "46866677519",
-      "run_number": "584",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-12-02T11:02:55.136047+00:00",
-      "israel_time": "02/12/2026 13:02",
-      "uploads": 4,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46866677519",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "הימין הקיצוני חוזר לספרד",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2701.wav"
-          ],
-          "drive_filename": "הימין הקיצוני חוזר לספרד.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1sjdnq7UwjhKFOmuzZaBSQjuzHunjlXT6/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2701.wav"
-        },
-        {
-          "podcast": "חיות כיס",
-          "title": "פרק 368: פרדוקס ההתפלה",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/3/19.wav"
-          ],
-          "drive_filename": "פרק 368_ פרדוקס ההתפלה.mp3",
-          "drive_folder": "חיות כיס",
-          "drive_url": "https://drive.google.com/file/d/1DIdwJv4uqENeagH-PT_mRsnAopkSRvXb/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/3/19.wav"
-        },
-        {
-          "podcast": "בזמן שעבדתם",
-          "title": "קוד קל לפיצוח: עוד כמה זמן ההצפנה תגן עלינו?",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/20/322.wav"
-          ],
-          "drive_filename": "קוד קל לפיצוח_ עוד כמה זמן ההצפנה תגן עלינו_.mp3",
-          "drive_folder": "בזמן שעבדתם",
-          "drive_url": "https://drive.google.com/file/d/1re6BSsEf_KPucC53KE8zt7m4pGj13Q65/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/20/322.wav"
-        },
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "שיר לארץ החומה, האדמדמת, הגדולה",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/938.wav"
-          ],
-          "drive_filename": "שיר לארץ החומה, האדמדמת, הגדולה.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/1bXSnIEb14XSiitmln4VvMzVMlY1Wc283/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/938.wav"
         }
       ]
     }
