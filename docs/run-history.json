@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-23T01:27:05.348489+00:00",
+  "updated_at": "2026-12-23T02:28:05.182133+00:00",
   "runs": [
+    {
+      "run_id": "51228163981",
+      "run_number": "686",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-23T02:28:05.182133+00:00",
+      "israel_time": "23/12/2026 04:28",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51228163981",
+      "items": []
+    },
     {
       "run_id": "51218299452",
       "run_number": "685",
@@ -2538,33 +2552,6 @@
           "drive_folder": "Ear Catcher",
           "drive_url": "https://drive.google.com/file/d/1c19Jw2ohG27a-nLgFaB2TlDeYe2mSwcn/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/24/21.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "46929160337",
-      "run_number": "585",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-02T16:52:07.710961+00:00",
-      "israel_time": "02/12/2026 18:52",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/46929160337",
-      "items": [
-        {
-          "podcast": "הצוללת",
-          "title": "האם הדמוקרטים בדרך לבית הלבן – ומה יעלה בגורל הסיוע לישראל? | פרק 396",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/50/9.wav"
-          ],
-          "drive_filename": "האם הדמוקרטים בדרך לבית הלבן – ומה יעלה בגורל הסיוע לישראל_ _ פרק 396.mp3",
-          "drive_folder": "הצוללת",
-          "drive_url": "https://drive.google.com/file/d/1zy01q1a7KjcOAXHfMEukiz-wXMaXS9Yz/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/50/9.wav"
         }
       ]
     }
