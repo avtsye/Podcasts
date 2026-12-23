@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-23T20:45:50.884189+00:00",
+  "updated_at": "2026-12-23T23:04:44.835188+00:00",
   "runs": [
+    {
+      "run_id": "51459323090",
+      "run_number": "692",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-23T23:04:44.835188+00:00",
+      "israel_time": "24/12/2026 01:04",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51459323090",
+      "items": [
+        {
+          "podcast": "חיים של אחרים",
+          "title": "חיים של אחרים | 23.12.26",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/17/55.wav"
+          ],
+          "drive_filename": "חיים של אחרים _ 23.12.26.mp3",
+          "drive_folder": "חיים של אחרים",
+          "drive_url": "https://drive.google.com/file/d/1NtwpOrWMQp93182GQWp4JfgYt_I6s5KJ/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/17/55.wav"
+        }
+      ]
+    },
     {
       "run_id": "51434038547",
       "run_number": "691",
@@ -2520,20 +2547,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47451638342",
-      "items": []
-    },
-    {
-      "run_id": "47405357937",
-      "run_number": "591",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-04T19:10:25.916297+00:00",
-      "israel_time": "04/12/2026 21:10",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47405357937",
       "items": []
     }
   ]
