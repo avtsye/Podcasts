@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-23T02:28:05.182133+00:00",
+  "updated_at": "2026-12-23T07:46:22.696818+00:00",
   "runs": [
+    {
+      "run_id": "51278903708",
+      "run_number": "687",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-23T07:46:22.696818+00:00",
+      "israel_time": "23/12/2026 09:46",
+      "uploads": 3,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51278903708",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "האתגרים של ועדת החקירה הממלכתית",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2718.wav"
+          ],
+          "drive_filename": "האתגרים של ועדת החקירה הממלכתית.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1y3guRwfEJgSvlSra7-d_A8o6caUxREc1/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2718.wav"
+        },
+        {
+          "podcast": "חיות כיס",
+          "title": "פרק 371: פקיד השומה החדש שלכם",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/3/23.wav"
+          ],
+          "drive_filename": "פרק 371_ פקיד השומה החדש שלכם.mp3",
+          "drive_folder": "חיות כיס",
+          "drive_url": "https://drive.google.com/file/d/1FVL59bsIHJu2Sh5bV6NfotdSc9EMhEAT/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/3/23.wav"
+        },
+        {
+          "podcast": "מדברימדע",
+          "title": "פרופ' אילן יונגסטר - המיקרוביום: החברים הזעירים שמשפיעים על הבריאות שלנו",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/54/3.wav"
+          ],
+          "drive_filename": "פרופ' אילן יונגסטר - המיקרוביום_ החברים הזעירים שמשפיעים על הבריאות שלנו.mp3",
+          "drive_folder": "מדברימדע",
+          "drive_url": "https://drive.google.com/file/d/1JOsr1RWrkkpGKdqdmHU29M-dr7NlsiQu/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/54/3.wav"
+        }
+      ]
+    },
     {
       "run_id": "51228163981",
       "run_number": "686",
@@ -2477,81 +2528,6 @@
           "drive_folder": "חיות כיס",
           "drive_url": "https://drive.google.com/file/d/1y-9wyWrge1CQR3HhJwGqWkN3HDTb_yay/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/3/20.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "47113664138",
-      "run_number": "586",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-12-03T13:18:56.974603+00:00",
-      "israel_time": "03/12/2026 15:18",
-      "uploads": 5,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47113664138",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "איך להקים ממשלה עם יהדות התורה?",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2702.wav"
-          ],
-          "drive_filename": "איך להקים ממשלה עם יהדות התורה_.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1aij5wjNGbdjPOLzCNFdnKEDShoH9vj8L/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2702.wav"
-        },
-        {
-          "podcast": "מנועי הכסף",
-          "title": "המורשת של באפט ולמה הבורסה רוצה ממשלה",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/7/22.wav"
-          ],
-          "drive_filename": "המורשת של באפט ולמה הבורסה רוצה ממשלה.mp3",
-          "drive_folder": "מנועי הכסף",
-          "drive_url": "https://drive.google.com/file/d/1EoDGiVVO8TcEt5YehGOVBUtKn_1iZpsa/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/7/22.wav"
-        },
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 02.12.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/43.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 02.12.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1C16eQoyUlfKvlIZ-lXSW7e0ZWX7CARls/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/43.wav"
-        },
-        {
-          "podcast": "הנוסע המתמיד עם נדב יעקבי",
-          "title": "כשמנצ'סטר יונייטד ירדה ליגה",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/23/21.wav"
-          ],
-          "drive_filename": "כשמנצ'סטר יונייטד ירדה ליגה.mp3",
-          "drive_folder": "הנוסע המתמיד עם נדב יעקבי",
-          "drive_url": "https://drive.google.com/file/d/1xcc_qxnevoN9ArBYN9fiGpbWM3tDtEtz/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/23/21.wav"
-        },
-        {
-          "podcast": "Ear Catcher",
-          "title": "הפיקסל הגיע לאודיו ושינה את הכל. פרק 459 עם דרור גנות, בעלים-שותף ב-ADIO",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/24/21.wav"
-          ],
-          "drive_filename": "הפיקסל הגיע לאודיו ושינה את הכל. פרק 459 עם דרור גנות, בעלים-שותף ב-ADIO.mp3",
-          "drive_folder": "Ear Catcher",
-          "drive_url": "https://drive.google.com/file/d/1c19Jw2ohG27a-nLgFaB2TlDeYe2mSwcn/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/24/21.wav"
         }
       ]
     }
