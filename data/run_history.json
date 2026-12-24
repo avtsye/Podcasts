@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-24T00:56:40.637420+00:00",
+  "updated_at": "2026-12-24T03:22:09.157512+00:00",
   "runs": [
+    {
+      "run_id": "51499446981",
+      "run_number": "694",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-24T03:22:09.157512+00:00",
+      "israel_time": "24/12/2026 05:22",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51499446981",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "משרד חוץ חדש",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2719.wav"
+          ],
+          "drive_filename": "משרד חוץ חדש.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1DSx_2kpue_p9uIVgeeizyz-oknOlKfbq/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2719.wav"
+        },
+        {
+          "podcast": "הצוללת",
+          "title": "אסף חרל\"פ מדבר לראשונה על המותגים הסיניים ושוק הרכב הישראלי | כוחות השוק",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/50/14.wav"
+          ],
+          "drive_filename": "אסף חרל_פ מדבר לראשונה על המותגים הסיניים ושוק הרכב הישראלי _ כוחות השוק.mp3",
+          "drive_folder": "הצוללת",
+          "drive_url": "https://drive.google.com/file/d/1n-IjRKHzbjhFomUeiyadsE0rWiJaJ5Cg/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/50/14.wav"
+        }
+      ]
+    },
     {
       "run_id": "51477594012",
       "run_number": "693",
@@ -2533,20 +2572,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47496297240",
-      "items": []
-    },
-    {
-      "run_id": "47463980311",
-      "run_number": "593",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-05T01:52:02.475508+00:00",
-      "israel_time": "05/12/2026 03:52",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47463980311",
       "items": []
     }
   ]
