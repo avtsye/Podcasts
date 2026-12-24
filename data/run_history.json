@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-24T14:53:32.714725+00:00",
+  "updated_at": "2026-12-24T18:50:44.628302+00:00",
   "runs": [
+    {
+      "run_id": "51647016106",
+      "run_number": "698",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-24T18:50:44.628302+00:00",
+      "israel_time": "24/12/2026 20:50",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51647016106",
+      "items": [
+        {
+          "podcast": "מנועי הכסף",
+          "title": "טראמפ דחה את מלחמת הסחר, הצרות של סין נשארו",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/7/25.wav"
+          ],
+          "drive_filename": "טראמפ דחה את מלחמת הסחר, הצרות של סין נשארו.mp3",
+          "drive_folder": "מנועי הכסף",
+          "drive_url": "https://drive.google.com/file/d/18eNrxUhcgfxaEz8zO6kVbu6E71YAh78f/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/7/25.wav"
+        }
+      ]
+    },
     {
       "run_id": "51608820038",
       "run_number": "697",
@@ -2571,20 +2598,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47579895232",
-      "items": []
-    },
-    {
-      "run_id": "47558840783",
-      "run_number": "597",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-05T19:19:28.342251+00:00",
-      "israel_time": "05/12/2026 21:19",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47558840783",
       "items": []
     }
   ]
