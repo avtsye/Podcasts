@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-24T07:14:17.324208+00:00",
+  "updated_at": "2026-12-24T11:36:31.113692+00:00",
   "runs": [
+    {
+      "run_id": "51576354724",
+      "run_number": "696",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-24T11:36:31.113692+00:00",
+      "israel_time": "24/12/2026 13:36",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51576354724",
+      "items": [
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1291 - העתיד והעבר הכלכלי של העם היהודי",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1116.wav"
+          ],
+          "drive_filename": "פרק #1291 - העתיד והעבר הכלכלי של העם היהודי.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/13k8HtO1ode1SABJKZpmt4tolG7JNYk0K/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1116.wav"
+        }
+      ]
+    },
     {
       "run_id": "51533787535",
       "run_number": "695",
@@ -2558,20 +2585,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47544943454",
-      "items": []
-    },
-    {
-      "run_id": "47511219154",
-      "run_number": "595",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-05T10:48:57.823297+00:00",
-      "israel_time": "05/12/2026 12:48",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47511219154",
       "items": []
     }
   ]
