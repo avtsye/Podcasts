@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-25T06:12:28.556459+00:00",
+  "updated_at": "2026-12-25T13:57:00.531976+00:00",
   "runs": [
+    {
+      "run_id": "51795673462",
+      "run_number": "703",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-25T13:57:00.531976+00:00",
+      "israel_time": "25/12/2026 15:57",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51795673462",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "ראיתי שמעתי: דנה ברגר",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2720.wav"
+          ],
+          "drive_filename": "ראיתי שמעתי_ דנה ברגר.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/15Q0q605JAEXrVATimz8TfJdvtJ_kA6VJ/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2720.wav"
+        }
+      ]
+    },
     {
       "run_id": "51737431324",
       "run_number": "702",
@@ -2524,20 +2551,6 @@
           "yemos_path": "ivr2:/1/11/18.wav"
         }
       ]
-    },
-    {
-      "run_id": "47653096037",
-      "run_number": "602",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-12-06T13:07:59.296017+00:00",
-      "israel_time": "06/12/2026 15:07",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47653096037",
-      "items": []
     }
   ]
 }

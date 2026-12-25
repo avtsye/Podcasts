@@ -29786,10 +29786,18 @@
       "path": "ivr2:/1/5/115.wav",
       "filename_stem": "115",
       "uploaded_at": "2026-12-25T06:12:05.623314+00:00"
+    },
+    "ehad_beyom:853b4796-d761-41c2-95ae-b52b008955ec": {
+      "podcast_id": "ehad_beyom",
+      "title": "ראיתי שמעתי: דנה ברגר",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2720.wav",
+      "filename_stem": "2720",
+      "uploaded_at": "2026-12-25T13:56:23.010279+00:00"
     }
   },
   "next_numbers": {
-    "1": 2720,
+    "1": 2721,
     "2": 1117,
     "3": 24,
     "4": 20,
