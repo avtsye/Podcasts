@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-25T00:38:34.751756+00:00",
+  "updated_at": "2026-12-25T06:12:28.556459+00:00",
   "runs": [
+    {
+      "run_id": "51737431324",
+      "run_number": "702",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-25T06:12:28.556459+00:00",
+      "israel_time": "25/12/2026 08:12",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51737431324",
+      "items": [
+        {
+          "podcast": "התשובה",
+          "title": "אידיוקרטיה ב': האם הטכנולוגיה עושה אותנו טיפשים? [התשובה]",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/5/115.wav"
+          ],
+          "drive_filename": "אידיוקרטיה ב'_ האם הטכנולוגיה עושה אותנו טיפשים_ [התשובה].mp3",
+          "drive_folder": "התשובה",
+          "drive_url": "https://drive.google.com/file/d/1-8h-RluyLjWjUrVY372vzc7yUYA21TlF/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/5/115.wav"
+        }
+      ]
+    },
     {
       "run_id": "51695312600",
       "run_number": "701",
@@ -2511,57 +2538,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47653096037",
       "items": []
-    },
-    {
-      "run_id": "47638586533",
-      "run_number": "601",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-06T10:30:29.463732+00:00",
-      "israel_time": "06/12/2026 12:30",
-      "uploads": 3,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47638586533",
-      "items": [
-        {
-          "podcast": "מגזין מעריב",
-          "title": "עורכת הדין של בכירי עולם הפשע על תיקי נתניהו: \"זה מפתיע אתכם?\"",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/15/40.wav"
-          ],
-          "drive_filename": "עורכת הדין של בכירי עולם הפשע על תיקי נתניהו_ _זה מפתיע אתכם_.mp3",
-          "drive_folder": "מגזין מעריב",
-          "drive_url": "https://drive.google.com/file/d/1BMb8CXZnM35m-WtDWBrltKQ8vnWGKE82/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/15/40.wav"
-        },
-        {
-          "podcast": "The CX PODCAST",
-          "title": "\"תפיסת השירות שלנו נשענת על 103 - המספר שכל בית בישראל מכיר\"",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/16/13.wav"
-          ],
-          "drive_filename": "_תפיסת השירות שלנו נשענת על 103 - המספר שכל בית בישראל מכיר_.mp3",
-          "drive_folder": "The CX PODCAST",
-          "drive_url": "https://drive.google.com/file/d/1HMV_OP-EyqAYrNLp8Z5KNeTTlGywnnFM/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/16/13.wav"
-        },
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "יש לי חור שחור בצורה שלך",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/939.wav"
-          ],
-          "drive_filename": "יש לי חור שחור בצורה שלך.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/1vybMF6wqErtR5z4uI-GNmAzdkiW3A4io/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/939.wav"
-        }
-      ]
     }
   ]
 }

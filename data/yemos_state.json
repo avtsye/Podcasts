@@ -29778,6 +29778,14 @@
       "path": "ivr2:/1/7/25.wav",
       "filename_stem": "25",
       "uploaded_at": "2026-12-24T18:50:10.368537+00:00"
+    },
+    "hatshuva:https://api.spreaker.com/episode/77216107": {
+      "podcast_id": "hatshuva",
+      "title": "אידיוקרטיה ב': האם הטכנולוגיה עושה אותנו טיפשים? [התשובה]",
+      "status": "uploaded",
+      "path": "ivr2:/1/5/115.wav",
+      "filename_stem": "115",
+      "uploaded_at": "2026-12-25T06:12:05.623314+00:00"
     }
   },
   "next_numbers": {
@@ -29785,7 +29793,7 @@
     "2": 1117,
     "3": 24,
     "4": 20,
-    "5": 115,
+    "5": 116,
     "6": 298,
     "7": 26,
     "8": 12,
