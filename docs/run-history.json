@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-24T23:32:41.624533+00:00",
+  "updated_at": "2026-12-25T00:38:34.751756+00:00",
   "runs": [
+    {
+      "run_id": "51695312600",
+      "run_number": "701",
+      "event": "repository_dispatch",
+      "status": "success",
+      "utc_time": "2026-12-25T00:38:34.751756+00:00",
+      "israel_time": "25/12/2026 02:38",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51695312600",
+      "items": []
+    },
     {
       "run_id": "51686525367",
       "run_number": "700",
@@ -2546,57 +2560,6 @@
           "drive_folder": "שלושה שיודעים",
           "drive_url": "https://drive.google.com/file/d/1vybMF6wqErtR5z4uI-GNmAzdkiW3A4io/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/42/939.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "47605087988",
-      "run_number": "600",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-12-06T03:50:50.078410+00:00",
-      "israel_time": "06/12/2026 05:50",
-      "uploads": 3,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47605087988",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "מה בנט רוצה?",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2704.wav"
-          ],
-          "drive_filename": "מה בנט רוצה_.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1ElyhFh6vfH1KzgQ0HBztBYXFB_DaBCxZ/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2704.wav"
-        },
-        {
-          "podcast": "הצוללת",
-          "title": "אחרי מותו: איך להשקיע כמו וורן באפט? | שידור חוזר",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/50/10.wav"
-          ],
-          "drive_filename": "אחרי מותו_ איך להשקיע כמו וורן באפט_ _ שידור חוזר.mp3",
-          "drive_folder": "הצוללת",
-          "drive_url": "https://drive.google.com/file/d/1XUEko46cSpojWfCgKzRNE_8ewsLr2cIw/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/50/10.wav"
-        },
-        {
-          "podcast": "פשוט AI",
-          "title": "קוונטים, בינה מלאכותית ופריצות: האם ההצפנה של היום עומדת לקרוס? 🔑 | פרק 196 עם רן בר-זיק",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/55/110.wav"
-          ],
-          "drive_filename": "קוונטים, בינה מלאכותית ופריצות_ האם ההצפנה של היום עומדת לקרוס_ 🔑 _ פרק 196 עם רן בר-זיק.mp3",
-          "drive_folder": "פשוט AI",
-          "drive_url": "https://drive.google.com/file/d/1s7HSIsBK6Cn05LQiXkFkdQiSgYs-KoSE/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/55/110.wav"
         }
       ]
     }
