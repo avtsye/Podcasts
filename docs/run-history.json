@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-26T05:59:42.150868+00:00",
+  "updated_at": "2026-12-26T06:00:40.471598+00:00",
   "runs": [
+    {
+      "run_id": "51906190970",
+      "run_number": "708",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-26T06:00:40.471598+00:00",
+      "israel_time": "26/12/2026 08:00",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51906190970",
+      "items": []
+    },
     {
       "run_id": "51906132233",
       "run_number": "707",
@@ -2448,33 +2462,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47968258725",
       "items": []
-    },
-    {
-      "run_id": "47968089260",
-      "run_number": "607",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-12-08T02:08:03.661786+00:00",
-      "israel_time": "08/12/2026 04:08",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47968089260",
-      "items": [
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 07.12.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/45.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 07.12.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1b_7336T79lvIRSHc47j5KRTNFPK6Fb14/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/45.wav"
-        }
-      ]
     }
   ]
 }
