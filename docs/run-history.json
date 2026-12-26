@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-26T00:06:24.075795+00:00",
+  "updated_at": "2026-12-26T00:07:24.218353+00:00",
   "runs": [
+    {
+      "run_id": "51868460674",
+      "run_number": "706",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-26T00:07:24.218353+00:00",
+      "israel_time": "26/12/2026 02:07",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/51868460674",
+      "items": []
+    },
     {
       "run_id": "51868365288",
       "run_number": "705",
@@ -2496,33 +2510,6 @@
           "drive_folder": "עושים חשבון",
           "drive_url": "https://drive.google.com/file/d/1c4A73EnezlJcJBKbagThyRxDHljnz_64/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/51/5.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "47731956904",
-      "run_number": "605",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-07T01:55:23.923987+00:00",
-      "israel_time": "07/12/2026 03:55",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/47731956904",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1283 - ד״ר מייק ארליכסון",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1108.wav"
-          ],
-          "drive_filename": "פרק #1283 - ד״ר מייק ארליכסון.mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/1CkoXMIlRviVKbOUTuL3_NOG128dNQw3Q/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1108.wav"
         }
       ]
     }
