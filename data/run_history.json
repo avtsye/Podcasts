@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-27T20:47:44.432992+00:00",
+  "updated_at": "2026-12-27T22:52:18.231410+00:00",
   "runs": [
+    {
+      "run_id": "52183729575",
+      "run_number": "723",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-27T22:52:18.231410+00:00",
+      "israel_time": "28/12/2026 00:52",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52183729575",
+      "items": [
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1292 - נדב שטינברג וחוכמת השווקים",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1117.wav"
+          ],
+          "drive_filename": "פרק #1292 - נדב שטינברג וחוכמת השווקים.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/1zEdiJj7W47MG7PwZ82R4Ob3GaB1GuuvM/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1117.wav"
+        },
+        {
+          "podcast": "חיים של אחרים",
+          "title": "חיים של אחרים | 27.12.26",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/17/56.wav"
+          ],
+          "drive_filename": "חיים של אחרים _ 27.12.26.mp3",
+          "drive_folder": "חיים של אחרים",
+          "drive_url": "https://drive.google.com/file/d/1KvKxU2kyO4MOGtRcngGkDaJ2sEp2PLld/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/17/56.wav"
+        }
+      ]
+    },
     {
       "run_id": "52169171278",
       "run_number": "722",
@@ -2275,20 +2314,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48994668322",
-      "items": []
-    },
-    {
-      "run_id": "48929702174",
-      "run_number": "622",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-12T04:16:08.088641+00:00",
-      "israel_time": "12/12/2026 06:16",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48929702174",
       "items": []
     }
   ]

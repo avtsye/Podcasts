@@ -29834,11 +29834,27 @@
       "path": "ivr2:/1/11/20.wav",
       "filename_stem": "20",
       "uploaded_at": "2026-12-27T19:02:57.039785+00:00"
+    },
+    "geekonomy:geekonomy.podbean.com/505eb243-6c40-37c3-8060-34ed9383fcf7": {
+      "podcast_id": "geekonomy",
+      "title": "פרק #1292 - נדב שטינברג וחוכמת השווקים",
+      "status": "uploaded",
+      "path": "ivr2:/1/2/1117.wav",
+      "filename_stem": "1117",
+      "uploaded_at": "2026-12-27T22:51:06.831546+00:00"
+    },
+    "haim_aherim:8f868741-9b0a-444d-95ff-b52d015c49ec": {
+      "podcast_id": "haim_aherim",
+      "title": "חיים של אחרים | 27.12.26",
+      "status": "uploaded",
+      "path": "ivr2:/1/17/56.wav",
+      "filename_stem": "56",
+      "uploaded_at": "2026-12-27T22:51:55.131169+00:00"
     }
   },
   "next_numbers": {
     "1": 2722,
-    "2": 1117,
+    "2": 1118,
     "3": 25,
     "4": 20,
     "5": 116,
@@ -29853,7 +29869,7 @@
     "14": 5,
     "15": 52,
     "16": 14,
-    "17": 56,
+    "17": 57,
     "18": 11,
     "19": 11,
     "21": 266,
