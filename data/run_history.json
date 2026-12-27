@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-27T01:35:15.365936+00:00",
+  "updated_at": "2026-12-27T07:04:42.550057+00:00",
   "runs": [
+    {
+      "run_id": "52072479734",
+      "run_number": "717",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-27T07:04:42.550057+00:00",
+      "israel_time": "27/12/2026 09:04",
+      "uploads": 3,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52072479734",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "לגדול עם הארי פוטר",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2721.wav"
+          ],
+          "drive_filename": "לגדול עם הארי פוטר.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/1cSUoOtBVzM4I2LebVRQFMPRgoHRjTgIv/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2721.wav"
+        },
+        {
+          "podcast": "חיות כיס",
+          "title": "עשור לחיות כיס! הופכים למספרים (עדכון)",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/3/24.wav"
+          ],
+          "drive_filename": "עשור לחיות כיס! הופכים למספרים (עדכון).mp3",
+          "drive_folder": "חיות כיס",
+          "drive_url": "https://drive.google.com/file/d/1MkpdHohrwRGZmcmk0dGHac1MjWD9vlYu/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/3/24.wav"
+        },
+        {
+          "podcast": "פשוט AI",
+          "title": "הסוכן מיוז של מטא: מה היית נותן לו לעשות במקומך ומה לא? 🐼 | פרק 199 עם דוד וטין",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/55/113.wav"
+          ],
+          "drive_filename": "הסוכן מיוז של מטא_ מה היית נותן לו לעשות במקומך ומה לא_ 🐼 _ פרק 199 עם דוד וטין.mp3",
+          "drive_folder": "פשוט AI",
+          "drive_url": "https://drive.google.com/file/d/1HTKzuGOC9C9dCo050Q-2xOzluFtEwNAV/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/55/113.wav"
+        }
+      ]
+    },
     {
       "run_id": "52038763362",
       "run_number": "716",
@@ -2261,33 +2312,6 @@
           "drive_folder": "הנוסע המתמיד עם נדב יעקבי",
           "drive_url": "https://drive.google.com/file/d/1XvMazVTnNwhK0TFh0JFCORmRxvVWSNIY/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/23/22.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "48470315525",
-      "run_number": "616",
-      "event": "schedule",
-      "status": "failure",
-      "utc_time": "2026-12-10T04:14:35.745990+00:00",
-      "israel_time": "10/12/2026 06:14",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48470315525",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "כשיהדות התורה עברה גוש",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2708.wav"
-          ],
-          "drive_filename": "כשיהדות התורה עברה גוש.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1W0IvJ8UFSQWnMlfwDN5k4X96s_NC8UAM/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2708.wav"
         }
       ]
     }
