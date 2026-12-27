@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-27T01:03:20.166934+00:00",
+  "updated_at": "2026-12-27T01:35:15.365936+00:00",
   "runs": [
+    {
+      "run_id": "52038763362",
+      "run_number": "716",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-27T01:35:15.365936+00:00",
+      "israel_time": "27/12/2026 03:35",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52038763362",
+      "items": []
+    },
     {
       "run_id": "52035326533",
       "run_number": "715",
@@ -2274,45 +2288,6 @@
           "drive_folder": "אחד ביום",
           "drive_url": "https://drive.google.com/file/d/1W0IvJ8UFSQWnMlfwDN5k4X96s_NC8UAM/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/1/2708.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "48451007555",
-      "run_number": "615",
-      "event": "repository_dispatch",
-      "status": "failure",
-      "utc_time": "2026-12-10T01:47:49.922718+00:00",
-      "israel_time": "10/12/2026 03:47",
-      "uploads": 2,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48451007555",
-      "items": [
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 09.12.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/47.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 09.12.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1gE2hA4OusfTp7Grfr84ePaiZ7pjO0wzX/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/47.wav"
-        },
-        {
-          "podcast": "Ear Catcher",
-          "title": "הבטחתי לסבא שלי להקים את אריאלי מחדש. פרק 460 עם אמיר אריאלי, Chief Experience Officer ב-Adge.AI (חלק א')",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/24/22.wav"
-          ],
-          "drive_filename": "הבטחתי לסבא שלי להקים את אריאלי מחדש. פרק 460 עם אמיר אריאלי, Chief Experience Officer ב-Adge.AI (חלק א').mp3",
-          "drive_folder": "Ear Catcher",
-          "drive_url": "https://drive.google.com/file/d/1A5hVB-7__5g0QzFcDRdf1MeYH9peFZka/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/24/22.wav"
         }
       ]
     }
