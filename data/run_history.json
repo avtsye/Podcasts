@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-27T19:03:16.246098+00:00",
+  "updated_at": "2026-12-27T20:47:44.432992+00:00",
   "runs": [
+    {
+      "run_id": "52169171278",
+      "run_number": "722",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-27T20:47:44.432992+00:00",
+      "israel_time": "27/12/2026 22:47",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52169171278",
+      "items": []
+    },
     {
       "run_id": "52156533321",
       "run_number": "721",
@@ -2275,20 +2289,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48929702174",
-      "items": []
-    },
-    {
-      "run_id": "48912473373",
-      "run_number": "621",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-12-12T01:24:14.032817+00:00",
-      "israel_time": "12/12/2026 03:24",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48912473373",
       "items": []
     }
   ]
