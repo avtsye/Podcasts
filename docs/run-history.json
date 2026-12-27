@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-27T08:55:07.305800+00:00",
+  "updated_at": "2026-12-27T14:27:58.684094+00:00",
   "runs": [
+    {
+      "run_id": "52122631396",
+      "run_number": "719",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-27T14:27:58.684094+00:00",
+      "israel_time": "27/12/2026 16:27",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52122631396",
+      "items": [
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "זיכרון גורלי: למה אתם עולים שוב במשקל אחרי דיאטה?",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/42/953.wav"
+          ],
+          "drive_filename": "זיכרון גורלי_ למה אתם עולים שוב במשקל אחרי דיאטה_.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/19fhaborvDxJIL71SlPioAnW9X6xMy6m7/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/42/953.wav"
+        }
+      ]
+    },
     {
       "run_id": "52084296932",
       "run_number": "718",
@@ -2263,20 +2290,6 @@
           "yemos_path": "ivr2:/1/1/2709.wav"
         }
       ]
-    },
-    {
-      "run_id": "48632585795",
-      "run_number": "618",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-10T19:49:47.163320+00:00",
-      "israel_time": "10/12/2026 21:49",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48632585795",
-      "items": []
     }
   ]
 }
