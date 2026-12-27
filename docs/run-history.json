@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-27T07:04:42.550057+00:00",
+  "updated_at": "2026-12-27T08:55:07.305800+00:00",
   "runs": [
+    {
+      "run_id": "52084296932",
+      "run_number": "718",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-27T08:55:07.305800+00:00",
+      "israel_time": "27/12/2026 10:55",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52084296932",
+      "items": []
+    },
     {
       "run_id": "52072479734",
       "run_number": "717",
@@ -2263,57 +2277,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48632585795",
       "items": []
-    },
-    {
-      "run_id": "48587119060",
-      "run_number": "617",
-      "event": "repository_dispatch",
-      "status": "failure",
-      "utc_time": "2026-12-10T16:03:03.492515+00:00",
-      "israel_time": "10/12/2026 18:03",
-      "uploads": 3,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48587119060",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1285 - ד״ר עופר שחם ושבבי AI",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1110.wav"
-          ],
-          "drive_filename": "פרק #1285 - ד״ר עופר שחם ושבבי AI.mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/1LlQmOnDE5Rx09mS3lNNx14CIS8PaIrGw/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1110.wav"
-        },
-        {
-          "podcast": "מנועי הכסף",
-          "title": "האם הפעם הביטקוין באמת גוסס",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/7/23.wav"
-          ],
-          "drive_filename": "האם הפעם הביטקוין באמת גוסס.mp3",
-          "drive_folder": "מנועי הכסף",
-          "drive_url": "https://drive.google.com/file/d/1taQ1uFZHmESnqYvLOwKDSH9edAV6GYDs/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/7/23.wav"
-        },
-        {
-          "podcast": "הנוסע המתמיד עם נדב יעקבי",
-          "title": "סיכום מחזור 6 של ליגת האלופות - פרק 363",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/23/22.wav"
-          ],
-          "drive_filename": "סיכום מחזור 6 של ליגת האלופות - פרק 363.mp3",
-          "drive_folder": "הנוסע המתמיד עם נדב יעקבי",
-          "drive_url": "https://drive.google.com/file/d/1XvMazVTnNwhK0TFh0JFCORmRxvVWSNIY/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/23/22.wav"
-        }
-      ]
     }
   ]
 }
