@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-27T14:27:58.684094+00:00",
+  "updated_at": "2026-12-27T16:17:00.067117+00:00",
   "runs": [
+    {
+      "run_id": "52136162757",
+      "run_number": "720",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-27T16:17:00.067117+00:00",
+      "israel_time": "27/12/2026 18:17",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52136162757",
+      "items": []
+    },
     {
       "run_id": "52122631396",
       "run_number": "719",
@@ -2263,33 +2277,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48762432190",
       "items": []
-    },
-    {
-      "run_id": "48740909854",
-      "run_number": "619",
-      "event": "repository_dispatch",
-      "status": "failure",
-      "utc_time": "2026-12-11T08:01:25.359250+00:00",
-      "israel_time": "11/12/2026 10:01",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48740909854",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "ראיתי שמעתי: דב נבון",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2709.wav"
-          ],
-          "drive_filename": "ראיתי שמעתי_ דב נבון.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1pG4AYg5lUgoZx8XtinKGwn8S1fvHn9NV/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2709.wav"
-        }
-      ]
     }
   ]
 }
