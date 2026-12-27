@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-27T16:17:00.067117+00:00",
+  "updated_at": "2026-12-27T19:03:16.246098+00:00",
   "runs": [
+    {
+      "run_id": "52156533321",
+      "run_number": "721",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-27T19:03:16.246098+00:00",
+      "israel_time": "27/12/2026 21:03",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52156533321",
+      "items": [
+        {
+          "podcast": "סקרנית",
+          "title": "כמה טוב יהיה?",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/11/20.wav"
+          ],
+          "drive_filename": "כמה טוב יהיה_.mp3",
+          "drive_folder": "סקרנית",
+          "drive_url": "https://drive.google.com/file/d/113cf24uf3pjzqR9t8pIjVkmFrlqXAClc/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/11/20.wav"
+        }
+      ]
+    },
     {
       "run_id": "52136162757",
       "run_number": "720",
@@ -2262,20 +2289,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48912473373",
-      "items": []
-    },
-    {
-      "run_id": "48762432190",
-      "run_number": "620",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-11T10:19:36.484056+00:00",
-      "israel_time": "11/12/2026 12:19",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/48762432190",
       "items": []
     }
   ]
