@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-28T02:45:01.147617+00:00",
+  "updated_at": "2026-12-28T08:20:15.267774+00:00",
   "runs": [
+    {
+      "run_id": "52255146446",
+      "run_number": "726",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-28T08:20:15.267774+00:00",
+      "israel_time": "28/12/2026 10:20",
+      "uploads": 4,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52255146446",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "התכנית של האופוזיציה",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2722.wav"
+          ],
+          "drive_filename": "התכנית של האופוזיציה.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/18hjoRueqBhRpF6vEEa97QKahurGjoll3/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2722.wav"
+        },
+        {
+          "podcast": "חיות כיס",
+          "title": "עשור לחיות כיס! חזנוביץ' נגד וולט (עדכון)",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/3/25.wav"
+          ],
+          "drive_filename": "עשור לחיות כיס! חזנוביץ' נגד וולט (עדכון).mp3",
+          "drive_folder": "חיות כיס",
+          "drive_url": "https://drive.google.com/file/d/1u8vmhRT7hQoELgQeUbvIEuUxHN3moxT6/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/3/25.wav"
+        },
+        {
+          "podcast": "עושים היסטוריה עם ערן ניצן",
+          "title": "טוביאנסקי - הבוגד שלא בגד [עושים היסטוריה]",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/27/19.wav"
+          ],
+          "drive_filename": "טוביאנסקי - הבוגד שלא בגד [עושים היסטוריה].mp3",
+          "drive_folder": "עושים היסטוריה עם ערן ניצן",
+          "drive_url": "https://drive.google.com/file/d/1zjK5IgkIibUbep6O_qx7AUF0KGNcVYrS/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/27/19.wav"
+        },
+        {
+          "podcast": "עושים תוכנה",
+          "title": "Software Factory | אייל גולן [עושים תוכנה]",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/43/117.wav"
+          ],
+          "drive_filename": "Software Factory _ אייל גולן [עושים תוכנה].mp3",
+          "drive_folder": "עושים תוכנה",
+          "drive_url": "https://drive.google.com/file/d/1-4nknyJ5xfFOxpo6hnfYjXvFph93LOwQ/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/43/117.wav"
+        }
+      ]
+    },
     {
       "run_id": "52211640466",
       "run_number": "725",
@@ -2262,57 +2325,6 @@
           "drive_folder": "מגזין מעריב",
           "drive_url": "https://drive.google.com/file/d/1YDAAxbGwAYMF2kPsmw-Gbbdiwfz4ZaH5/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/15/43.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "49076120991",
-      "run_number": "625",
-      "event": "repository_dispatch",
-      "status": "failure",
-      "utc_time": "2026-12-13T06:22:16.500432+00:00",
-      "israel_time": "13/12/2026 08:22",
-      "uploads": 3,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49076120991",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "הרוצח שהפך למנכ״ל",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2710.wav"
-          ],
-          "drive_filename": "הרוצח שהפך למנכ״ל.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1twMOKT0bYUfTle23-pB_-9jAx42prxNS/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2710.wav"
-        },
-        {
-          "podcast": "הצוללת",
-          "title": "למה ביל אקמן הוא לא וורן באפט הבא? | פרק 398",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/50/12.wav"
-          ],
-          "drive_filename": "למה ביל אקמן הוא לא וורן באפט הבא_ _ פרק 398.mp3",
-          "drive_folder": "הצוללת",
-          "drive_url": "https://drive.google.com/file/d/1BU9Ra5tsj_0PQCG8XW-igDc8iAYSEFBv/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/50/12.wav"
-        },
-        {
-          "podcast": "פשוט AI",
-          "title": "כיצד בינה מלאכותית יכולה לעזור לנו להיות רציונאליים יותר (או שלא?) 🤔 | פרק 197 עם דן אריאלי",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/55/111.wav"
-          ],
-          "drive_filename": "כיצד בינה מלאכותית יכולה לעזור לנו להיות רציונאליים יותר (או שלא_) 🤔 _ פרק 197 עם דן אריאלי.mp3",
-          "drive_folder": "פשוט AI",
-          "drive_url": "https://drive.google.com/file/d/11k4p-KxhLf_8NZLFUdjj4uuV9yf6nbYK/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/55/111.wav"
         }
       ]
     }
