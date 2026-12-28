@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-28T10:27:20.393450+00:00",
+  "updated_at": "2026-12-28T20:09:39.891240+00:00",
   "runs": [
+    {
+      "run_id": "52374961516",
+      "run_number": "728",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-28T20:09:39.891240+00:00",
+      "israel_time": "28/12/2026 22:09",
+      "uploads": 4,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52374961516",
+      "items": [
+        {
+          "podcast": "מגזין מעריב",
+          "title": "מעל הליגה | פרק 61 – הדרבי ששינה את יחסי הכוחות",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/52.wav"
+          ],
+          "drive_filename": "מעל הליגה _ פרק 61 – הדרבי ששינה את יחסי הכוחות.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1fclfsfPUjJpbXR7eaCIEcTeDxr2KjK25/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/52.wav"
+        },
+        {
+          "podcast": "היסטוריה עם יובל מלחי - קטעים",
+          "title": "602: יזהר הס - דרך הלב",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/26/176.wav"
+          ],
+          "drive_filename": "602_ יזהר הס - דרך הלב.mp3",
+          "drive_folder": "היסטוריה עם יובל מלחי - קטעים",
+          "drive_url": "https://drive.google.com/file/d/1ANS8mUypvrsCekRWKZfemSZukiN8RoYx/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/26/176.wav"
+        },
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "סוללות ברוטב עגבניות",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/42/954.wav"
+          ],
+          "drive_filename": "סוללות ברוטב עגבניות.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/1uwVsJVGURQFkht4wQ9wNfyurI7wFUa5Z/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/42/954.wav"
+        },
+        {
+          "podcast": "עושים חשבון",
+          "title": "ויסות מניות הבנקים - אין ארוחות חינם | פרק בונוס מהפודקאסט עושים היסטוריה [עושים חשבון]",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/51/7.wav"
+          ],
+          "drive_filename": "ויסות מניות הבנקים - אין ארוחות חינם _ פרק בונוס מהפודקאסט עושים היסטוריה [עושים חשבון].mp3",
+          "drive_folder": "עושים חשבון",
+          "drive_url": "https://drive.google.com/file/d/1dUg06L8mC-O_GuUaPWCSlKRRY0MrK7u3/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/51/7.wav"
+        }
+      ]
+    },
     {
       "run_id": "52275647373",
       "run_number": "727",
@@ -2251,69 +2314,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49188705920",
       "items": []
-    },
-    {
-      "run_id": "49170319804",
-      "run_number": "627",
-      "event": "repository_dispatch",
-      "status": "failure",
-      "utc_time": "2026-12-13T22:10:28.872677+00:00",
-      "israel_time": "14/12/2026 00:10",
-      "uploads": 4,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49170319804",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1286 - רותם אורג והיחסים עם ארה״ב",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1111.wav"
-          ],
-          "drive_filename": "פרק #1286 - רותם אורג והיחסים עם ארה״ב.mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/1wUhboZZwnvDMeNQAppRMjUZ506aZlrNk/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1111.wav"
-        },
-        {
-          "podcast": "מגזין מעריב",
-          "title": "מעל הליגה - פרק 57 | מכבי ת״א נעצרת, מכבי חיפה שוב חוגגת",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/15/44.wav"
-          ],
-          "drive_filename": "מעל הליגה - פרק 57 _ מכבי ת״א נעצרת, מכבי חיפה שוב חוגגת.mp3",
-          "drive_folder": "מגזין מעריב",
-          "drive_url": "https://drive.google.com/file/d/1mK4vJnCcZWXPAK-ZaBvpX057sA9Or8-A/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/15/44.wav"
-        },
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 13.12.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/48.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 13.12.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1ALXYV-Zia_qrsMKF4YMzaWGbzKZg3BHS/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/48.wav"
-        },
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "לאן נעלמו כל הבנים?",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/943.wav"
-          ],
-          "drive_filename": "לאן נעלמו כל הבנים_.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/18elfKDi7jmQKFshS5dX_V4XksZDKcupH/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/943.wav"
-        }
-      ]
     }
   ]
 }
