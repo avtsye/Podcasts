@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-28T20:09:39.891240+00:00",
+  "updated_at": "2026-12-29T03:01:34.674052+00:00",
   "runs": [
+    {
+      "run_id": "52437350159",
+      "run_number": "729",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-29T03:01:34.674052+00:00",
+      "israel_time": "29/12/2026 05:01",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52437350159",
+      "items": [
+        {
+          "podcast": "אחד ביום",
+          "title": "המבחן הכלכלי של הממשלה החדשה",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/1/2723.wav"
+          ],
+          "drive_filename": "המבחן הכלכלי של הממשלה החדשה.mp3",
+          "drive_folder": "אחד ביום",
+          "drive_url": "https://drive.google.com/file/d/14Z8rOKUfaIdPq0ujO2DRQaCz4I03WZCk/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/1/2723.wav"
+        },
+        {
+          "podcast": "חיים של אחרים",
+          "title": "חיים של אחרים | 28.12.26",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/17/57.wav"
+          ],
+          "drive_filename": "חיים של אחרים _ 28.12.26.mp3",
+          "drive_folder": "חיים של אחרים",
+          "drive_url": "https://drive.google.com/file/d/1JQS7ibRDl64FrYiJP6fZ1dRW3HMN1tYE/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/17/57.wav"
+        }
+      ]
+    },
     {
       "run_id": "52374961516",
       "run_number": "728",
@@ -2300,20 +2339,6 @@
           "yemos_path": "ivr2:/1/43/116.wav"
         }
       ]
-    },
-    {
-      "run_id": "49188705920",
-      "run_number": "628",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-14T01:00:59.174673+00:00",
-      "israel_time": "14/12/2026 03:00",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49188705920",
-      "items": []
     }
   ]
 }
