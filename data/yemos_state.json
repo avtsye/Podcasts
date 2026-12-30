@@ -29986,12 +29986,28 @@
       "path": "ivr2:/1/17/58.wav",
       "filename_stem": "58",
       "uploaded_at": "2026-12-30T00:47:40.944657+00:00"
+    },
+    "ehad_beyom:0bfa857f-57f8-4314-96c4-b52f0106b96d": {
+      "podcast_id": "ehad_beyom",
+      "title": "איך גזענות הופכת לאלימות?",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2724.wav",
+      "filename_stem": "2724",
+      "uploaded_at": "2026-12-30T07:22:03.785937+00:00"
+    },
+    "hayot_kes:af5e624e-6868-486a-9532-b52f00e7b9f3": {
+      "podcast_id": "hayot_kes",
+      "title": "פרק 372: עשר שנים של חיות כיס!",
+      "status": "uploaded",
+      "path": "ivr2:/1/3/27.wav",
+      "filename_stem": "27",
+      "uploaded_at": "2026-12-30T07:22:44.099360+00:00"
     }
   },
   "next_numbers": {
-    "1": 2724,
+    "1": 2725,
     "2": 1120,
-    "3": 27,
+    "3": 28,
     "4": 20,
     "5": 116,
     "6": 299,
