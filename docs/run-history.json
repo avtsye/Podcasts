@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-30T07:58:38.328954+00:00",
+  "updated_at": "2026-12-30T15:31:24.445716+00:00",
   "runs": [
+    {
+      "run_id": "52781004319",
+      "run_number": "736",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-30T15:31:24.445716+00:00",
+      "israel_time": "30/12/2026 17:31",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52781004319",
+      "items": [
+        {
+          "podcast": "מגזין מעריב",
+          "title": "הכלבויניק - עם אלון חרזי | מחצית בשכונה, פרק 70",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/15/54.wav"
+          ],
+          "drive_filename": "הכלבויניק - עם אלון חרזי _ מחצית בשכונה, פרק 70.mp3",
+          "drive_folder": "מגזין מעריב",
+          "drive_url": "https://drive.google.com/file/d/1Zc54IkVkM5EkJTYyZ992COmDyu0qP390/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/15/54.wav"
+        },
+        {
+          "podcast": "בזמן שעבדתם",
+          "title": "התחזיות לשנת 2027 - חלק א׳",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/20/326.wav"
+          ],
+          "drive_filename": "התחזיות לשנת 2027 - חלק א׳.mp3",
+          "drive_folder": "בזמן שעבדתם",
+          "drive_url": "https://drive.google.com/file/d/1hXD4MNlKDc7k8zqb6ZVPMfvGgdGdPb94/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/20/326.wav"
+        }
+      ]
+    },
     {
       "run_id": "52707370245",
       "run_number": "735",
@@ -2202,45 +2241,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49866021579",
       "items": []
-    },
-    {
-      "run_id": "49819994931",
-      "run_number": "635",
-      "event": "repository_dispatch",
-      "status": "failure",
-      "utc_time": "2026-12-16T14:32:59.048867+00:00",
-      "israel_time": "16/12/2026 16:32",
-      "uploads": 2,
-      "feed_errors": 1,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49819994931",
-      "items": [
-        {
-          "podcast": "בזמן שעבדתם",
-          "title": "ילדות בהילוך מהיר: תעודת הזהות של דור האלפא",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/20/324.wav"
-          ],
-          "drive_filename": "ילדות בהילוך מהיר_ תעודת הזהות של דור האלפא.mp3",
-          "drive_folder": "בזמן שעבדתם",
-          "drive_url": "https://drive.google.com/file/d/17GrLURAfGfVZjupjE5DxXkFWtENjdZrH/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/20/324.wav"
-        },
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "את הגשם תן רק בעיתו, ובאביב פזר לנו פרחים",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/946.wav"
-          ],
-          "drive_filename": "את הגשם תן רק בעיתו, ובאביב פזר לנו פרחים.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/15risQaQ4H2lhnQIR5nKeGKsBRo4712Cy/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/946.wav"
-        }
-      ]
     }
   ]
 }
