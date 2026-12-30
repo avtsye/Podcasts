@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-29T18:54:16.421345+00:00",
+  "updated_at": "2026-12-30T00:48:05.805499+00:00",
   "runs": [
+    {
+      "run_id": "52648245585",
+      "run_number": "732",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-30T00:48:05.805499+00:00",
+      "israel_time": "30/12/2026 02:48",
+      "uploads": 3,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52648245585",
+      "items": [
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1293 - עומר קפלן ו-ZyG",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1118.wav"
+          ],
+          "drive_filename": "פרק #1293 - עומר קפלן ו-ZyG.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/18eRqzZRnYD6pFAedEfET5wCuhMqei7Bo/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1118.wav"
+        },
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1294 – סיכום שנת 2026 בקולנוע – תומר קמרלינג, יאיר רוה ואהרון קשלס",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1119.wav"
+          ],
+          "drive_filename": "פרק #1294 – סיכום שנת 2026 בקולנוע – תומר קמרלינג, יאיר רוה ואהרון קשלס.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/1QWD6gJ4M6lGnCfekEwuA_f1dcXelzTiT/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1119.wav"
+        },
+        {
+          "podcast": "חיים של אחרים",
+          "title": "חיים של אחרים | 29.12.26",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/17/58.wav"
+          ],
+          "drive_filename": "חיים של אחרים _ 29.12.26.mp3",
+          "drive_folder": "חיים של אחרים",
+          "drive_url": "https://drive.google.com/file/d/1pcfg_Rbm2gjGhcwjTwyhUfdaJUD4FREg/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/17/58.wav"
+        }
+      ]
+    },
     {
       "run_id": "52590411858",
       "run_number": "731",
@@ -2261,69 +2312,6 @@
           "drive_folder": "שלושה שיודעים",
           "drive_url": "https://drive.google.com/file/d/1LwqycYe1PBd3ysrSnMulKZaf9gPHrO-J/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/42/945.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "49488748115",
-      "run_number": "631",
-      "event": "repository_dispatch",
-      "status": "failure",
-      "utc_time": "2026-12-15T07:34:08.857341+00:00",
-      "israel_time": "15/12/2026 09:34",
-      "uploads": 4,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49488748115",
-      "items": [
-        {
-          "podcast": "אחד ביום",
-          "title": "מחיר השינוי: שיחה עם עפר שלח",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/1/2712.wav"
-          ],
-          "drive_filename": "מחיר השינוי_ שיחה עם עפר שלח.mp3",
-          "drive_folder": "אחד ביום",
-          "drive_url": "https://drive.google.com/file/d/1ntmDsM2ocT3xUMWtvn4wT9qYffP7g8Be/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/1/2712.wav"
-        },
-        {
-          "podcast": "Startup for Startup",
-          "title": "הפלייבוק החדש: לבנות חברה אג'נטית באמת, ומה משקיעים רוצים לראות בסטארטאפ שלכם (אדם פישר, Bessemer)",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/6/296.wav"
-          ],
-          "drive_filename": "הפלייבוק החדש_ לבנות חברה אג'נטית באמת, ומה משקיעים רוצים לראות בסטארטאפ שלכם (אדם פישר, Bessemer).mp3",
-          "drive_folder": "Startup for Startup",
-          "drive_url": "https://drive.google.com/file/d/11jW3OWrW5445mMqAadFfqCtQTBXH09Yx/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/6/296.wav"
-        },
-        {
-          "podcast": "חיים של אחרים",
-          "title": "חיים של אחרים | 14.12.26",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/17/49.wav"
-          ],
-          "drive_filename": "חיים של אחרים _ 14.12.26.mp3",
-          "drive_folder": "חיים של אחרים",
-          "drive_url": "https://drive.google.com/file/d/1yj2CWF1XKuxxYWtxo_oBzuV00b5YNXGE/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/17/49.wav"
-        },
-        {
-          "podcast": "על-חלל",
-          "title": "פרק 80 - ביטוח חלל",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/52/4.wav"
-          ],
-          "drive_filename": "פרק 80 - ביטוח חלל.mp3",
-          "drive_folder": "על-חלל",
-          "drive_url": "https://drive.google.com/file/d/1-qSwHM7SbMUwYIJ1-1-bWtg3ELuX4gPL/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/52/4.wav"
         }
       ]
     }

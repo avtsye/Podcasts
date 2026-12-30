@@ -29962,11 +29962,35 @@
       "path": "ivr2:/1/42/955.wav",
       "filename_stem": "955",
       "uploaded_at": "2026-12-29T11:13:50.173149+00:00"
+    },
+    "geekonomy:geekonomy.podbean.com/8f1c29cf-8c47-397e-9a6a-11858632bcee": {
+      "podcast_id": "geekonomy",
+      "title": "פרק #1293 - עומר קפלן ו-ZyG",
+      "status": "uploaded",
+      "path": "ivr2:/1/2/1118.wav",
+      "filename_stem": "1118",
+      "uploaded_at": "2026-12-30T00:44:49.850542+00:00"
+    },
+    "geekonomy:geekonomy.podbean.com/48413d7d-6af1-30eb-adef-a29edfcf7c21": {
+      "podcast_id": "geekonomy",
+      "title": "פרק #1294 – סיכום שנת 2026 בקולנוע – תומר קמרלינג, יאיר רוה ואהרון קשלס",
+      "status": "uploaded",
+      "path": "ivr2:/1/2/1119.wav",
+      "filename_stem": "1119",
+      "uploaded_at": "2026-12-30T00:46:35.850801+00:00"
+    },
+    "haim_aherim:03c203c0-78da-4918-8bff-b52f015c4af8": {
+      "podcast_id": "haim_aherim",
+      "title": "חיים של אחרים | 29.12.26",
+      "status": "uploaded",
+      "path": "ivr2:/1/17/58.wav",
+      "filename_stem": "58",
+      "uploaded_at": "2026-12-30T00:47:40.944657+00:00"
     }
   },
   "next_numbers": {
     "1": 2724,
-    "2": 1118,
+    "2": 1120,
     "3": 27,
     "4": 20,
     "5": 116,
@@ -29981,7 +30005,7 @@
     "14": 5,
     "15": 54,
     "16": 14,
-    "17": 58,
+    "17": 59,
     "18": 11,
     "19": 11,
     "21": 266,
