@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-30T00:48:05.805499+00:00",
+  "updated_at": "2026-12-30T00:49:09.388768+00:00",
   "runs": [
+    {
+      "run_id": "52648403097",
+      "run_number": "733",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2026-12-30T00:49:09.388768+00:00",
+      "israel_time": "30/12/2026 02:49",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52648403097",
+      "items": []
+    },
     {
       "run_id": "52648245585",
       "run_number": "732",
@@ -2261,57 +2275,6 @@
           "drive_folder": "הצוללת",
           "drive_url": "https://drive.google.com/file/d/1q9JiubPXwQoyrhTQmQ2xBqBc1wqRZ8_k/view?usp=drivesdk",
           "yemos_path": "ivr2:/1/50/13.wav"
-        }
-      ]
-    },
-    {
-      "run_id": "49542693249",
-      "run_number": "632",
-      "event": "schedule",
-      "status": "failure",
-      "utc_time": "2026-12-15T12:49:00.856639+00:00",
-      "israel_time": "15/12/2026 14:49",
-      "uploads": 3,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/49542693249",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1287 - תמר עילם גינדין ומה שקורה באיראן",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1112.wav"
-          ],
-          "drive_filename": "פרק #1287 - תמר עילם גינדין ומה שקורה באיראן.mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/1Y9UsKsDA8m2UjgnSAOOAhMTX7_nCKVJz/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1112.wav"
-        },
-        {
-          "podcast": "מגזין מעריב",
-          "title": "מוטי רודן חיפש בברלין תשובה לשאלה שלא שואלים בתל אביב",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/15/46.wav"
-          ],
-          "drive_filename": "מוטי רודן חיפש בברלין תשובה לשאלה שלא שואלים בתל אביב.mp3",
-          "drive_folder": "מגזין מעריב",
-          "drive_url": "https://drive.google.com/file/d/1mttPK1t7IL5UebjPHuMBjNZL_-Nfqdej/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/15/46.wav"
-        },
-        {
-          "podcast": "שלושה שיודעים",
-          "title": "המחקר שבדק: האם מותר להשליך מגבונים לאסלה?",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/42/945.wav"
-          ],
-          "drive_filename": "המחקר שבדק_ האם מותר להשליך מגבונים לאסלה_.mp3",
-          "drive_folder": "שלושה שיודעים",
-          "drive_url": "https://drive.google.com/file/d/1LwqycYe1PBd3ysrSnMulKZaf9gPHrO-J/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/42/945.wav"
         }
       ]
     }
