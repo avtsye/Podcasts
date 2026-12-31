@@ -1,6 +1,29 @@
 {
-  "updated_at": "2026-12-31T09:14:12.427581+00:00",
+  "updated_at": "2026-12-31T11:06:42.380324+00:00",
   "runs": [
+    {
+      "run_id": "52953218824",
+      "run_number": "743",
+      "event": "schedule",
+      "status": "failure",
+      "utc_time": "2026-12-31T11:06:42.380324+00:00",
+      "israel_time": "31/12/2026 13:06",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52953218824",
+      "items": [
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "מנזרים, גל מצבה, כיפות טיט על בית",
+          "yemos_path": "ivr2:/1/42/957.wav",
+          "destinations": [
+            "ימות המשיח ivr2:/1/42/957.wav"
+          ]
+        }
+      ]
+    },
     {
       "run_id": "52937479733",
       "run_number": "742",
@@ -2262,20 +2285,6 @@
           "yemos_path": "ivr2:/1/7/24.wav"
         }
       ]
-    },
-    {
-      "run_id": "50061301982",
-      "run_number": "642",
-      "event": "schedule",
-      "status": "success",
-      "utc_time": "2026-12-17T13:14:58.930049+00:00",
-      "israel_time": "17/12/2026 15:14",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50061301982",
-      "items": []
     }
   ]
 }

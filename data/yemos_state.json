@@ -30046,11 +30046,10 @@
     "three_who_know:06f7f8fc-440f-478e-9524-b53100733b11": {
       "podcast_id": "three_who_know",
       "title": "מנזרים, גל מצבה, כיפות טיט על בית",
-      "status": "error",
-      "error": "UploadFile request failed: ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "updated_at": "2026-12-31T09:13:37.888172+00:00",
-      "attempt_count": 1,
-      "next_retry": "2026-12-31T10:13:37.888196+00:00"
+      "status": "uploaded",
+      "path": "ivr2:/1/42/957.wav",
+      "filename_stem": "957",
+      "uploaded_at": "2026-12-31T11:06:31.409749+00:00"
     },
     "hatzolelet:a8342b3e-be3f-44cf-883b-b53001526198": {
       "podcast_id": "hatzolelet",
@@ -30094,7 +30093,7 @@
     "20": 327,
     "24": 25,
     "41": 11,
-    "42": 957,
+    "42": 958,
     "55": 114,
     "43": 118,
     "50": 16,
