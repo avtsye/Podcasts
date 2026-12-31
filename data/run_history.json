@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-31T02:48:14.185487+00:00",
+  "updated_at": "2026-12-31T09:14:12.427581+00:00",
   "runs": [
+    {
+      "run_id": "52937479733",
+      "run_number": "742",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-31T09:14:12.427581+00:00",
+      "israel_time": "31/12/2026 11:14",
+      "uploads": 2,
+      "feed_errors": 0,
+      "target_errors": 1,
+      "partial": true,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/52937479733",
+      "items": [
+        {
+          "podcast": "שלושה שיודעים",
+          "title": "מנזרים, גל מצבה, כיפות טיט על בית",
+          "destinations": [
+            "Google Drive"
+          ],
+          "drive_filename": "מנזרים, גל מצבה, כיפות טיט על בית.mp3",
+          "drive_folder": "שלושה שיודעים",
+          "drive_url": "https://drive.google.com/file/d/14is9qI4yMl-nTE2mh4m2LsoGWlD1BcVJ/view?usp=drivesdk"
+        },
+        {
+          "podcast": "הצוללת",
+          "title": "למה הנגיד פורש דווקא עכשיו - ומי ייכנס לנעליו? | פרק 400",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/50/15.wav"
+          ],
+          "drive_filename": "למה הנגיד פורש דווקא עכשיו - ומי ייכנס לנעליו_ _ פרק 400.mp3",
+          "drive_folder": "הצוללת",
+          "drive_url": "https://drive.google.com/file/d/1El3Oe4H2GwBccUqJ6RYayX3wlR3eaOmi/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/50/15.wav"
+        }
+      ]
+    },
     {
       "run_id": "52888870069",
       "run_number": "741",
@@ -2238,20 +2275,6 @@
       "target_errors": 0,
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50061301982",
-      "items": []
-    },
-    {
-      "run_id": "50014870394",
-      "run_number": "641",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-12-17T08:58:02.914903+00:00",
-      "israel_time": "17/12/2026 10:58",
-      "uploads": 0,
-      "feed_errors": 1,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50014870394",
       "items": []
     }
   ]
