@@ -30074,11 +30074,19 @@
       "path": "ivr2:/1/15/55.wav",
       "filename_stem": "55",
       "uploaded_at": "2026-12-31T17:18:06.407049+00:00"
+    },
+    "geekonomy:geekonomy.podbean.com/4115d1ae-8318-3578-b8f6-2619fc620788": {
+      "podcast_id": "geekonomy",
+      "title": "פרק #1295 - עופר שרייבר משקיע בסייבר",
+      "status": "uploaded",
+      "path": "ivr2:/1/2/1120.wav",
+      "filename_stem": "1120",
+      "uploaded_at": "2026-12-31T22:43:00.684818+00:00"
     }
   },
   "next_numbers": {
     "1": 2726,
-    "2": 1120,
+    "2": 1121,
     "3": 28,
     "4": 20,
     "5": 116,

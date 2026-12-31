@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-31T18:50:52.008602+00:00",
+  "updated_at": "2026-12-31T22:43:33.480284+00:00",
   "runs": [
+    {
+      "run_id": "53050114351",
+      "run_number": "746",
+      "event": "repository_dispatch",
+      "status": "failure",
+      "utc_time": "2026-12-31T22:43:33.480284+00:00",
+      "israel_time": "01/01/2027 00:43",
+      "uploads": 1,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/53050114351",
+      "items": [
+        {
+          "podcast": "גיקונומי",
+          "title": "פרק #1295 - עופר שרייבר משקיע בסייבר",
+          "destinations": [
+            "Google Drive",
+            "ימות המשיח ivr2:/1/2/1120.wav"
+          ],
+          "drive_filename": "פרק #1295 - עופר שרייבר משקיע בסייבר.mp3",
+          "drive_folder": "גיקונומי",
+          "drive_url": "https://drive.google.com/file/d/14humy0joauwXSv6kHibutywU2FGZOi-q/view?usp=drivesdk",
+          "yemos_path": "ivr2:/1/2/1120.wav"
+        }
+      ]
+    },
     {
       "run_id": "53020090639",
       "run_number": "745",
@@ -2283,20 +2310,6 @@
           "yemos_path": "ivr2:/1/2/1113.wav"
         }
       ]
-    },
-    {
-      "run_id": "50144673592",
-      "run_number": "645",
-      "event": "repository_dispatch",
-      "status": "success",
-      "utc_time": "2026-12-17T20:00:32.277069+00:00",
-      "israel_time": "17/12/2026 22:00",
-      "uploads": 0,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50144673592",
-      "items": []
     }
   ]
 }
