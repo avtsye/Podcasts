@@ -30034,10 +30034,18 @@
       "path": "ivr2:/1/23/24.wav",
       "filename_stem": "24",
       "uploaded_at": "2026-12-30T21:39:20.523987+00:00"
+    },
+    "ehad_beyom:b04b7ccd-853e-49f3-8f37-b531001ccddb": {
+      "podcast_id": "ehad_beyom",
+      "title": "למה ארה\"ב תקפה בקובה?",
+      "status": "uploaded",
+      "path": "ivr2:/1/1/2725.wav",
+      "filename_stem": "2725",
+      "uploaded_at": "2026-12-31T02:47:38.849185+00:00"
     }
   },
   "next_numbers": {
-    "1": 2725,
+    "1": 2726,
     "2": 1120,
     "3": 28,
     "4": 20,
