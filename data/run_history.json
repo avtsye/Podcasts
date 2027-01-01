@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-31T22:43:33.480284+00:00",
+  "updated_at": "2027-01-01T00:44:10.501177+00:00",
   "runs": [
+    {
+      "run_id": "53064055900",
+      "run_number": "747",
+      "event": "schedule",
+      "status": "success",
+      "utc_time": "2027-01-01T00:44:10.501177+00:00",
+      "israel_time": "01/01/2027 02:44",
+      "uploads": 0,
+      "feed_errors": 0,
+      "target_errors": 0,
+      "partial": false,
+      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/53064055900",
+      "items": []
+    },
     {
       "run_id": "53050114351",
       "run_number": "746",
@@ -2283,33 +2297,6 @@
       "partial": false,
       "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50208984877",
       "items": []
-    },
-    {
-      "run_id": "50176923379",
-      "run_number": "646",
-      "event": "schedule",
-      "status": "failure",
-      "utc_time": "2026-12-17T22:51:55.234296+00:00",
-      "israel_time": "18/12/2026 00:51",
-      "uploads": 1,
-      "feed_errors": 0,
-      "target_errors": 0,
-      "partial": false,
-      "run_url": "https://github.com/avtsye/Podcasts/actions/runs/50176923379",
-      "items": [
-        {
-          "podcast": "גיקונומי",
-          "title": "פרק #1288 - דניאל בכמט, מתמטיקה ו-AI (שוב)",
-          "destinations": [
-            "Google Drive",
-            "ימות המשיח ivr2:/1/2/1113.wav"
-          ],
-          "drive_filename": "פרק #1288 - דניאל בכמט, מתמטיקה ו-AI (שוב).mp3",
-          "drive_folder": "גיקונומי",
-          "drive_url": "https://drive.google.com/file/d/1unjTdzR5wVKlsvqWCuAUgno55n-vD4xx/view?usp=drivesdk",
-          "yemos_path": "ivr2:/1/2/1113.wav"
-        }
-      ]
     }
   ]
 }
